@@ -88,7 +88,10 @@ label.chk input{accent-color:var(--primary)}
 select,input[type=date],input[type=number],input[type=text]{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:7px 10px}
 .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#1b2230;color:#fff;padding:10px 16px;border-radius:10px;z-index:100;font-size:.92rem;box-shadow:0 6px 20px rgba(0,0,0,.25)}
 .modal-bg{position:fixed;inset:0;background:rgba(10,14,22,.55);z-index:90;display:flex;align-items:center;justify-content:center;padding:16px}
-.modal{background:var(--surface);color:var(--text);border-radius:14px;max-width:520px;width:100%;padding:20px;border:1px solid var(--border)}
+.modal{background:var(--surface);color:var(--text);border-radius:14px;max-width:520px;width:100%;padding:20px;border:1px solid var(--border);max-height:calc(100vh - 32px);overflow:auto}
+.modeopt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;margin-top:10px;border:1.5px solid var(--border);border-radius:10px;cursor:pointer}
+.modeopt:has(input:checked){border-color:var(--primary);background:var(--primary-soft)}
+.modeopt input{margin:4px 0 0;flex:none;accent-color:var(--primary)}
 /* ---------- question rendering ---------- */
 .qpaper{background:var(--paper);color:#111;border-radius:10px;padding:14px 16px;border:1px solid var(--border);overflow-x:auto}
 .qpaper img{display:block;max-width:100%;height:auto}
@@ -124,6 +127,10 @@ select,input[type=date],input[type=number],input[type=text]{font:inherit;color:v
 .sectabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:12px;scrollbar-width:thin}
 .sectabs button{white-space:nowrap;border:1px solid var(--border);background:var(--surface);border-radius:8px;padding:6px 10px;cursor:pointer;font-size:.86rem;font-weight:600;color:var(--muted)}
 .sectabs button.on{background:var(--primary);border-color:var(--primary);color:#fff}
+/* exam mode (CBT): submitted sections are locked, later ones open in turn */
+.sectabs button.locked,.sectabs button.later{cursor:not-allowed;opacity:.6}
+.sectabs button.locked{display:inline-flex;align-items:center;gap:5px;background:var(--surface2)}
+.sectabs button svg{width:11px;height:11px;flex:none}
 .qhead{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
 .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;padding-top:14px;border-top:1px solid var(--border)}
 .pal{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
@@ -138,7 +145,10 @@ select,input[type=date],input[type=number],input[type=text]{font:inherit;color:v
 .pal button.w{background:#e0483e;border-color:#e0483e;color:#fff}
 .legend{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:.8rem;margin-top:10px}
 .legend span{display:flex;align-items:center;gap:6px}
-.legend i{width:14px;height:14px;border-radius:4px;display:inline-block;border:1px solid var(--border)}
+.legend i{width:14px;height:14px;border-radius:4px;display:inline-block;border:1px solid var(--border);flex:none}
+.legend b{font-variant-numeric:tabular-nums;margin-left:auto;padding-right:6px}
+.legend i.amk{background:#6d3fd6;position:relative}
+.legend i.amk::after{content:"";position:absolute;right:1px;bottom:1px;width:6px;height:6px;border-radius:50%;background:#3ddc84}
 /* answer review: marked = purple dot, outside the chosen filter = faded */
 .pal button.mkd::before{content:"";position:absolute;right:3px;top:3px;width:8px;height:8px;border-radius:50%;background:#6d3fd6;border:1px solid #fff}
 .pal button.dim{opacity:.3}
@@ -279,7 +289,8 @@ const MOCK_ORDER = ["2025-09-12-s1","2023-06-24-s3","2023-06-25-s1","2023-06-25-
 
 /* ======================================================================= store */
 const KEY = "tgtcs41.v1";
-function fresh() { return { v: 1, settings: { examDate: "2026-11-27", category: "UR", theme: "auto", zoom: 1, lang: "en" }, attempts: {}, qs: {} }; }
+// mockMode: how the last full mock was started, "cbt" (exam mode, sections locked) or "free"
+function fresh() { return { v: 1, settings: { examDate: "2026-11-27", category: "UR", theme: "auto", zoom: 1, lang: "en", mockMode: "cbt" }, attempts: {}, qs: {} }; }
 function parseState(raw) { try { const s = JSON.parse(raw); if (s && s.v === 1) { s.settings = Object.assign(fresh().settings, s.settings || {}); s.attempts = s.attempts || {}; s.qs = s.qs || {}; return s; } } catch (e) {} return null; }
 const readStored = () => { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
 let S = parseState(readStored()) || fresh();
@@ -319,13 +330,19 @@ const shortDate = t => new Date(t).toLocaleDateString(undefined, { day: "numeric
 const whenStr = t => new Date(t).toLocaleString(undefined, { day: "numeric", month: "short", ...(new Date(t).getFullYear() === new Date().getFullYear() ? {} : { year: "numeric" }), hour: "numeric", minute: "2-digit" });
 // first index of each run of one section, e.g. [{ s: "Reasoning", i: 0 }, { s: "General Awareness", i: 20 }, …]
 const sectionStarts = refs => { const out = []; refs.forEach((r, i) => { const s = Q[r].sec; if (!out.length || out[out.length - 1].s !== s) out.push({ s, i }); }); return out; };
-function toast(msg) { const t = document.createElement("div"); t.className = "toast"; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 3200); }
+// one message at a time: a new toast replaces the one on screen
+function toast(msg) { document.querySelectorAll(".toast").forEach(x => x.remove()); const t = document.createElement("div"); t.className = "toast"; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 3200); }
 function modal(html, buttons) {
   return new Promise(res => {
     const bg = document.createElement("div"); bg.className = "modal-bg";
     bg.innerHTML = `<div class="modal" role="dialog" aria-modal="true">${html}<div class="row" style="justify-content:flex-end;margin-top:16px">${buttons.map((b, i) => `<button class="btn ${b.cls || ""}" data-i="${i}">${esc(b.label)}</button>`).join("")}</div></div>`;
-    // modal.form keeps the state of any checkbox with an id, for callers that ask an extra question
-    const done = v => { modal.form = Object.fromEntries([...bg.querySelectorAll("input[type=checkbox][id]")].map(i => [i.id, i.checked])); bg.remove(); res(v); };
+    // modal.form keeps the state of any checkbox with an id (id → checked) and the chosen value of
+    // each radio group (name → value), for callers that ask an extra question
+    const done = v => {
+      modal.form = Object.fromEntries([...[...bg.querySelectorAll("input[type=checkbox][id]")].map(i => [i.id, i.checked]),
+        ...[...bg.querySelectorAll("input[type=radio]:checked")].map(i => [i.name, i.value])]);
+      bg.remove(); res(v);
+    };
     bg.addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) done(buttons[+b.dataset.i].value); else if (e.target === bg) done(null); });
     document.body.appendChild(bg); bg.querySelector("button[data-i]")?.focus();
   });
@@ -434,7 +451,7 @@ function home() {
     <div class="card">
       <h2>Do next</h2>
       <div class="list">
-        ${nextPaper ? `<div class="paperrow"><div class="meta"><b>Full mock: ${esc(PMAP[nextPaper].title)}</b><div class="muted small">200 questions · 120 min · ${esc(PMAP[nextPaper].post)} ${PMAP[nextPaper].kind === "crop" ? "· official key" : ""}</div></div><button class="btn primary" onclick="startMock('${nextPaper}')">Start</button></div>` : `<div class="muted">All papers attempted once — retake the ones with the lowest score.</div>`}
+        ${nextPaper ? `<div class="paperrow"><div class="meta"><b>Full mock: ${esc(PMAP[nextPaper].title)}</b><div class="muted small">200 questions · 120 min · ${esc(PMAP[nextPaper].post)} ${PMAP[nextPaper].kind === "crop" ? "· official key" : ""}</div></div><button class="btn primary" onclick="openMock('${nextPaper}')">Start</button></div>` : `<div class="muted">All papers attempted once — retake the ones with the lowest score.</div>`}
         ${weak.length ? `<div class="paperrow"><div class="meta"><b>Drill your weakest: ${weak.map(w => esc(w.s)).join(", ")}</b><div class="muted small">${weak.map(w => `${esc(w.s)} ${Math.round(w.a * 100)}%`).join(" · ")}</div></div><button class="btn" onclick="quickDrill(${esc(JSON.stringify(weak.map(w => w.s)))})">Drill 20</button></div>` : ""}
         ${mistakes().length ? `<div class="paperrow"><div class="meta"><b>Re-attempt your mistakes</b><div class="muted small">${mistakes().length} questions you got wrong last time</div></div><a class="btn" href="#/mistakes">Open</a></div>` : ""}
         <div class="paperrow"><div class="meta"><b>Section B drill (DoE papers)</b><div class="muted small">20 unseen questions from Discipline 1–5 + Teaching Methodology</div></div><button class="btn" onclick="quickDrill(PART_B)">Drill 20</button></div>
@@ -484,22 +501,42 @@ function mocks() {
   const done = Object.values(S.attempts).filter(a => a.kind === "mock");
   app.innerHTML = `<h1>Full mock tests</h1>
   <p class="muted">Each paper is a complete real DSSSB TGT Computer Science shift: 200 questions, 120 minutes, +1 / −0.25, in the original section order. Directorate of Education papers come first because Post 41/26 is a DoE post.</p>
+  <p class="muted">Take a mock in <b>exam mode</b>, under the 2026 CBT rules: the sections open one at a time in the paper's order, and each is locked once you submit it. Or take it in <b>practice mode</b>, where you can move freely between sections. You choose the mode when you start, and you can pause in both.</p>
   <div class="list">${MOCK_ORDER.map(id => {
     const p = PMAP[id]; const atts = done.filter(a => a.pid === id); const live = atts.find(a => !a.submitted);
     const fin = atts.filter(a => a.submitted).sort((a, b) => b.ended - a.ended).map(a => ({ a, net: score(a).all.net })); const best = fin.map(x => x.net);
-    const past = fin.length ? `<div class="small" style="margin-top:6px">Your attempts: ${fin.slice(0, 4).map(x => `<a href="#/result/${x.a.id}">${esc(shortDate(x.a.ended))} · ${n2(x.net)}</a>`).join(" · ")}${fin.length > 4 ? ` · <a href="#/history">${fin.length - 4} more</a>` : ""}</div>` : "";
+    const past = fin.length ? `<div class="small" style="margin-top:6px">Your attempts: ${fin.slice(0, 4).map(x => `<a href="#/result/${x.a.id}"${x.a.cbt ? ' title="Exam mode: sections locked"' : ""}>${esc(shortDate(x.a.ended))} · ${n2(x.net)}${x.a.cbt ? " · exam mode" : ""}</a>`).join(" · ")}${fin.length > 4 ? ` · <a href="#/history">${fin.length - 4} more</a>` : ""}</div>` : "";
     return `<div class="card paperrow"><div class="meta">
       <div class="row" style="gap:8px"><b style="font-size:1.05rem">${esc(p.title)}</b><span class="pill blue">Post ${esc(p.post)}</span>${p.kind === "crop" ? '<span class="pill green">Official key ✓</span>' : '<span class="pill amber">Transcribed · source key</span>'}${best.length ? `<span class="pill">best ${n2(Math.max(...best))}/200</span>` : ""}</div>
       <div class="muted small" style="margin-top:4px">${esc(p.dept)} · ${esc(p.time)}</div>
       <div class="small" style="margin-top:4px">${esc(p.source)}. ${esc(p.keyNote)} ${p.sectionNote ? esc(p.sectionNote) : ""}</div>${past}
-    </div><div class="row">${live ? `<a class="btn primary" href="#/exam/${live.id}">Resume</a>` : ""}<button class="btn ${live ? "" : "primary"}" onclick="startMock('${id}')">${atts.length ? "New attempt" : "Start"}</button></div></div>`;
+    </div><div class="row">${live ? `<a class="btn primary" href="#/exam/${live.id}">Resume${live.cbt ? " (exam mode)" : ""}</a>` : ""}<button class="btn ${live ? "" : "primary"}" onclick="openMock('${id}')">${atts.length ? "New attempt" : "Start"}</button></div></div>`;
   }).join("")}</div>`;
 }
-function startMock(pid) {
+// A section the source copied from another paper (`borrowed`) is shown as the original questions
+const mockRefs = pid => D.questions[pid].map(q => q.borrowed && Q[q.dup] ? q.dup : q.ref);
+// Every Start button for a full mock opens this instructions screen, where you pick the mode.
+// Exam mode follows the CBT rules reported for DSSSB's 2026 exams (see Exam facts → Navigation).
+async function openMock(pid) {
+  const p = PMAP[pid], refs = mockRefs(pid), secs = sectionStarts(refs);
+  const mode = S.settings.mockMode === "free" ? "free" : "cbt";
+  const order = secs.map((x, k) => `${esc(x.s)} <span class="muted">(${(k + 1 < secs.length ? secs[k + 1].i : refs.length) - x.i})</span>`).join(" → ");
+  const ok = await modal(`<h2 style="margin-bottom:2px">${esc(p.title)}</h2>
+    <p class="muted small" style="margin:0">Full mock · ${refs.length} questions · 120 minutes · +1 / −0.25</p>
+    <label class="modeopt"><input type="radio" name="mm" value="cbt" ${mode === "cbt" ? "checked" : ""}><span><b>Exam mode (CBT)</b><br><span class="small">Like the 2026 DSSSB exam. The sections open one at a time, in the order below. Submit a section to lock it and move to the next one. Once a section is locked, you can't go back to it. One 120-minute clock runs for the whole paper. You can pause it here, though you can't in the exam.</span></span></label>
+    <label class="modeopt"><input type="radio" name="mm" value="free" ${mode === "free" ? "checked" : ""}><span><b>Practice mode</b><br><span class="small">Move freely between all ${refs.length} questions and sections, and pause when you need to.</span></span></label>
+    <p class="small" style="margin:14px 0 0"><b>Section order:</b> ${order}</p>
+    <p class="small muted" style="margin:8px 0 0">These are the exam-mode rules as reported for 2026. The official instructions are on page 2 of your e-admit card.</p>`,
+    [{ label: "Cancel", value: false }, { label: "Start", value: true, cls: "primary" }]);
+  if (!ok) return;
+  S.settings.mockMode = modal.form.mm === "free" ? "free" : "cbt";
+  startMock(pid, S.settings.mockMode === "cbt");
+}
+// cbt: exam mode. `sec` is the index of the open section; every section before it is locked.
+function startMock(pid, cbt = false) {
   const p = PMAP[pid];
-  // A section the source copied from another paper (`borrowed`) is shown as the original questions
-  const refs = D.questions[pid].map(q => q.borrowed && Q[q.dup] ? q.dup : q.ref);
-  const at = { id: uid("m"), kind: "mock", pid, title: p.title, refs, answers: {}, marked: {}, visited: {}, time: {}, cur: 0, total: 7200, remaining: 7200, instant: false, started: Date.now(), submitted: false, lang: "en" };
+  const at = { id: uid("m"), kind: "mock", pid, title: p.title, refs: mockRefs(pid), answers: {}, marked: {}, visited: {}, time: {}, cur: 0, total: 7200, remaining: 7200, instant: false, started: Date.now(), submitted: false, lang: "en" };
+  if (cbt) { at.cbt = true; at.sec = 0; }
   S.attempts[at.id] = at; save(); go("#/exam/" + at.id);
 }
 // Label for a mock question that really belongs to another paper (a copied section).
@@ -583,47 +620,84 @@ function startDrill(refs, timed, title) {
 }
 
 /* ======================================================================= runner (mock + drill) */
+const LOCK_SVG = '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="1.6" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
+// A question's palette state, as in the exam: ans, na (seen, no answer), mk (marked, no answer),
+// amk (answered and marked: the answer is counted), "" (not visited)
+const qStatus = (at, ref) => { const a = at.answers[ref] != null, m = !!at.marked[ref]; return a && m ? "amk" : m ? "mk" : a ? "ans" : at.visited[ref] ? "na" : ""; };
+function statusCounts(at, refs) { const c = { ans: 0, na: 0, mk: 0, amk: 0, "": 0 }; for (const r of refs) c[qStatus(at, r)]++; return c; }
+// the summary shown before a section or the whole test is submitted (marks: the test lets you mark)
+function summaryTable(at, refs, marks) {
+  const c = statusCounts(at, refs), row = (l, n) => `<tr><td>${l}</td><td class="num">${n}</td></tr>`;
+  return `<table class="t">${row("Answered", c.ans)}${marks ? row('Answered &amp; marked for review <span class="muted small">(counted)</span>', c.amk) + row("Marked for review, not answered", c.mk) : ""}${row("Not answered", c.na)}${row("Not visited", c[""])}</table>`;
+}
 function runner(id) {
   const at = S.attempts[id];
   if (!at) { app.innerHTML = `<div class="card">Test not found. <a href="#/home">Home</a></div>`; return; }
   if (at.submitted) { go("#/result/" + id); return; }
   let tick = null, lastSave = 0;
   LIVE = at;
-  const isMock = at.kind === "mock";
+  const isMock = at.kind === "mock", canMark = isMock || at.timed;
   const secList = sectionStarts(at.refs);
+  const secEnd = k => k + 1 < secList.length ? secList[k + 1].i : at.refs.length;
+  // Exam mode (CBT): one section is open at a time, in the paper's order. Submitting it locks it for
+  // good and opens the next one; a single clock runs for the whole paper. Otherwise every question is open.
+  const cbt = isMock && !!at.cbt && secList.length > 1;
+  if (cbt) {
+    at.sec = Math.max(0, Math.min(at.sec | 0, secList.length - 1));
+    if (at.cur < secList[at.sec].i || at.cur >= secEnd(at.sec)) at.cur = secList[at.sec].i;
+  }
+  const lo = () => cbt ? secList[at.sec].i : 0;               // the questions you can open right now
+  const hi = () => cbt ? secEnd(at.sec) - 1 : at.refs.length - 1;
+  const lastSec = () => !cbt || at.sec === secList.length - 1;
+  const submitLabel = () => cbt && !lastSec() ? "Submit section" : canMark ? "Submit test" : "Finish";
   app.innerHTML = `
   <div class="examhead">
-    <div><b>${esc(at.title)}</b><div class="muted small">${isMock ? "Full mock · 200 questions · +1 / −0.25" : at.instant ? "Practice · instant feedback" : "Timed practice · +1 / −0.25"}</div></div>
+    <div><b>${esc(at.title)}</b><div class="muted small" id="mode">${isMock ? (at.cbt ? "Full mock · exam mode" : "Full mock · practice mode") + " · 200 questions · +1 / −0.25" : at.instant ? "Practice · instant feedback" : "Timed practice · +1 / −0.25"}</div></div>
     <span class="spacer"></span>
-    ${at.total ? `<span class="timer" id="tm"></span><button class="btn sm" id="pz">Pause</button>` : ""}
+    ${at.total ? `<span class="timer" id="tm" title="Time left for the whole paper"></span><button class="btn sm" id="pz">Pause</button>` : ""}
     <button class="btn sm palbtn" id="pal">Palette</button>
-    <button class="btn sm primary" id="sub">${isMock || at.timed ? "Submit test" : "Finish"}</button>
+    <button class="btn sm primary" id="sub">${submitLabel()}</button>
   </div>
-  ${isMock && secList.length > 1 ? `<div class="sectabs" id="tabsec">${secList.map(x => `<button data-i="${x.i}">${esc(x.s)}</button>`).join("")}</div>` : ""}
+  ${isMock && secList.length > 1 ? `<div class="sectabs" id="tabsec">${secList.map((x, k) => `<button data-i="${x.i}" data-k="${k}">${esc(x.s)}</button>`).join("")}</div>` : ""}
   <div class="exam">
     <div><div class="card" id="qbox"></div></div>
     <div class="side" id="side"><div class="card">
-      <div class="row" style="margin-bottom:8px"><b>Questions</b><span class="spacer"></span><span class="small muted" id="cnt"></span></div>
+      <div class="row" style="margin-bottom:8px"><b id="palh">Questions</b><span class="spacer"></span><span class="small muted" id="cnt"></span></div>
       <div class="pal" id="palg"></div>
-      <div class="legend"><span><i style="background:#1f9d55"></i>Answered</span><span><i style="background:#e0483e"></i>Not answered</span><span><i style="background:var(--surface2)"></i>Not visited</span><span><i style="background:#6d3fd6"></i>Marked</span></div>
+      <div class="legend" id="leg"></div>
+      ${cbt ? `<button class="btn primary" id="sub2" style="width:100%;justify-content:center;margin-top:12px">${submitLabel()}</button>` : ""}
       <p class="small muted" style="margin-top:10px">Keys: <span class="kbd">1</span>–<span class="kbd">4</span> choose · <span class="kbd">Enter</span> save &amp; next · <span class="kbd">←</span>/<span class="kbd">→</span> move · <span class="kbd">M</span> mark · <span class="kbd">C</span> clear</p>
     </div></div>
   </div>`;
   const qbox = app.querySelector("#qbox"), palg = app.querySelector("#palg");
-  function status(ref) {
-    const a = at.answers[ref] != null, m = !!at.marked[ref];
-    if (a && m) return "amk"; if (m) return "mk"; if (a) return "ans"; if (at.visited[ref]) return "na"; return "";
+  // exam mode: the header line, the palette title, both submit buttons and the locked / open / later tabs
+  function drawSections() {
+    for (const b of app.querySelectorAll("#sub, #sub2")) b.textContent = submitLabel();
+    if (!cbt) return;
+    app.querySelector("#mode").textContent = `Full mock · exam mode · section ${at.sec + 1} of ${secList.length} · +1 / −0.25`;
+    app.querySelector("#palh").textContent = secList[at.sec].s;
+    app.querySelectorAll("#tabsec button").forEach((b, k) => {
+      const state = k < at.sec ? "locked" : k > at.sec ? "later" : "on";
+      b.className = state;
+      b.setAttribute("aria-disabled", String(state !== "on"));
+      b.title = state === "locked" ? "Submitted and locked" : state === "later" ? "Opens when the sections before it are submitted" : "Open now";
+      b.innerHTML = (state === "locked" ? LOCK_SVG : "") + esc(secList[k].s);
+    });
+    const bar = app.querySelector("#tabsec"), on = bar.querySelector("button.on"); // keep the open section in view on a phone
+    if (bar.scrollWidth > bar.clientWidth) bar.scrollLeft += on.getBoundingClientRect().left - bar.getBoundingClientRect().left - (bar.clientWidth - on.offsetWidth) / 2;
   }
   function drawPalette() {
-    palg.innerHTML = at.refs.map((r, i) => {
-      let cls = status(r);
+    const from = lo(), refs = at.refs.slice(from, hi() + 1); // exam mode: only the open section, as in the exam
+    palg.innerHTML = refs.map((r, j) => {
+      let cls = qStatus(at, r);
       if (at.instant && at.answers[r] != null) cls = at.answers[r] === Q[r].key ? "r" : "w";
-      return `<button class="${cls} ${i === at.cur ? "cur" : ""}" data-i="${i}" title="${esc(Q[r].sec)}">${i + 1}</button>`;
+      return `<button class="${cls} ${from + j === at.cur ? "cur" : ""}" data-i="${from + j}" title="${esc(Q[r].sec)}">${from + j + 1}</button>`;
     }).join("");
-    const answered = at.refs.filter(r => at.answers[r] != null).length;
-    app.querySelector("#cnt").textContent = `${answered}/${at.refs.length} answered`;
-    const tabs = app.querySelectorAll("#tabsec button");
-    tabs.forEach((b, k) => { const start = +b.dataset.i, end = k + 1 < secList.length ? secList[k + 1].i : at.refs.length; b.classList.toggle("on", at.cur >= start && at.cur < end); });
+    const c = statusCounts(at, refs);
+    app.querySelector("#cnt").textContent = `${c.ans + c.amk}/${refs.length} answered`;
+    app.querySelector("#leg").innerHTML = `<span><i style="background:#1f9d55"></i>Answered<b>${c.ans}</b></span><span><i style="background:#e0483e"></i>Not answered<b>${c.na}</b></span><span><i style="background:var(--surface2)"></i>Not visited<b>${c[""]}</b></span>` +
+      (canMark ? `<span><i style="background:#6d3fd6"></i>Marked<b>${c.mk}</b></span><span style="grid-column:1/-1"><i class="amk"></i>Answered &amp; marked (counted)<b>${c.amk}</b></span>` : "");
+    if (!cbt) app.querySelectorAll("#tabsec button").forEach((b, k) => b.classList.toggle("on", at.cur >= secList[k].i && at.cur < secEnd(k)));
   }
   function drawQ() {
     const ref = at.refs[at.cur], q = Q[ref]; at.visited[ref] = true;
@@ -645,10 +719,10 @@ function runner(id) {
       }).join("")}</div>
       ${revealed ? feedbackHTML(q, chosen) : ""}
       <div class="actions">
-        <button class="btn" id="prev" ${at.cur === 0 ? "disabled" : ""}>← Previous</button>
-        ${isMock || at.timed ? `<button class="btn" id="mark">${at.marked[ref] ? "Unmark" : "Mark for review"} &amp; next</button><button class="btn" id="clr">Clear response</button>` : ""}
+        <button class="btn" id="prev" ${at.cur === lo() ? "disabled" : ""}>← Previous</button>
+        ${canMark ? `<button class="btn" id="mark">${at.marked[ref] ? "Unmark" : "Mark for review"} &amp; next</button><button class="btn" id="clr">Clear response</button>` : ""}
         <span class="spacer"></span>
-        <button class="btn primary" id="next">${at.cur === at.refs.length - 1 ? (isMock || at.timed ? "Save" : "Finish") : (at.instant && !revealed ? "Skip →" : "Save &amp; next →")}</button>
+        <button class="btn primary" id="next">${at.cur === hi() ? (canMark ? "Save" : "Finish") : (at.instant && !revealed ? "Skip →" : "Save &amp; next →")}</button>
       </div>`;
     drawPalette(); persist();
   }
@@ -664,58 +738,85 @@ function runner(id) {
     if (at.instant) recordResult(ref, k);
     drawQ(); persist(true); // answers are saved immediately, never only on the throttled tick
   }
-  function move(i) { at.cur = Math.max(0, Math.min(at.refs.length - 1, i)); drawQ(); window.scrollTo({ top: 0 }); }
+  function move(i) { at.cur = Math.max(lo(), Math.min(hi(), i)); drawQ(); window.scrollTo({ top: 0 }); }
   function persist(force) { const now = Date.now(); if (force || now - lastSave > 3000) { lastSave = now; save(); } }
   async function submit(auto) {
-    const answered = at.refs.filter(r => at.answers[r] != null).length, marked = at.refs.filter(r => at.marked[r]).length;
-    const notVisited = at.refs.filter(r => !at.visited[r]).length;
     if (!auto) {
-      const ok = await modal(`<h2>${isMock || at.timed ? "Submit the test?" : "Finish this drill?"}</h2><table class="t"><tr><td>Answered</td><td class="num">${answered}</td></tr><tr><td>Not answered</td><td class="num">${at.refs.length - answered}</td></tr><tr><td>Marked for review</td><td class="num">${marked}</td></tr><tr><td>Not visited</td><td class="num">${notVisited}</td></tr></table>`, [{ label: "Keep going", value: false }, { label: isMock || at.timed ? "Submit" : "Finish", value: true, cls: "primary" }]);
+      const ok = await modal(`<h2>${canMark ? "Submit the test?" : "Finish this drill?"}</h2>${cbt ? `<p style="margin-top:0">This is the last section. Submitting it ends the test.</p>` : ""}${summaryTable(at, at.refs, canMark)}`,
+        [{ label: "Keep going", value: false }, { label: canMark ? "Submit" : "Finish", value: true, cls: "primary" }]);
       if (!ok) return;
     }
+    if (at.submitted) return; // the clock ran out while the question was open
     at.submitted = true; at.ended = Date.now();
     if (!at.instant) for (const r of at.refs) recordResult(r, at.answers[r]);
     save(); go("#/result/" + at.id);
   }
+  // exam mode: lock the open section after a summary of it, then open the next one
+  async function submitSection() {
+    const k = at.sec, name = secList[k].s, next = secList[k + 1].s;
+    const ok = await modal(`<h2>Submit ${esc(name)}?</h2>
+      <p style="margin-top:0">Section ${k + 1} of ${secList.length}. Once you submit it, it is locked and you can't go back to its questions. <b>${esc(next)}</b> opens next, and the clock keeps running.</p>
+      ${summaryTable(at, at.refs.slice(lo(), hi() + 1), true)}`,
+      [{ label: "Keep working", value: false }, { label: "Submit section", value: true, cls: "primary" }]);
+    if (!ok || at.submitted || at.sec !== k) return;
+    at.sec = k + 1; at.cur = secList[at.sec].i;
+    drawSections(); drawQ(); persist(true); window.scrollTo({ top: 0 });
+    toast(`${name} is submitted and locked. Now: ${next}.`);
+  }
+  const onSubmit = () => cbt && !lastSec() ? submitSection() : submit(false);
   // events
   qbox.addEventListener("click", e => {
     const o = e.target.closest(".opt"); if (o && !o.disabled) { choose(+o.dataset.k); return; }
     const id2 = e.target.closest("button")?.id;
     const ref = at.refs[at.cur];
     if (id2 === "prev") move(at.cur - 1);
-    else if (id2 === "next") { if (at.cur === at.refs.length - 1) { if (!(isMock || at.timed)) submit(); else { persist(true); toast("Saved. Use Submit when you are done."); } } else move(at.cur + 1); }
-    else if (id2 === "mark") { at.marked[ref] = !at.marked[ref]; if (at.cur < at.refs.length - 1) move(at.cur + 1); else drawQ(); persist(true); }
+    else if (id2 === "next") {
+      if (at.cur < hi()) move(at.cur + 1);
+      else if (!canMark) submit();
+      else { persist(true); toast(lastSec() ? "Saved. Use Submit test when you are done." : `Saved. That was the last question of ${secList[at.sec].s}. Use Submit section to lock it and move on.`); }
+    }
+    else if (id2 === "mark") { at.marked[ref] = !at.marked[ref]; if (at.cur < hi()) move(at.cur + 1); else drawQ(); persist(true); }
     else if (id2 === "clr") { delete at.answers[ref]; drawQ(); persist(true); }
     else if (id2 === "lang") { at.lang = at.lang === "hi" ? "en" : "hi"; drawQ(); }
     else if (id2 === "zm" || id2 === "zp") { S.settings.zoom = Math.max(0.6, Math.min(1.8, Math.round((zoom() + (id2 === "zp" ? 0.1 : -0.1)) * 10) / 10)); save(); drawQ(); }
   });
   palg.addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) { move(+b.dataset.i); app.querySelector("#side").classList.remove("open"); } });
-  app.querySelector("#tabsec")?.addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) move(+b.dataset.i); });
+  app.querySelector("#tabsec")?.addEventListener("click", e => {
+    const b = e.target.closest("button[data-i]"); if (!b) return;
+    const k = +b.dataset.k;
+    if (!cbt || k === at.sec) move(+b.dataset.i);
+    else toast(k < at.sec ? `${secList[k].s} is submitted and locked.` : `The sections open in order. Submit ${secList[at.sec].s} first.`);
+  });
   app.querySelector("#pal").onclick = () => app.querySelector("#side").classList.toggle("open");
-  app.querySelector("#sub").onclick = () => submit(false);
+  for (const b of app.querySelectorAll("#sub, #sub2")) b.onclick = onSubmit;
   const onKey = e => {
     if (e.target.matches("input,select,textarea") || document.querySelector(".modal-bg")) return;
     if (/^[1-4]$/.test(e.key)) choose(+e.key);
-    else if (e.key === "ArrowRight" || e.key === "Enter") { if (at.cur < at.refs.length - 1) move(at.cur + 1); }
+    else if (e.key === "ArrowRight" || e.key === "Enter") { if (at.cur < hi()) move(at.cur + 1); }
     else if (e.key === "ArrowLeft") move(at.cur - 1);
-    else if (e.key.toLowerCase() === "m" && (isMock || at.timed)) { const r = at.refs[at.cur]; at.marked[r] = !at.marked[r]; drawQ(); persist(true); }
-    else if (e.key.toLowerCase() === "c" && (isMock || at.timed)) { delete at.answers[at.refs[at.cur]]; drawQ(); persist(true); }
+    else if (e.key.toLowerCase() === "m" && canMark) { const r = at.refs[at.cur]; at.marked[r] = !at.marked[r]; drawQ(); persist(true); }
+    else if (e.key.toLowerCase() === "c" && canMark) { delete at.answers[at.refs[at.cur]]; drawQ(); persist(true); }
   };
   document.addEventListener("keydown", onKey);
-  // timer
+  // timer: it stops while paused (in both mock modes, though the real exam can't be paused) and while this page is closed or hidden
   let paused = false;
-  const tm = app.querySelector("#tm");
+  const tm = app.querySelector("#tm"), pz = app.querySelector("#pz");
   const drawTimer = () => { if (tm) { tm.textContent = (paused ? "⏸ " : "") + fmt(at.remaining); tm.classList.toggle("low", at.remaining <= 300); } };
-  if (at.total) {
-    app.querySelector("#pz").onclick = () => { paused = !paused; app.querySelector("#pz").textContent = paused ? "Resume" : "Pause"; qbox.style.filter = paused ? "blur(6px)" : ""; drawTimer(); };
-  }
+  if (pz) pz.onclick = () => { paused = !paused; pz.textContent = paused ? "Resume" : "Pause"; qbox.style.filter = paused ? "blur(6px)" : ""; drawTimer(); };
   tick = setInterval(() => {
     if (paused || document.hidden) return;
     const ref = at.refs[at.cur]; at.time[ref] = (at.time[ref] || 0) + 1;
-    if (at.total) { at.remaining--; drawTimer(); if (at.remaining <= 0) { clearInterval(tick); toast("Time is up — test submitted."); submit(true); return; } }
+    if (at.total) {
+      at.remaining--; drawTimer();
+      if (at.remaining <= 0) {
+        clearInterval(tick);
+        document.querySelectorAll(".modal-bg").forEach(m => m.remove()); // a pending "Submit?" question no longer applies
+        toast("Time is up — test submitted."); submit(true); return;
+      }
+    }
     persist();
   }, 1000);
-  drawTimer(); drawQ();
+  drawTimer(); drawSections(); drawQ();
   cleanup = () => { clearInterval(tick); document.removeEventListener("keydown", onKey); save(); LIVE = null; };
 }
 
@@ -739,7 +840,7 @@ function result(id) {
   }
   const wrong = at.refs.filter(x => at.answers[x] != null && at.answers[x] !== Q[x].key).length;
   app.innerHTML = `<div class="row"><h1 style="margin:0">${esc(at.title)} — result</h1><span class="spacer"></span><a class="btn sm" href="#/history">← All attempts</a></div>
-  <p class="muted small" style="margin:4px 0 14px">${isMock ? "Full mock" : at.timed ? "Timed drill" : "Drill"} · submitted ${esc(whenStr(at.ended || at.started))} · saved in this browser until you delete it</p>
+  <p class="muted small" style="margin:4px 0 14px">${isMock ? (at.cbt ? "Full mock in exam mode (sections locked in turn)" : "Full mock") : at.timed ? "Timed drill" : "Drill"} · submitted ${esc(whenStr(at.ended || at.started))} · saved in this browser until you delete it</p>
   <div class="grid g4">
     <div class="card stat"><div class="v">${n2(r.all.net)}<span class="muted small"> / ${r.all.n}</span></div><div class="l">net score (+1 / −0.25)</div></div>
     <div class="card stat"><div class="v">${r.all.c} <span class="small" style="color:var(--green)">✓</span> ${r.all.w} <span class="small" style="color:var(--red)">✗</span></div><div class="l">${r.all.n - r.all.att} not answered</div></div>
@@ -757,7 +858,7 @@ function result(id) {
     <a class="btn primary" href="#/review/${at.id}/wrong">Review wrong answers</a>
     <a class="btn" href="#/review/${at.id}/all">Review all</a>
     <a class="btn" href="#/review/${at.id}/skipped">Not answered</a>
-    ${at.kind === "mock" ? `<button class="btn" onclick="startMock('${at.pid}')">Retake</button>` : ""}
+    ${at.kind === "mock" ? `<button class="btn" onclick="openMock('${at.pid}')">Retake</button>` : ""}
     <span class="spacer"></span>
     <button class="btn danger" id="del">Delete this attempt</button>
   </div>`;
@@ -901,7 +1002,7 @@ function historyView() {
   const shown = done.filter(a => HF.kind === "all" || (HF.kind === "mock") === (a.kind === "mock"));
   for (const id of [...HF.sel]) if (!shown.some(a => a.id === id)) HF.sel.delete(id);
   const kb = Math.max(1, Math.round((readStored() || "").length / 1024));
-  const kindPill = a => a.kind === "mock" ? '<span class="pill blue">Full mock</span>' : `<span class="pill">${a.timed ? "Timed drill" : "Drill"}</span>`;
+  const kindPill = a => a.kind === "mock" ? `<span class="pill blue">Full mock${a.cbt ? " · exam mode" : ""}</span>` : `<span class="pill">${a.timed ? "Timed drill" : "Drill"}</span>`;
   const row = a => { const r = score(a); return `<tr>
     <td><input type="checkbox" data-sel="${a.id}" ${HF.sel.has(a.id) ? "checked" : ""} aria-label="Select this attempt"></td>
     <td class="small">${esc(whenStr(a.ended || a.started))}</td>
@@ -912,7 +1013,7 @@ function historyView() {
     <td class="num hm">${fmt(r.all.time)}</td>
     <td class="num acts"><a class="btn sm" href="#/result/${a.id}">Result</a> <a class="btn sm" href="#/review/${a.id}/all">Review</a> <button class="btn sm danger" data-del="${a.id}">Delete</button></td></tr>`; };
   const liveRow = a => `<tr><td class="small">${esc(whenStr(a.started))}</td><td><b>${esc(a.title)}</b> ${kindPill(a)}</td>
-    <td class="num">${a.refs.filter(r => a.answers[r] != null).length} / ${a.refs.length} answered</td><td class="num hm">${a.total ? fmt(a.remaining) + " left" : ""}</td>
+    <td class="num">${a.refs.filter(r => a.answers[r] != null).length} / ${a.refs.length} answered${a.cbt ? `<div class="muted small">on section ${(a.sec | 0) + 1} of ${sectionStarts(a.refs).length}</div>` : ""}</td><td class="num hm">${a.total ? fmt(a.remaining) + " left" : ""}</td>
     <td class="num acts"><a class="btn sm primary" href="#/exam/${a.id}">Resume</a> <button class="btn sm danger" data-del="${a.id}">Delete</button></td></tr>`;
   app.innerHTML = `<h1>History</h1>
   <p class="muted">Every test you finish is kept here. Open its result as you saw it when you submitted, or go through your answers with the question palette. Saved in this browser only (${kb} KB): the website and a copy opened from your computer keep separate histories, and a private window forgets everything when it closes. <a href="#/settings">Export a backup</a> to keep a copy.</p>
@@ -965,6 +1066,7 @@ function facts() {
       <tr><td>Pay</td><td>Level 7 (₹44,900–1,42,400)</td></tr>
       <tr><td>Exam dates</td><td>27, 28, 30 Nov and 1, 2, 3, 4 Dec 2026 · shifts 9–11, 1–3, 5–7 (shift on your e-admit card)</td></tr>
       <tr><td>Pattern</td><td>One-tier CBT, 200 MCQs, 200 marks, <b>2 hours</b>, +1 / <b>−0.25</b></td></tr>
+      <tr><td>Navigation (2026)</td><td>Sections open in a <b>fixed order</b>. You <b>submit a section to lock it</b> and move on, and a locked section can't be opened again. The 2 hours cover the whole paper. <span class="muted small">This is reported for the 2026 CBTs. DSSSB's notices point to page 2 of the e-admit card for the exam instructions. Practise it in a mock's exam mode.</span></td></tr>
       <tr><td>Section A (100)</td><td>General Awareness, Reasoning, Arithmetic, Hindi, English — 20 each</td></tr>
       <tr><td>Section B (100)</td><td>Computer Science "including questions on teaching methodology / B.Ed."</td></tr>
     </table></div>
@@ -997,6 +1099,7 @@ function facts() {
   <div class="card" style="margin-top:16px"><h2>Sources</h2><ul class="small">
     <li>DSSSB Advertisement 03/2026 (vacancy notice dated 29/05/2026): post details, exam scheme, qualifying marks, tie-break rules.</li>
     <li>DSSSB exam schedule notice of 7 Oct 2026 (as reported by PW): exam dates and shift timings.</li>
+    <li>Section lock in the 2026 CBTs: reported by exam-news and coaching sites for the exams from 27 Oct 2026. DSSSB's general instructions for 2026 online exams (notice of 12 Feb 2026) and the 7 Oct 2026 schedule don't describe it. They point to the exam instructions on page 2 of the e-admit card, which decide if anything differs.</li>
     <li>DSSSB response sheets of 24–25 Jun 2023 and 7 Feb 2024 (Adda247 copies): questions and official keys.</li>
     <li>yourmocktest.com transcriptions of the 12 Sep 2025 and 2021 papers (questions and answer keys only).</li>
     <li>Adda247 report on the 39/22 result: cut-off marks.</li>

@@ -14,9 +14,13 @@ Many TGT CS "PYQ" collections are re-typed with errors, attributed to the wrong 
 
 - **Full mock tests**
   - Exam-style setup: 200 questions, 120 minutes, +1 / −0.25 marking, in the paper's original section order.
-  - CBT-style question palette with four states (answered, not answered, marked, answered & marked) and section tabs.
-  - Pause, and auto-submit when time runs out.
-  - A test in progress survives a page reload.
+  - Two modes, chosen when you start:
+    - **Exam mode (CBT)** follows the section lock reported for DSSSB's 2026 exams. The paper's 11 sections open one at a time, in order. You submit a section, after a summary of it, to lock it and open the next, and a locked section can't be reopened. One 120-minute clock covers the whole paper, and the palette shows only the open section.
+    - **Practice mode** lets you move freely between all 200 questions.
+  - Both modes have a Pause button, though the real exam can't be paused.
+  - CBT-style question palette with five states (not visited, not answered, answered, marked, answered & marked), a count for each, and section tabs.
+  - Auto-submit when time runs out.
+  - A test in progress survives a page reload, including the sections already locked.
 - **Result analysis**
   - Score and time for each section, plus Section A and Section B totals.
   - Qualifying check from Advt. 03/2026: 40 / 35 / 30 % applied to Section B *and* to the total.
