@@ -279,13 +279,19 @@ const Q = {};
 for (const p of PAPERS) for (const q of D.questions[p.id]) { q.pid = p.id; q.ref = p.id + "#" + q.n; Q[q.ref] = q; }
 // A later copy of an identical question carries `dup` (the first occurrence's ref). Copies stay
 // in their own paper's mock but are left out of drills and counts, so no question shows up twice.
-const ALL_REFS = Object.keys(Q).filter(r => !Q[r].dup);
+// Papers written for this site (kind "sample") and the questions recalled from the 2026 shifts (kind
+// "recalled") are mocks only: drills, topic counts and the PYQ totals use the real papers.
+const isReal = pid => PMAP[pid].kind === "crop" || PMAP[pid].kind === "text";
+const ALL_REFS = Object.keys(Q).filter(r => !Q[r].dup && isReal(Q[r].pid));
 const SECTIONS = ["Reasoning","General Awareness","Arithmetic","English","Hindi","Discipline 1","Discipline 2","Discipline 3","Discipline 4","Discipline 5","Teaching Methodology"];
 const PART_A = SECTIONS.slice(0, 5), PART_B = SECTIONS.slice(5);
 const QUAL = { UR: 40, EWS: 40, OBC: 35, SC: 30, ST: 30, PwBD: 30 };
 const CUTOFF_3922 = { UR: 128.04, EWS: 108.88, OBC: 114.01, SC: 110.17, ST: 103.09 };
 const REPO = "https://github.com/aafaque2/dsssb-tgt-cs-prep";
 const MOCK_ORDER = ["2025-09-12-s1","2023-06-24-s3","2023-06-25-s1","2023-06-25-s2","2021-08-01-s2","2021-08-07-s1","2021-08-07-s2","2024-02-07-s2"];
+const NEW_ORDER = ["2026-recalled", "sample-1", "sample-2"].filter(id => PMAP[id]); // the 2026 mocks, listed first on Mocks
+const mockSecs = p => p.count >= 200 ? 7200 : Math.round(p.count * 36 / 60) * 60; // 36 s a question, as in the real paper
+const KIND_PILL = { crop: ["green", "Official key ✓"], text: ["amber", "Transcribed · source key"], sample: ["blue", "Sample paper · written for this site"], recalled: ["amber", "2026 · memory-based"] };
 
 /* ======================================================================= store */
 const KEY = "tgtcs41.v1";
@@ -386,6 +392,8 @@ function zoom() { return S.settings.zoom || 1; }
 const CROP_SCALE = 0.8; // crops are rendered at 2x PDF size; 0.8 keeps the small 2023 print readable
 function stemHTML(q, lang) {
   if (q.note) return `<div class="note" style="margin:0 0 10px">⚠ ${esc(q.note)}</div>` + stemHTML(Object.assign({}, q, { note: null }), lang);
+  // 2026 recalled questions: where the question was reported, and how much of it was recalled
+  if (q.rep) return `<div class="muted small" style="margin:0 0 8px">Reported from ${esc(q.rep)} · ${q.how === "r" ? "recalled question; wording tidied" : "only the topic was recalled; question rebuilt for this site"}</div>` + stemHTML(Object.assign({}, q, { rep: null }), lang);
   if (q.stem) { const w = Math.round(q.stem[0] * CROP_SCALE * zoom()); return `<div class="qpaper"><img src="img/${q.pid}/${q.n}.png" width="${w}" alt="Question ${q.n}" loading="lazy"></div>`; }
   const h = lang === "hi" && q.hi ? q.hi : q.html;
   // comprehension questions: the shared passage (stored once per paper) comes first
@@ -401,12 +409,13 @@ function optHTML(q, k, lang) {
 function explHTML(q) {
   if (!q.ex) return "";
   const own = !q.exsrc; // published explanations are written for this site; exsrc = local add-on file
-  const keyName = PMAP[q.pid].kind === "crop" ? "the official DSSSB key" : "the source's key";
+  const keyName = { crop: "the official DSSSB key", text: "the source's key", sample: "this site's key", recalled: "the answer worked out for this site" }[PMAP[q.pid].kind] || "the paper's key";
   return `<div class="exbox${q.kw ? " kw" : ""}"><div class="exhead" title="${own ? `Written for this site. The answer shown is always ${keyName}; ⚠ marks where the explanation questions that key.` : "From the source site (local add-on file)."}">Explanation${own ? "" : " · source site"}${q.kw ? ' <span class="pill amber">key disputed ⚠</span>' : ""}</div><div class="qhtml small">${q.ex}</div></div>`;
 }
 function provenance(q) {
   const p = PMAP[q.pid];
-  return `<span class="pill ${p.kind === "crop" ? "green" : "amber"}" title="${esc(p.keyNote)}">${p.kind === "crop" ? "Official key ✓" : "Source key"}</span>` +
+  const pill = { crop: ["green", "Official key ✓"], text: ["amber", "Source key"], sample: ["blue", "Sample paper"], recalled: ["amber", "2026 · memory-based"] }[p.kind] || ["", p.kind];
+  return `<span class="pill ${pill[0]}" title="${esc(p.keyNote)}">${pill[1]}</span>` +
     (q.qid ? ` <span class="pill" title="DSSSB Question ID">QID ${esc(q.qid)}</span>` : "");
 }
 
@@ -451,6 +460,7 @@ function home() {
     <div class="card">
       <h2>Do next</h2>
       <div class="list">
+        ${NEW_ORDER.length ? `<div class="paperrow"><div class="meta"><b>New: 2026 recalled questions and two sample papers</b><div class="muted small">What candidates of the 27–30 Nov shifts recalled, plus full papers in the 2026 pattern</div></div><a class="btn primary" href="#/mocks">Open</a></div>` : ""}
         ${nextPaper ? `<div class="paperrow"><div class="meta"><b>Full mock: ${esc(PMAP[nextPaper].title)}</b><div class="muted small">200 questions · 120 min · ${esc(PMAP[nextPaper].post)} ${PMAP[nextPaper].kind === "crop" ? "· official key" : ""}</div></div><button class="btn primary" onclick="openMock('${nextPaper}')">Start</button></div>` : `<div class="muted">All papers attempted once — retake the ones with the lowest score.</div>`}
         ${weak.length ? `<div class="paperrow"><div class="meta"><b>Drill your weakest: ${weak.map(w => esc(w.s)).join(", ")}</b><div class="muted small">${weak.map(w => `${esc(w.s)} ${Math.round(w.a * 100)}%`).join(" · ")}</div></div><button class="btn" onclick="quickDrill(${esc(JSON.stringify(weak.map(w => w.s)))})">Drill 20</button></div>` : ""}
         ${mistakes().length ? `<div class="paperrow"><div class="meta"><b>Re-attempt your mistakes</b><div class="muted small">${mistakes().length} questions you got wrong last time</div></div><a class="btn" href="#/mistakes">Open</a></div>` : ""}
@@ -472,11 +482,11 @@ function home() {
     <h2>Suggested plan for the days left</h2>
     ${planHTML(dl, mocksDone)}
   </div>
-  <p class="footer-note">All ${ALL_REFS.length} questions are from real DSSSB TGT Computer Science papers. Questions from official response sheets are shown exactly as printed, with the official key. Details are under <a href="#/facts">Exam facts</a>.<br>Free and independent — not affiliated with DSSSB. Your progress stays in this browser. Found a wrong key? <a href="${REPO}/issues" target="_blank" rel="noopener">Report it on GitHub</a>.</p>`;
+  <p class="footer-note">All ${ALL_REFS.length} practice questions are from real DSSSB TGT Computer Science papers; the 2026 recalled questions and the sample papers are separate, clearly labelled mocks. Questions from official response sheets are shown exactly as printed, with the official key. Details are under <a href="#/facts">Exam facts</a>.<br>Free and independent — not affiliated with DSSSB. Your progress stays in this browser. Found a wrong key? <a href="${REPO}/issues" target="_blank" rel="noopener">Report it on GitHub</a>.</p>`;
 }
 function historyTable(list) {
-  return `<table class="t"><thead><tr><th>Date</th><th>Paper</th><th class="num">Net /200</th><th class="num">Section A</th><th class="num">Section B</th><th class="num">Accuracy</th><th></th></tr></thead><tbody>${list.map(a => {
-    const r = score(a); return `<tr><td>${new Date(a.ended).toLocaleDateString()}</td><td>${esc(a.title)}</td><td class="num"><b>${n2(r.all.net)}</b></td><td class="num">${n2(r.A.net)}</td><td class="num">${n2(r.B.net)}</td><td class="num">${pct(r.all.c, r.all.att)}%</td><td><a href="#/result/${a.id}">Result</a> · <a href="#/review/${a.id}">Review</a></td></tr>`;
+  return `<table class="t"><thead><tr><th>Date</th><th>Paper</th><th class="num">Net</th><th class="num">Section A</th><th class="num">Section B</th><th class="num">Accuracy</th><th></th></tr></thead><tbody>${list.map(a => {
+    const r = score(a); return `<tr><td>${new Date(a.ended).toLocaleDateString()}</td><td>${esc(a.title)}</td><td class="num"><b>${n2(r.all.net)}</b><span class="muted small"> /${r.all.n}</span></td><td class="num">${n2(r.A.net)}</td><td class="num">${n2(r.B.net)}</td><td class="num">${pct(r.all.c, r.all.att)}%</td><td><a href="#/result/${a.id}">Result</a> · <a href="#/review/${a.id}">Review</a></td></tr>`;
   }).join("")}</tbody></table>`;
 }
 function planHTML(dl, done) {
@@ -499,19 +509,25 @@ function planHTML(dl, done) {
 /* ======================================================================= mocks list */
 function mocks() {
   const done = Object.values(S.attempts).filter(a => a.kind === "mock");
-  app.innerHTML = `<h1>Full mock tests</h1>
-  <p class="muted">Each paper is a complete real DSSSB TGT Computer Science shift: 200 questions, 120 minutes, +1 / −0.25, in the original section order. Directorate of Education papers come first because Post 41/26 is a DoE post.</p>
-  <p class="muted">Take a mock in <b>exam mode</b>, under the 2026 CBT rules: the sections open one at a time in the paper's order, and each is locked once you submit it. Or take it in <b>practice mode</b>, where you can move freely between sections. You choose the mode when you start, and you can pause in both.</p>
-  <div class="list">${MOCK_ORDER.map(id => {
+  const card = id => {
     const p = PMAP[id]; const atts = done.filter(a => a.pid === id); const live = atts.find(a => !a.submitted);
     const fin = atts.filter(a => a.submitted).sort((a, b) => b.ended - a.ended).map(a => ({ a, net: score(a).all.net })); const best = fin.map(x => x.net);
     const past = fin.length ? `<div class="small" style="margin-top:6px">Your attempts: ${fin.slice(0, 4).map(x => `<a href="#/result/${x.a.id}"${x.a.cbt ? ' title="Exam mode: sections locked"' : ""}>${esc(shortDate(x.a.ended))} · ${n2(x.net)}${x.a.cbt ? " · exam mode" : ""}</a>`).join(" · ")}${fin.length > 4 ? ` · <a href="#/history">${fin.length - 4} more</a>` : ""}</div>` : "";
+    const pill = KIND_PILL[p.kind] || ["", p.kind];
     return `<div class="card paperrow"><div class="meta">
-      <div class="row" style="gap:8px"><b style="font-size:1.05rem">${esc(p.title)}</b><span class="pill blue">Post ${esc(p.post)}</span>${p.kind === "crop" ? '<span class="pill green">Official key ✓</span>' : '<span class="pill amber">Transcribed · source key</span>'}${best.length ? `<span class="pill">best ${n2(Math.max(...best))}/200</span>` : ""}</div>
-      <div class="muted small" style="margin-top:4px">${esc(p.dept)} · ${esc(p.time)}</div>
+      <div class="row" style="gap:8px"><b style="font-size:1.05rem">${esc(p.title)}</b><span class="pill blue">Post ${esc(p.post)}</span><span class="pill ${pill[0]}">${pill[1]}</span>${best.length ? `<span class="pill">best ${n2(Math.max(...best))}/${p.count}</span>` : ""}</div>
+      <div class="muted small" style="margin-top:4px">${esc(p.dept)} · ${p.count} questions · ${Math.round(mockSecs(p) / 60)} min${p.kind === "sample" ? "" : " · " + esc(p.time)}</div>
       <div class="small" style="margin-top:4px">${esc(p.source)}. ${esc(p.keyNote)} ${p.sectionNote ? esc(p.sectionNote) : ""}</div>${past}
     </div><div class="row">${live ? `<a class="btn primary" href="#/exam/${live.id}">Resume${live.cbt ? " (exam mode)" : ""}</a>` : ""}<button class="btn ${live ? "" : "primary"}" onclick="openMock('${id}')">${atts.length ? "New attempt" : "Start"}</button></div></div>`;
-  }).join("")}</div>`;
+  };
+  app.innerHTML = `<h1>Full mock tests</h1>
+  <p class="muted">Take a mock in <b>exam mode</b>, under the 2026 CBT rules: the sections open one at a time in the paper's order, and each is locked once you submit it. Or take it in <b>practice mode</b>, where you can move freely between sections. You choose the mode when you start, and you can pause in both.</p>
+  ${NEW_ORDER.length ? `<h2 style="margin-top:18px">2026 exam</h2>
+  <p class="muted small">The questions candidates recalled from the shifts held on 27, 28 and 30 Nov 2026, and two full sample papers written for this site in the 2026 pattern: the sections are in the 2026 order, and Section B has the 2026 mix (Visual Basic 6, PHP, business and accounting, and physics alongside core CS). They are not DSSSB papers, so drills and the PYQ counts leave them out.</p>
+  <div class="list">${NEW_ORDER.map(card).join("")}</div>
+  <h2 style="margin-top:18px">Real previous-year papers</h2>` : ""}
+  <p class="muted small">Each is a complete real DSSSB TGT Computer Science shift: 200 questions, 120 minutes, +1 / −0.25, in the original section order. Directorate of Education papers come first because Post 41/26 is a DoE post.</p>
+  <div class="list">${MOCK_ORDER.map(card).join("")}</div>`;
 }
 // A section the source copied from another paper (`borrowed`) is shown as the original questions
 const mockRefs = pid => D.questions[pid].map(q => q.borrowed && Q[q.dup] ? q.dup : q.ref);
@@ -522,8 +538,8 @@ async function openMock(pid) {
   const mode = S.settings.mockMode === "free" ? "free" : "cbt";
   const order = secs.map((x, k) => `${esc(x.s)} <span class="muted">(${(k + 1 < secs.length ? secs[k + 1].i : refs.length) - x.i})</span>`).join(" → ");
   const ok = await modal(`<h2 style="margin-bottom:2px">${esc(p.title)}</h2>
-    <p class="muted small" style="margin:0">Full mock · ${refs.length} questions · 120 minutes · +1 / −0.25</p>
-    <label class="modeopt"><input type="radio" name="mm" value="cbt" ${mode === "cbt" ? "checked" : ""}><span><b>Exam mode (CBT)</b><br><span class="small">Like the 2026 DSSSB exam. The sections open one at a time, in the order below. Submit a section to lock it and move to the next one. Once a section is locked, you can't go back to it. One 120-minute clock runs for the whole paper. You can pause it here, though you can't in the exam.</span></span></label>
+    <p class="muted small" style="margin:0">Full mock · ${refs.length} questions · ${Math.round(mockSecs(p) / 60)} minutes · +1 / −0.25</p>
+    <label class="modeopt"><input type="radio" name="mm" value="cbt" ${mode === "cbt" ? "checked" : ""}><span><b>Exam mode (CBT)</b><br><span class="small">Like the 2026 DSSSB exam. The sections open one at a time, in the order below. Submit a section to lock it and move to the next one. Once a section is locked, you can't go back to it. One ${Math.round(mockSecs(p) / 60)}-minute clock runs for the whole paper. You can pause it here, though you can't in the exam.</span></span></label>
     <label class="modeopt"><input type="radio" name="mm" value="free" ${mode === "free" ? "checked" : ""}><span><b>Practice mode</b><br><span class="small">Move freely between all ${refs.length} questions and sections, and pause when you need to.</span></span></label>
     <p class="small" style="margin:14px 0 0"><b>Section order:</b> ${order}</p>
     <p class="small muted" style="margin:8px 0 0">These are the exam-mode rules as reported for 2026. The official instructions are on page 2 of your e-admit card.</p>`,
@@ -535,7 +551,7 @@ async function openMock(pid) {
 // cbt: exam mode. `sec` is the index of the open section; every section before it is locked.
 function startMock(pid, cbt = false) {
   const p = PMAP[pid];
-  const at = { id: uid("m"), kind: "mock", pid, title: p.title, refs: mockRefs(pid), answers: {}, marked: {}, visited: {}, time: {}, cur: 0, total: 7200, remaining: 7200, instant: false, started: Date.now(), submitted: false, lang: "en" };
+  const at = { id: uid("m"), kind: "mock", pid, title: p.title, refs: mockRefs(pid), answers: {}, marked: {}, visited: {}, time: {}, cur: 0, total: mockSecs(p), remaining: mockSecs(p), instant: false, started: Date.now(), submitted: false, lang: "en" };
   if (cbt) { at.cbt = true; at.sec = 0; }
   S.attempts[at.id] = at; save(); go("#/exam/" + at.id);
 }
@@ -652,7 +668,7 @@ function runner(id) {
   const submitLabel = () => cbt && !lastSec() ? "Submit section" : canMark ? "Submit test" : "Finish";
   app.innerHTML = `
   <div class="examhead">
-    <div><b>${esc(at.title)}</b><div class="muted small" id="mode">${isMock ? (at.cbt ? "Full mock · exam mode" : "Full mock · practice mode") + " · 200 questions · +1 / −0.25" : at.instant ? "Practice · instant feedback" : "Timed practice · +1 / −0.25"}</div></div>
+    <div><b>${esc(at.title)}</b><div class="muted small" id="mode">${isMock ? (at.cbt ? "Full mock · exam mode" : "Full mock · practice mode") + ` · ${at.refs.length} questions · +1 / −0.25` : at.instant ? "Practice · instant feedback" : "Timed practice · +1 / −0.25"}</div></div>
     <span class="spacer"></span>
     ${at.total ? `<span class="timer" id="tm" title="Time left for the whole paper"></span><button class="btn sm" id="pz">Pause</button>` : ""}
     <button class="btn sm palbtn" id="pal">Palette</button>
@@ -828,7 +844,8 @@ function result(id) {
   const r = score(at); const cat = S.settings.category; const th = QUAL[cat];
   const isMock = at.kind === "mock";
   const accCell = b => b.att ? pct(b.c, b.att) + "%" : "—";
-  const secRows = SECTIONS.filter(s => r.sec[s]).map(s => { const b = r.sec[s]; return `<tr><td>${esc(s)}</td><td class="num">${b.n}</td><td class="num">${b.att}</td><td class="num">${b.c}</td><td class="num">${b.w}</td><td class="num"><b>${n2(b.net)}</b></td><td class="num">${accCell(b)}</td><td class="num">${fmt(b.time)}</td></tr>`; }).join("");
+  const secOrder = isMock && PMAP[at.pid] ? PMAP[at.pid].sections.map(x => x.name) : SECTIONS; // a paper's own section order
+  const secRows = secOrder.filter(s => r.sec[s]).map(s => { const b = r.sec[s]; return `<tr><td>${esc(s)}</td><td class="num">${b.n}</td><td class="num">${b.att}</td><td class="num">${b.c}</td><td class="num">${b.w}</td><td class="num"><b>${n2(b.net)}</b></td><td class="num">${accCell(b)}</td><td class="num">${fmt(b.time)}</td></tr>`; }).join("");
   let qual = "";
   if (isMock && r.all.n === 200) {
     const bOk = r.B.net >= th, tOk = r.all.net >= th * 2;
@@ -1067,6 +1084,7 @@ function facts() {
       <tr><td>Exam dates</td><td>27, 28, 30 Nov and 1, 2, 3, 4 Dec 2026 · shifts 9–11, 1–3, 5–7 (shift on your e-admit card)</td></tr>
       <tr><td>Pattern</td><td>One-tier CBT, 200 MCQs, 200 marks, <b>2 hours</b>, +1 / <b>−0.25</b></td></tr>
       <tr><td>Navigation (2026)</td><td>Sections open in a <b>fixed order</b>. You <b>submit a section to lock it</b> and move on, and a locked section can't be opened again. The 2 hours cover the whole paper. <span class="muted small">This is reported for the 2026 CBTs. DSSSB's notices point to page 2 of the e-admit card for the exam instructions. Practise it in a mock's exam mode.</span></td></tr>
+      <tr><td>Section order (2026)</td><td>General Awareness → Reasoning → Arithmetic → Hindi → English, then Discipline 1–4 (20 each), Discipline 5 (10) and Teaching Methodology (10). <span class="muted small">As candidates of the 27–30 Nov 2026 shifts report it. The sample papers and the recalled-questions paper under <a href="#/mocks">Mock tests</a> use this order.</span></td></tr>
       <tr><td>Section A (100)</td><td>General Awareness, Reasoning, Arithmetic, Hindi, English — 20 each</td></tr>
       <tr><td>Section B (100)</td><td>Computer Science "including questions on teaching methodology / B.Ed."</td></tr>
     </table></div>

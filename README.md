@@ -1,6 +1,6 @@
 # DSSSB TGT Computer Science: real PYQ practice
 
-A free practice platform for the **DSSSB TGT Computer Science** exam (Post Code **41/26**, Advt. **03/2026**). It is built **only from real previous-year papers**: 1,578 unique questions from 8 actual DSSSB shifts, with full timed mocks, topic drills, a mistakes notebook, an explanation for every question, 21 ranked cheat sheets, and hand-picked videos and notes for every topic. There's no sign-up, and it works offline.
+A free practice platform for the **DSSSB TGT Computer Science** exam (Post Code **41/26**, Advt. **03/2026**). It is built **from real previous-year papers**: 1,578 unique questions from 8 actual DSSSB shifts, with full timed mocks, topic drills, a mistakes notebook, an explanation for every question, 21 ranked cheat sheets, and hand-picked videos and notes for every topic. For the 2026 exam it also has the **questions candidates recalled from the shifts held on 27–30 Nov 2026** and **two full sample papers in the 2026 pattern**, all clearly labelled. There's no sign-up, and it works offline.
 
 ### ▶ **Live site: https://aafaque2.github.io/dsssb-tgt-cs-prep/**
 
@@ -21,6 +21,15 @@ Many TGT CS "PYQ" collections are re-typed with errors, attributed to the wrong 
   - CBT-style question palette with five states (not visited, not answered, answered, marked, answered & marked), a count for each, and section tabs.
   - Auto-submit when time runs out.
   - A test in progress survives a page reload, including the sections already locked.
+- **2026 mocks** (listed first under Mock tests). They are kept out of drills and the PYQ counts, because they are not DSSSB papers.
+  - **2026 shifts: questions candidates recalled** (189 questions, 113 minutes): what candidates of the 27, 28 and 30 Nov 2026 shifts reported in public exam-review videos and comments.
+    - Each question shows the shift it was reported from.
+    - It is marked either as a recalled question (wording tidied) or as one where only the topic was recalled and the question was rebuilt here.
+    - The options, answers and explanations are written for this site and checked.
+  - **Sample papers 1 and 2**: two full 200-question papers written for this site as a likely 2026 paper.
+    - Sections follow the 2026 order that candidates report: GA → Reasoning → Arithmetic → Hindi → English → Discipline 1–5 → Teaching Methodology.
+    - Section B follows the 2026 mix: about 40 core CS questions, plus C/C++/Java, Visual Basic 6, PHP and web, business and accounting, physics and maths.
+    - Every question has a key and an explanation.
 - **Result analysis**
   - Score and time for each section, plus Section A and Section B totals.
   - Qualifying check from Advt. 03/2026: 40 / 35 / 30 % applied to Section B *and* to the total.
@@ -129,6 +138,7 @@ There are no accounts, cookies, analytics or third-party requests: the site is p
 - Transcribed papers can contain transcription slips (e.g. a missing `#include` header or a missing comma in code). They are labelled **Source key**.
   - The reading-comprehension passages (English Q76–80, Hindi Q96–100) and lost underlines have been restored from the source pages.
   - 6 questions whose source is incomplete or damaged carry a note above the question: 12 Sep 2025 Q175 and Q177; 1 Aug 2021 Q60; 7 Aug 2021 Shift 1 Q137; 7 Aug 2021 Shift 2 Q15 and Q52.
+- The 2026 recalled questions are memory-based: candidates rarely remember exact wording, options or numbers. Treat them as a guide to what is being asked, not as the official paper.
 - Topic tags come from keyword rules on the question text and are approximate.
 - Cheat-sheet rankings come from the auto-tagged topic counts, so they are a guide, not a guarantee of what will be asked.
 - Not included yet: 24 Jun 2023 Shift 2, 12 Sep 2025 Shifts 2–3, 13 Sep 2025 Shift 3, and the 2017 paper.
@@ -155,5 +165,6 @@ This is an independent, non-commercial study aid. It is **not affiliated with DS
 
 - The response-sheet papers were taken from freely available PDF copies published by Adda247.
 - The transcribed papers come from yourmocktest.com (questions and answer keys only).
+- The 2026 recalled questions are compiled from candidates' recollections shared publicly after their exams. Their wording, options and explanations are this site's.
 
 If you hold rights to any of this material and want it removed, please open an issue.
