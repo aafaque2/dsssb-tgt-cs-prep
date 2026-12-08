@@ -79,6 +79,10 @@ table.t th{color:var(--muted);font-weight:600;font-size:.82rem}
 .list{display:grid;gap:10px}
 .paperrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .paperrow .meta{flex:1;min-width:220px}
+/* a 2026 paper from DSSSB's own answer-key sheet: the most trusted source, so it stands out */
+.card.official{border:2px solid var(--green);background:linear-gradient(180deg,var(--green-soft),var(--surface) 150px)}
+.paperrow.official:not(.card){border:1.5px solid var(--green);background:var(--green-soft);border-radius:10px;padding:10px 12px}
+.trust{font-weight:700;color:var(--green);margin-bottom:4px}
 .note{border-left:3px solid var(--amber);background:var(--amber-soft);padding:10px 12px;border-radius:8px;font-size:.9rem}
 .note.blue{border-color:var(--primary);background:var(--primary-soft)}
 .note.green{border-color:var(--green);background:var(--green-soft)}
@@ -288,10 +292,13 @@ const PART_A = SECTIONS.slice(0, 5), PART_B = SECTIONS.slice(5);
 const QUAL = { UR: 40, EWS: 40, OBC: 35, SC: 30, ST: 30, PwBD: 30 };
 const CUTOFF_3922 = { UR: 128.04, EWS: 108.88, OBC: 114.01, SC: 110.17, ST: 103.09 };
 const REPO = "https://github.com/aafaque2/dsssb-tgt-cs-prep";
-const MOCK_ORDER = ["2025-09-12-s1","2023-06-24-s3","2023-06-25-s1","2023-06-25-s2","2021-08-01-s2","2021-08-07-s1","2021-08-07-s2","2024-02-07-s2"];
+const MOCK_ORDER = ["2026-12-02-s3","2025-09-12-s1","2023-06-24-s3","2023-06-25-s1","2023-06-25-s2","2021-08-01-s2","2021-08-07-s1","2021-08-07-s2","2024-02-07-s2"].filter(id => PMAP[id]);
+// Real 2026 papers taken from DSSSB's own answer-key sheets: the most reliable papers here, shown first and highlighted
+const OFFICIAL_2026 = MOCK_ORDER.filter(id => PMAP[id].year === 2026);
 const NEW_ORDER = ["2026-recalled", "sample-1", "sample-2"].filter(id => PMAP[id]); // the 2026 mocks, listed first on Mocks
 const mockSecs = p => p.count >= 200 ? 7200 : Math.round(p.count * 36 / 60) * 60; // 36 s a question, as in the real paper
 const KIND_PILL = { crop: ["green", "Official key ✓"], text: ["amber", "Transcribed · source key"], sample: ["blue", "Sample paper · written for this site"], recalled: ["amber", "2026 · memory-based"] };
+const paperPill = p => p.badge ? ["green", p.badge] : KIND_PILL[p.kind] || ["", p.kind];
 
 /* ======================================================================= store */
 const KEY = "tgtcs41.v1";
@@ -390,11 +397,12 @@ function score(at) {
 /* ======================================================================= rendering of a question */
 function zoom() { return S.settings.zoom || 1; }
 const CROP_SCALE = 0.8; // crops are rendered at 2x PDF size; 0.8 keeps the small 2023 print readable
+const cropScale = q => (PMAP[q.pid].cs || CROP_SCALE) * zoom(); // a paper's crops can carry their own scale (cs)
 function stemHTML(q, lang) {
   if (q.note) return `<div class="note" style="margin:0 0 10px">⚠ ${esc(q.note)}</div>` + stemHTML(Object.assign({}, q, { note: null }), lang);
   // 2026 recalled questions: where the question was reported, and how much of it was recalled
   if (q.rep) return `<div class="muted small" style="margin:0 0 8px">Reported from ${esc(q.rep)} · ${q.how === "r" ? "recalled question; wording tidied" : "only the topic was recalled; question rebuilt for this site"}</div>` + stemHTML(Object.assign({}, q, { rep: null }), lang);
-  if (q.stem) { const w = Math.round(q.stem[0] * CROP_SCALE * zoom()); return `<div class="qpaper"><img src="img/${q.pid}/${q.n}.png" width="${w}" alt="Question ${q.n}" loading="lazy"></div>`; }
+  if (q.stem) { const w = Math.round(q.stem[0] * cropScale(q)); return `<div class="qpaper"><img src="img/${q.pid}/${q.n}.png" width="${w}" alt="Question ${q.n}" loading="lazy"></div>`; }
   const h = lang === "hi" && q.hi ? q.hi : q.html;
   // comprehension questions: the shared passage (stored once per paper) comes first
   const psg = q.pg != null && PMAP[q.pid].passages ? PMAP[q.pid].passages[q.pg] : "";
@@ -402,7 +410,7 @@ function stemHTML(q, lang) {
     `<div class="qpaper qhtml" style="--z:${zoom()}">${h}</div>`;
 }
 function optHTML(q, k, lang) {
-  if (q.opts) { const w = Math.round(q.opts[k - 1][0] * CROP_SCALE * zoom()); return `<img src="img/${q.pid}/${q.n}_${k}.png" width="${w}" alt="Option ${k}" loading="lazy">`; }
+  if (q.opts) { const w = Math.round(q.opts[k - 1][0] * cropScale(q)); return `<img src="img/${q.pid}/${q.n}_${k}.png" width="${w}" alt="Option ${k}" loading="lazy">`; }
   const h = lang === "hi" && q.ohi ? q.ohi[k - 1] : q.oh[k - 1];
   return `<div class="qhtml" style="--z:${zoom()}">${h}</div>`;
 }
@@ -414,7 +422,7 @@ function explHTML(q) {
 }
 function provenance(q) {
   const p = PMAP[q.pid];
-  const pill = { crop: ["green", "Official key ✓"], text: ["amber", "Source key"], sample: ["blue", "Sample paper"], recalled: ["amber", "2026 · memory-based"] }[p.kind] || ["", p.kind];
+  const pill = p.badge ? ["green", p.badge] : { crop: ["green", "Official key ✓"], text: ["amber", "Source key"], sample: ["blue", "Sample paper"], recalled: ["amber", "2026 · memory-based"] }[p.kind] || ["", p.kind];
   return `<span class="pill ${pill[0]}" title="${esc(p.keyNote)}">${pill[1]}</span>` +
     (q.qid ? ` <span class="pill" title="DSSSB Question ID">QID ${esc(q.qid)}</span>` : "");
 }
@@ -445,7 +453,7 @@ function home() {
   const live = Object.values(S.attempts).filter(a => !a.submitted).sort((a, b) => b.started - a.started);
   const doneAll = Object.values(S.attempts).filter(a => a.submitted).length;
   const weak = SECTIONS.map(s => ({ s, ...acc[s], a: acc[s].c + acc[s].w ? acc[s].c / (acc[s].c + acc[s].w) : null })).filter(x => x.a != null && x.c + x.w >= 5).sort((a, b) => a.a - b.a).slice(0, 3);
-  const nextPaper = MOCK_ORDER.find(id => !mocksDone.some(m => m.pid === id));
+  const nextPaper = MOCK_ORDER.find(id => !OFFICIAL_2026.includes(id) && !mocksDone.some(m => m.pid === id));
   app.innerHTML = `
   <h1>${dl > 0 ? `${dl} day${dl === 1 ? "" : "s"} to your exam` : dl === 0 ? "Exam day — all the best!" : "Exam date has passed"}</h1>
   <p class="muted">Exam date set to <b>${new Date(S.settings.examDate + "T00:00").toDateString()}</b> · <a href="#/settings">change</a>. Exam window: 27, 28, 30 Nov and 1–4 Dec 2026; your shift is on your e-admit card.</p>
@@ -460,6 +468,7 @@ function home() {
     <div class="card">
       <h2>Do next</h2>
       <div class="list">
+        ${OFFICIAL_2026.map(id => { const p = PMAP[id], done = mocksDone.filter(m => m.pid === id); return `<div class="paperrow official"><div class="meta"><b>New: the real 2026 paper · ${esc(p.title)}</b> <span class="pill green">${esc(p.badge || "Official key ✓")}</span><div class="muted small">All 200 questions exactly as printed on DSSSB's own answer-key sheet, scored with DSSSB's key${done.length ? ` · your best: ${n2(Math.max(...done.map(a => score(a).all.net)))}/${p.count}` : ""}</div></div><button class="btn primary" onclick="openMock('${id}')">${done.length ? "New attempt" : "Start"}</button></div>`; }).join("")}
         ${NEW_ORDER.length ? `<div class="paperrow"><div class="meta"><b>New: 2026 recalled questions and two sample papers</b><div class="muted small">What candidates of the 27–30 Nov shifts recalled, plus full papers in the 2026 pattern</div></div><a class="btn primary" href="#/mocks">Open</a></div>` : ""}
         ${nextPaper ? `<div class="paperrow"><div class="meta"><b>Full mock: ${esc(PMAP[nextPaper].title)}</b><div class="muted small">200 questions · 120 min · ${esc(PMAP[nextPaper].post)} ${PMAP[nextPaper].kind === "crop" ? "· official key" : ""}</div></div><button class="btn primary" onclick="openMock('${nextPaper}')">Start</button></div>` : `<div class="muted">All papers attempted once — retake the ones with the lowest score.</div>`}
         ${weak.length ? `<div class="paperrow"><div class="meta"><b>Drill your weakest: ${weak.map(w => esc(w.s)).join(", ")}</b><div class="muted small">${weak.map(w => `${esc(w.s)} ${Math.round(w.a * 100)}%`).join(" · ")}</div></div><button class="btn" onclick="quickDrill(${esc(JSON.stringify(weak.map(w => w.s)))})">Drill 20</button></div>` : ""}
@@ -509,12 +518,15 @@ function planHTML(dl, done) {
 /* ======================================================================= mocks list */
 function mocks() {
   const done = Object.values(S.attempts).filter(a => a.kind === "mock");
-  const card = id => {
+  // official: a 2026 paper from DSSSB's own answer-key sheet, shown first in a highlighted card
+  const card = (id, official = false) => {
     const p = PMAP[id]; const atts = done.filter(a => a.pid === id); const live = atts.find(a => !a.submitted);
     const fin = atts.filter(a => a.submitted).sort((a, b) => b.ended - a.ended).map(a => ({ a, net: score(a).all.net })); const best = fin.map(x => x.net);
     const past = fin.length ? `<div class="small" style="margin-top:6px">Your attempts: ${fin.slice(0, 4).map(x => `<a href="#/result/${x.a.id}"${x.a.cbt ? ' title="Exam mode: sections locked"' : ""}>${esc(shortDate(x.a.ended))} · ${n2(x.net)}${x.a.cbt ? " · exam mode" : ""}</a>`).join(" · ")}${fin.length > 4 ? ` · <a href="#/history">${fin.length - 4} more</a>` : ""}</div>` : "";
-    const pill = KIND_PILL[p.kind] || ["", p.kind];
-    return `<div class="card paperrow"><div class="meta">
+    const pill = paperPill(p);
+    return `<div class="card paperrow${official ? " official" : ""}"><div class="meta">
+      ${official ? `<div class="trust">✓ The most reliable paper on this site: DSSSB's own answer key</div>
+      <p class="small" style="margin:0 0 8px">The real paper of this shift. Every question is a crop of DSSSB's answer-key sheet, and your answers are marked with the key DSSSB published. Took this shift? Start it in exam mode and answer as you did in the exam to see your likely score.</p>` : ""}
       <div class="row" style="gap:8px"><b style="font-size:1.05rem">${esc(p.title)}</b><span class="pill blue">Post ${esc(p.post)}</span><span class="pill ${pill[0]}">${pill[1]}</span>${best.length ? `<span class="pill">best ${n2(Math.max(...best))}/${p.count}</span>` : ""}</div>
       <div class="muted small" style="margin-top:4px">${esc(p.dept)} · ${p.count} questions · ${Math.round(mockSecs(p) / 60)} min${p.kind === "sample" ? "" : " · " + esc(p.time)}</div>
       <div class="small" style="margin-top:4px">${esc(p.source)}. ${esc(p.keyNote)} ${p.sectionNote ? esc(p.sectionNote) : ""}</div>${past}
@@ -522,12 +534,13 @@ function mocks() {
   };
   app.innerHTML = `<h1>Full mock tests</h1>
   <p class="muted">Take a mock in <b>exam mode</b>, under the 2026 CBT rules: the sections open one at a time in the paper's order, and each is locked once you submit it. Or take it in <b>practice mode</b>, where you can move freely between sections. You choose the mode when you start, and you can pause in both.</p>
-  ${NEW_ORDER.length ? `<h2 style="margin-top:18px">2026 exam</h2>
-  <p class="muted small">The questions candidates recalled from the shifts held on 27, 28 and 30 Nov 2026, and two full sample papers written for this site in the 2026 pattern: the sections are in the 2026 order, and Section B has the 2026 mix (Visual Basic 6, PHP, business and accounting, and physics alongside core CS). They are not DSSSB papers, so drills and the PYQ counts leave them out.</p>
-  <div class="list">${NEW_ORDER.map(card).join("")}</div>
-  <h2 style="margin-top:18px">Real previous-year papers</h2>` : ""}
+  ${OFFICIAL_2026.length || NEW_ORDER.length ? `<h2 style="margin-top:18px">2026 exam</h2>` : ""}
+  ${OFFICIAL_2026.length ? `<div class="list">${OFFICIAL_2026.map(id => card(id, true)).join("")}</div>` : ""}
+  ${NEW_ORDER.length ? `<p class="muted small" style="margin-top:14px">Also for 2026: the questions candidates recalled from the shifts held on 27, 28 and 30 Nov 2026, and two full sample papers written for this site in the 2026 pattern: the sections are in the 2026 order, and Section B has the 2026 mix (Visual Basic 6, PHP, business and accounting, and physics alongside core CS). They are not DSSSB papers, so drills and the PYQ counts leave them out.</p>
+  <div class="list">${NEW_ORDER.map(id => card(id)).join("")}</div>` : ""}
+  ${OFFICIAL_2026.length || NEW_ORDER.length ? `<h2 style="margin-top:18px">Real previous-year papers</h2>` : ""}
   <p class="muted small">Each is a complete real DSSSB TGT Computer Science shift: 200 questions, 120 minutes, +1 / −0.25, in the original section order. Directorate of Education papers come first because Post 41/26 is a DoE post.</p>
-  <div class="list">${MOCK_ORDER.map(card).join("")}</div>`;
+  <div class="list">${MOCK_ORDER.filter(id => !OFFICIAL_2026.includes(id)).map(id => card(id)).join("")}</div>`;
 }
 // A section the source copied from another paper (`borrowed`) is shown as the original questions
 const mockRefs = pid => D.questions[pid].map(q => q.borrowed && Q[q.dup] ? q.dup : q.ref);
@@ -1084,7 +1097,7 @@ function facts() {
       <tr><td>Exam dates</td><td>27, 28, 30 Nov and 1, 2, 3, 4 Dec 2026 · shifts 9–11, 1–3, 5–7 (shift on your e-admit card)</td></tr>
       <tr><td>Pattern</td><td>One-tier CBT, 200 MCQs, 200 marks, <b>2 hours</b>, +1 / <b>−0.25</b></td></tr>
       <tr><td>Navigation (2026)</td><td>Sections open in a <b>fixed order</b>. You <b>submit a section to lock it</b> and move on, and a locked section can't be opened again. The 2 hours cover the whole paper. <span class="muted small">This is reported for the 2026 CBTs. DSSSB's notices point to page 2 of the e-admit card for the exam instructions. Practise it in a mock's exam mode.</span></td></tr>
-      <tr><td>Section order (2026)</td><td>General Awareness → Reasoning → Arithmetic → Hindi → English, then Discipline 1–4 (20 each), Discipline 5 (10) and Teaching Methodology (10). <span class="muted small">As candidates of the 27–30 Nov 2026 shifts report it. The sample papers and the recalled-questions paper under <a href="#/mocks">Mock tests</a> use this order.</span></td></tr>
+      <tr><td>Section order (2026)</td><td>General Awareness → Reasoning → Arithmetic → Hindi → English, then Discipline 1–4 (20 each), Discipline 5 (10) and Teaching Methodology (10). <span class="muted small"><b>Confirmed by DSSSB's answer-key sheet for 2 Dec 2026, Shift 3</b>, which prints these 11 sections in this order (as General Awareness, General Intelligence and Reasoning Ability, Arithmetical and Numerical Ability, Hindi Language and Comprehension, English Language and Comprehension, Discipline1–5 and Teaching Methodology). Candidates of the 27–30 Nov shifts reported the same order. The 2026 papers under <a href="#/mocks">Mock tests</a> use it.</span></td></tr>
       <tr><td>Section A (100)</td><td>General Awareness, Reasoning, Arithmetic, Hindi, English — 20 each</td></tr>
       <tr><td>Section B (100)</td><td>Computer Science "including questions on teaching methodology / B.Ed."</td></tr>
     </table></div>
@@ -1098,6 +1111,7 @@ function facts() {
   </div>
   <div class="card" style="margin-top:16px"><h2>What the real papers look like</h2>
     <ul>
+      <li>The 2026 paper (2 Dec, Shift 3, from DSSSB's answer-key sheet): GA, Reasoning, Arithmetic, Hindi, English (20 each) → Discipline 1–4 (20 each) → Discipline 5 (10) → Teaching Methodology (10). Section B mixed core CS (C++, Java, OS, DBMS, networks, digital logic, computer organisation) with Visual Basic 6, JavaScript, PHP, XML and graphic design, and with business, economics, physics, maths and probability items.</li>
       <li>2023 and 2025 DoE papers: Reasoning, GA, Arithmetic, English, Hindi (20 each) → Discipline 1–4 (20 each) → Discipline 5 (10) → Teaching Methodology (10). Disciplines mix topics; they are not subject-wise blocks.</li>
       <li>Section B follows DSSSB's broad (BCA-style) syllabus: programming in C / C++ / Java / Python with output-tracing questions, DBMS &amp; SQL, OS, networks &amp; security, digital logic, computer organisation, web (HTML, CSS, JavaScript, PHP, XML), software engineering, graphics &amp; multimedia, .NET — plus maths, statistics, accounting and business economics items, which do appear (2023, 2025).</li>
       <li>The 7 Feb 2024 paper was for NDMC (post 70/23, CBSE-style syllabus: Python, Pandas, SQL functions, HTML, AI ethics, IPR, e-waste). It is included because Section A is identical in style.</li>
@@ -1111,13 +1125,14 @@ function facts() {
     <table class="t"><thead><tr><th>Paper</th><th>Post</th><th>Source</th><th>Answer key</th></tr></thead><tbody>
     ${MOCK_ORDER.map(id => { const p = PMAP[id]; return `<tr><td>${esc(p.title)}</td><td>${esc(p.post)}</td><td class="small">${esc(p.source)}</td><td class="small">${esc(p.keyNote)}</td></tr>`; }).join("")}
     </tbody></table>
-    <p class="small muted">Questions from response sheets are image crops of the original paper with the tick/cross marks, option labels and watermark removed, and the red/green option colouring neutralised, so nothing on screen gives the answer away.</p>
+    <p class="small muted">Questions from response sheets and answer-key sheets are image crops of the original paper with the tick/cross marks, option labels and watermark removed, and the red/green option colouring neutralised, so nothing on screen gives the answer away.</p>
     <p class="small muted">This is a free, independent project and is not affiliated with DSSSB or the Government of NCT of Delhi. Questions belong to DSSSB and are reproduced for exam practice. Always confirm exam details on <a href="https://dsssb.delhi.gov.in" target="_blank" rel="noopener">dsssb.delhi.gov.in</a>. Spotted an error? <a href="${REPO}/issues" target="_blank" rel="noopener">Open an issue</a>.</p>
   </div>
   <div class="card" style="margin-top:16px"><h2>Sources</h2><ul class="small">
     <li>DSSSB Advertisement 03/2026 (vacancy notice dated 29/05/2026): post details, exam scheme, qualifying marks, tie-break rules.</li>
     <li>DSSSB exam schedule notice of 7 Oct 2026 (as reported by PW): exam dates and shift timings.</li>
     <li>Section lock in the 2026 CBTs: reported by exam-news and coaching sites for the exams from 27 Oct 2026. DSSSB's general instructions for 2026 online exams (notice of 12 Feb 2026) and the 7 Oct 2026 schedule don't describe it. They point to the exam instructions on page 2 of the e-admit card, which decide if anything differs.</li>
+    <li>DSSSB's answer-key sheet for 2 Dec 2026, Shift 3 (from DSSSB's exam portal): the 2026 paper, its official key, and the 2026 sections and their order.</li>
     <li>DSSSB response sheets of 24–25 Jun 2023 and 7 Feb 2024 (Adda247 copies): questions and official keys.</li>
     <li>yourmocktest.com transcriptions of the 12 Sep 2025 and 2021 papers (questions and answer keys only).</li>
     <li>Adda247 report on the 39/22 result: cut-off marks.</li>
