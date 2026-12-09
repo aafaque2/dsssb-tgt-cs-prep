@@ -3,19 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Real DSSSB TGT Computer Science papers in an exam-style CBT interface, incl. the 2026 paper with DSSSB's answer key. Free mocks, cheat sheets and notes.">
-<title>DSSSB TGT Computer Science: Free CBT Mock Tests & Real PYQs</title>
+<!-- site:start: written by research/scripts/build_seo.mjs from its SITE setting; edits here are overwritten -->
+<meta name="description" content="Real DSSSB TGT Computer Science papers in an exam-style CBT interface, incl. the 2026 paper with DSSSB&#39;s answer key. Free mocks, cheat sheets and notes.">
+<title>DSSSB TGT Computer Science: Free CBT Mock Tests &amp; Real PYQs</title>
 <link rel="canonical" href="https://aafaque2.github.io/dsssb-tgt-cs-prep/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TGT CS Prep">
-<meta property="og:title" content="DSSSB TGT Computer Science: Free CBT Mock Tests & Real PYQs">
-<meta property="og:description" content="Real DSSSB TGT Computer Science papers in an exam-style CBT interface, incl. the 2026 paper with DSSSB's answer key. Free mocks, cheat sheets and notes.">
+<meta property="og:title" content="DSSSB TGT Computer Science: Free CBT Mock Tests &amp; Real PYQs">
+<meta property="og:description" content="Real DSSSB TGT Computer Science papers in an exam-style CBT interface, incl. the 2026 paper with DSSSB&#39;s answer key. Free mocks, cheat sheets and notes.">
 <meta property="og:url" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/">
 <meta property="og:image" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TGT CS Prep","url":"https://aafaque2.github.io/dsssb-tgt-cs-prep/","inLanguage":"en","description":"Real DSSSB TGT Computer Science papers in an exam-style CBT interface, incl. the 2026 paper with DSSSB’s answer key. Free mocks, cheat sheets and notes."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TGT CS Prep","url":"https://aafaque2.github.io/dsssb-tgt-cs-prep/","inLanguage":"en","description":"Real DSSSB TGT Computer Science papers in an exam-style CBT interface, incl. the 2026 paper with DSSSB's answer key. Free mocks, cheat sheets and notes."}</script>
+<script>window.SITE={"base":"https://aafaque2.github.io/dsssb-tgt-cs-prep/","old":[]}</script>
+<!-- site:end -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5fd0'/%3E%3Ctext x='32' y='43' font-size='28' text-anchor='middle' fill='white' font-family='Segoe UI,Arial,sans-serif' font-weight='700'%3ECS%3C/text%3E%3C/svg%3E">
 <style>
 :root{
@@ -387,6 +390,66 @@ function applyTheme() { const t = S.settings.theme; if (t === "auto") document.d
 document.getElementById("themeBtn").onclick = () => { const cur = S.settings.theme; const dark = cur === "dark" || (cur === "auto" && matchMedia("(prefers-color-scheme: dark)").matches); S.settings.theme = dark ? "light" : "dark"; save(); applyTheme(); };
 applyTheme();
 
+/* ======================================================================= moved address */
+// window.SITE (head, written by build_seo.mjs): base = the site's address; old = earlier addresses.
+// On an old address the app sends visitors on to the same view at the new one. Saved progress is kept
+// per address, so a visitor who has some first gets a button that carries it over: the new address
+// opens at #/receive in a second tab, and the two tabs hand the progress over with postMessage.
+const SITE = Object.assign({ base: "", old: [] }, window.SITE || {});
+const NEW_ORIGIN = SITE.base ? new URL(SITE.base).origin : location.origin;
+const OLD_ORIGINS = SITE.old.map(o => new URL(o).origin);
+const onOldAddress = SITE.old.some(o => { const u = new URL(o); return u.origin === location.origin && location.pathname.startsWith(u.pathname); });
+const MOVED_KEY = KEY + ".moved";
+const hasProgress = () => Object.keys(S.attempts).length + Object.keys(S.qs).length > 0;
+function movedBanner() {
+  const host = new URL(SITE.base).host, wrap = document.createElement("div");
+  wrap.className = "wrap"; wrap.id = "moved";
+  wrap.innerHTML = `<div class="note blue" style="margin-top:12px"><b>TGT CS Prep has moved to <a href="${esc(SITE.base)}">${esc(host)}</a>.</b> Your progress is saved for this address only, so take it with you: <button class="btn sm primary" id="mvgo">Move my progress</button> <a class="btn sm" href="${esc(SITE.base)}">Go without it</a></div>`;
+  document.querySelector("main").prepend(wrap);
+  wrap.querySelector("#mvgo").onclick = () => {
+    const w = window.open(SITE.base + "#/receive", "_blank");
+    if (!w) { toast("Allow pop-ups for this page, or use Settings → Export backup here and Import backup there."); return; }
+    const onMsg = e => {
+      if (e.origin !== NEW_ORIGIN || e.source !== w || !e.data) return;
+      if (e.data.type === "tgtcs-ready") w.postMessage({ type: "tgtcs-progress", state: JSON.stringify(S) }, NEW_ORIGIN);
+      else if (e.data.type === "tgtcs-done") {
+        window.removeEventListener("message", onMsg);
+        try { localStorage.setItem(MOVED_KEY, NEW_ORIGIN); } catch (err) {}
+        wrap.firstChild.innerHTML = `<b>Done: your progress is now at <a href="${esc(SITE.base)}">${esc(host)}</a>.</b> You can close this tab.`;
+      } else if (e.data.type === "tgtcs-kept") window.removeEventListener("message", onMsg);
+    };
+    window.addEventListener("message", onMsg);
+  };
+}
+function receiveProgress() {
+  history.replaceState(null, "", "#/home");
+  app.innerHTML = `<div class="card"><h2>Moving your progress…</h2><p class="muted">Keep the tab with the old address open until this finishes.</p></div>`;
+  let got = false;
+  const onMsg = async e => {
+    if (got || !OLD_ORIGINS.includes(e.origin) || !e.data || e.data.type !== "tgtcs-progress") return;
+    got = true; window.removeEventListener("message", onMsg);
+    const s = parseState(e.data.state);
+    if (!s) { toast("That progress could not be read: use Export backup and Import backup instead."); route(); return; }
+    if (hasProgress() && !(await modal(`<h2>Replace the progress here?</h2><p>This address already has saved progress. Replace it with the progress from the old address?</p>`,
+      [{ label: "Keep what's here", value: false }, { label: "Replace", value: true, cls: "primary" }]))) { e.source.postMessage({ type: "tgtcs-kept" }, e.origin); route(); return; }
+    S = s; save(); applyTheme();
+    e.source.postMessage({ type: "tgtcs-done" }, e.origin);
+    route(); toast("Your progress is here now.");
+  };
+  window.addEventListener("message", onMsg);
+  if (window.opener) for (const o of OLD_ORIGINS) window.opener.postMessage({ type: "tgtcs-ready" }, o);
+  setTimeout(() => { if (!got) { window.removeEventListener("message", onMsg); route(); toast("Nothing arrived from the old address. Open it and press Move my progress."); } }, 12000);
+}
+// first render; on an old address with nothing to carry over (or already carried over), go to the new one
+function start() {
+  if (onOldAddress) {
+    let moved = null; try { moved = localStorage.getItem(MOVED_KEY); } catch (e) {}
+    if (!hasProgress() || moved) { location.replace(SITE.base + location.hash); return; }
+    movedBanner();
+  }
+  route();
+}
+
 /* ======================================================================= question stats */
 function recordResult(ref, chosen) {
   const q = Q[ref]; const st = S.qs[ref] || (S.qs[ref] = { c: 0, w: 0 });
@@ -465,7 +528,8 @@ function route() {
     // deep links for the static pages and for sharing: #/start/<paper> opens a paper's mode chooser,
     // #/drill/<sheet> starts a 20-question drill on a cheat sheet's topic. Both leave a normal page in the history.
     start: () => { history.replaceState(null, "", "#/mocks"); mocks(); if (PMAP[id]) openMock(id); },
-    drill: () => { history.replaceState(null, "", SHEETS.some(s => s.id === id) ? "#/sheet/" + id : "#/sheets"); route(); if (SHEETS.some(s => s.id === id)) sheetDrill(id); } };
+    drill: () => { history.replaceState(null, "", SHEETS.some(s => s.id === id) ? "#/sheet/" + id : "#/sheets"); route(); if (SHEETS.some(s => s.id === id)) sheetDrill(id); },
+    receive: receiveProgress };
   const fn = view === "mistakes" ? v.mistakesView : v[view];
   (fn || home)();
 }
@@ -1391,10 +1455,10 @@ function mergeExtras() {
 if (location.protocol === "file:") {
   const s = document.createElement("script");
   s.src = "data/extras.js";
-  s.onload = () => { mergeExtras(); route(); };
-  s.onerror = () => route();
+  s.onload = () => { mergeExtras(); start(); };
+  s.onerror = () => start();
   document.head.appendChild(s);
-} else route();
+} else start();
 </script>
 </body>
 </html>
