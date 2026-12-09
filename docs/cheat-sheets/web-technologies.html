@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web technologies | DSSSB TGT CS Cheat Sheet</title>
+<meta name="description" content="Web technologies for DSSSB TGT Computer Science: must-do facts, the most probable questions and what to read if time permits (about 4 questions per DoE…">
+<link rel="canonical" href="https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/web-technologies.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TGT CS Prep">
+<meta property="og:title" content="Web technologies | DSSSB TGT CS Cheat Sheet">
+<meta property="og:description" content="Web technologies for DSSSB TGT Computer Science: must-do facts, the most probable questions and what to read if time permits (about 4 questions per DoE…">
+<meta property="og:url" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/web-technologies.html">
+<meta property="og:image" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5fd0'/%3E%3Ctext x='32' y='43' font-size='28' text-anchor='middle' fill='white' font-family='Segoe UI,Arial,sans-serif' font-weight='700'%3ECS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../site.css">
+<script>try{var t=JSON.parse(localStorage.getItem("tgtcs41.v1")).settings.theme;if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/"},{"@type":"ListItem","position":2,"name":"Cheat sheets","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/"},{"@type":"ListItem","position":3,"name":"Web technologies","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/web-technologies.html"}]}</script>
+</head>
+<body class="static">
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html">TGT CS Prep<small>DSSSB</small></a>
+  <nav class="tabs"><a href="../index.html#/mocks">Mock tests</a><a href="../papers/index.html">Papers</a><a href="../cheat-sheets/index.html" class="on">Cheat sheets</a><a href="../resources/index.html">Resources</a><a href="../exam-pattern.html">Exam pattern</a></nav>
+</div></header>
+<main><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="../cheat-sheets/index.html">Cheat sheets</a> › <span>Web technologies</span></nav>
+
+<div class="row noprint" style="margin-bottom:12px"><a class="btn sm" href="../cheat-sheets/index.html">← All sheets</a><span class="spacer"></span><a class="btn sm" href="../resources/web-technologies.html">Videos &amp; notes</a><button class="btn sm" onclick="window.print()">Print / save as PDF</button><a class="btn sm primary" href="../index.html#/drill/web">Drill 20 questions</a></div>
+  <article class="card sheet" id="sheet-web"><div class="row" style="gap:8px"><h1 style="margin:0">Web technologies: cheat sheet</h1><span class="pill">If time permits</span><span class="pill">Section B · #11</span></div>
+    <p class="muted" style="margin:6px 0 0">≈ 4 questions per DoE paper; quick wins</p>
+    <section class="sblk must"><h2>Must do</h2>
+<ul><li><b>HTML</b>: &lt;!DOCTYPE html&gt;, &lt;head&gt; (title, meta, link, style, script), &lt;body&gt;; h1–h6, p, br and hr (empty), &lt;a href target="_blank"&gt;, &lt;img src alt&gt;; ul/ol/li and dl/dt/dd; table/tr/th/td with colspan/rowspan; &lt;form action method="get|post"&gt;, input types (text, password, radio, checkbox, submit, file), select/option, textarea, label. Block (div, p) vs inline (span, a, img). HTML5: header, nav, main, section, article, aside, footer, audio, video, canvas. Tags aren't case-sensitive.</li>
+<li><b>CSS</b>: inline beats internal (&lt;style&gt;) beats external (&lt;link rel="stylesheet"&gt;); specificity: inline &gt; #id &gt; .class &gt; element. Box model: content → padding → border → margin. display: block, inline, inline-block, flex, grid, none; position: static, relative, absolute, fixed, sticky.</li>
+<li><b>JavaScript</b>: var (function scope) vs let/const (block scope); == (loose) vs === (strict); typeof; alert, prompt, confirm, console.log, document.write (where '\n' is just a space in HTML <span class="y">2023</span>).</li>
+<li><b>DHTML/DOM</b>: <code>element.style.backgroundColor = "red"</code> changes style <span class="y">2025</span>; <code>window.resizeTo()</code> / resizeBy() size the window <span class="y">2025</span>; getElementById, innerHTML; events onclick, onload, onmouseover, onchange.</li>
+<li><b>AJAX</b> exchanges small pieces of data in the background, updating part of a page without a reload, which saves bandwidth <span class="y">2025</span>.</li>
+<li><b>HTTP</b> is stateless. GET (data in the URL) vs POST (data in the body), PUT, DELETE. Status: 200 OK, 301 moved, 304 not modified, 400 bad request, 401 unauthorised, 403 forbidden, 404 not found, 500 server error. Cookies and sessions keep state. HTTPS = HTTP over TLS (port 443).</li>
+<li><b>XML</b>: user-defined, case-sensitive tags. Well-formed = one root, properly nested and closed tags, quoted attributes; valid = also obeys a DTD/XSD. An <b>XML processor</b> (parser: DOM tree or SAX events) reads the document <span class="y">2023</span>. DTD: <code>&lt;!ELEMENT note (to, from, body)&gt;</code>.</li>
+<li>Server side: Apache, Nginx, IIS; <b>CGI</b> = standard interface between a web server and external programs (the 2023 key said HTTP); PHP, ASP.NET, JSP, Node.js. PHP sorts: sort/rsort by value, <b>asort</b>/arsort keep keys <span class="y">2025</span>, ksort/krsort by key.</li></ul></section>
+    <section class="sblk prob"><h2>Most probable questions</h2><ul>
+<li>Tag or attribute for a purpose; form methods.</li>
+<li>Output of a short JavaScript snippet <span class="y">2025</span>; DOM/DHTML property or method.</li>
+<li>AJAX advantage; HTTP method or status code; XML rules; PHP sort functions.</li>
+<li>Web browsers are the universal front end of web database applications <span class="y">2023</span>.</li></ul></section>
+    <section class="sblk later"><h2>If time permits</h2><ul>
+<li>Web 1.0 (static), 2.0 (interactive, social), 3.0 (semantic). Static vs dynamic pages.</li>
+<li>URL parts: protocol://domain:port/path?query#fragment. DNS and domain names (TLDs).</li>
+<li>JSON vs XML; responsive design (media queries, viewport meta tag); iframes; SEO basics.</li></ul></section></article>
+  <div class="row noprint" style="margin-top:12px"><a class="btn" href="../cheat-sheets/maths-statistics.html">← Maths &amp; statistics</a><span class="spacer"></span><a class="btn" href="../cheat-sheets/java-oop-python-dotnet.html">Java, OOP, Python &amp; .NET →</a></div>
+<div class="card cta-end"><b>Practise in the real exam interface.</b> Full DSSSB papers in a CBT test window: sections that lock in order, the question palette, one 120-minute clock, +1 / −0.25 marking. Free, no sign-up. <a class="btn primary" href="../index.html#/mocks">Open the mock tests</a></div>
+</div></main>
+<footer class="site"><div class="wrap">
+  <nav aria-label="Pages to read"><a href="../index.html">Mock tests &amp; practice</a><a href="../papers/index.html">Previous year papers</a><a href="../cheat-sheets/index.html">Cheat sheets</a><a href="../resources/index.html">Study resources</a><a href="../exam-pattern.html">Exam pattern &amp; syllabus</a><a href="https://github.com/aafaque2/dsssb-tgt-cs-prep/issues" rel="noopener">Report an error</a></nav>
+  <p>Free and independent, not affiliated with DSSSB. Questions belong to DSSSB and are reproduced for exam practice.</p>
+</div></footer>
+</body>
+</html>

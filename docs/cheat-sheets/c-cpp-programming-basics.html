@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C / C++ &amp; programming basics | DSSSB TGT CS Cheat Sheet</title>
+<meta name="description" content="C / C++ &amp; programming basics for DSSSB TGT Computer Science: must-do facts, the most probable questions and what to read if time permits (about 7 questions…">
+<link rel="canonical" href="https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/c-cpp-programming-basics.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TGT CS Prep">
+<meta property="og:title" content="C / C++ &amp; programming basics | DSSSB TGT CS Cheat Sheet">
+<meta property="og:description" content="C / C++ &amp; programming basics for DSSSB TGT Computer Science: must-do facts, the most probable questions and what to read if time permits (about 7 questions…">
+<meta property="og:url" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/c-cpp-programming-basics.html">
+<meta property="og:image" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5fd0'/%3E%3Ctext x='32' y='43' font-size='28' text-anchor='middle' fill='white' font-family='Segoe UI,Arial,sans-serif' font-weight='700'%3ECS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../site.css">
+<script>try{var t=JSON.parse(localStorage.getItem("tgtcs41.v1")).settings.theme;if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/"},{"@type":"ListItem","position":2,"name":"Cheat sheets","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/"},{"@type":"ListItem","position":3,"name":"C / C++ & programming basics","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/c-cpp-programming-basics.html"}]}</script>
+</head>
+<body class="static">
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html">TGT CS Prep<small>DSSSB</small></a>
+  <nav class="tabs"><a href="../index.html#/mocks">Mock tests</a><a href="../papers/index.html">Papers</a><a href="../cheat-sheets/index.html" class="on">Cheat sheets</a><a href="../resources/index.html">Resources</a><a href="../exam-pattern.html">Exam pattern</a></nav>
+</div></header>
+<main><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="../cheat-sheets/index.html">Cheat sheets</a> › <span>C / C++ &amp; programming basics</span></nav>
+
+<div class="row noprint" style="margin-bottom:12px"><a class="btn sm" href="../cheat-sheets/index.html">← All sheets</a><span class="spacer"></span><a class="btn sm" href="../resources/c-cpp-programming-basics.html">Videos &amp; notes</a><button class="btn sm" onclick="window.print()">Print / save as PDF</button><a class="btn sm primary" href="../index.html#/drill/c">Drill 20 questions</a></div>
+  <article class="card sheet" id="sheet-c"><div class="row" style="gap:8px"><h1 style="margin:0">C / C++ &amp; programming basics: cheat sheet</h1><span class="pill green">Must do</span><span class="pill">Section B · #5</span></div>
+    <p class="muted" style="margin:6px 0 0">≈ 7 questions per DoE paper, about half of them “what is the output?”</p>
+    <section class="sblk must"><h2>Must do</h2>
+<h4>Operators</h4>
+<ul><li>Precedence, high → low: <code>() [] -&gt; .</code> postfix ++ -- → unary <code>! ~ ++ -- + - * &amp; sizeof (type)</code> (right to left) → <code>* / %</code> → <code>+ -</code> → <code>&lt;&lt; &gt;&gt;</code> → <code>&lt; &lt;= &gt; &gt;=</code> → <code>== !=</code> → <code>&amp;</code> → <code>^</code> → <code>|</code> → <code>&amp;&amp;</code> → <code>||</code> → <code>?:</code> → <code>= += …</code> (right to left) → comma. <code>* / %</code> share the top arithmetic level (the 2025 key picked %).</li>
+<li>Integer division truncates toward zero: 7/2 = 3, −7/2 = −3; % takes the sign of the dividend (−7 % 2 = −1) and needs integers.</li>
+<li><code>x++</code> uses the old value, <code>++x</code> the new one. Don't change a variable twice in one expression (<code>i = i++</code> is undefined).</li>
+<li><code>&amp;&amp;</code> and <code>||</code> short-circuit; any non-zero value is true; comparisons give 1 or 0.</li>
+<li><b>printf returns the number of characters printed</b>: <code>printf("%d", printf("Hi"))</code> prints Hi2. A string literal is a char array, so <code>"Hello World" + 6</code> points at "World".</li></ul>
+<h4>I/O and headers</h4>
+<ul><li>%d/%i int · %u unsigned · %ld long · %f float/double in printf · %lf double in scanf · %c · %s · %x hex · %o octal · %e · %p pointer · %% a percent sign. scanf needs addresses: <code>scanf("%d", &amp;x)</code>.</li>
+<li>stdio.h: printf, <b>scanf</b> <span class="y">2023</span>, gets, puts, fopen · string.h: strlen, strcpy, strcat, strcmp · math.h: sqrt, pow, ceil, floor · stdlib.h: malloc, calloc, realloc, free, exit, atoi · ctype.h: isalpha, toupper · <b>stdarg.h</b>: va_list, va_start, va_arg (variable arguments) · conio.h: getch, clrscr (non-standard).</li></ul>
+<h4>Storage classes</h4>
+<table class="t"><tbody><tr><th>Class</th><th>Default value</th><th>Lifetime / note</th></tr>
+<tr><td>auto</td><td>garbage</td><td>the block</td></tr>
+<tr><td>register</td><td>garbage <span class="y">2025</span></td><td>the block; you cannot take its address</td></tr>
+<tr><td>static</td><td>0</td><td>whole program; keeps its value between calls</td></tr>
+<tr><td>extern</td><td>0</td><td>a global defined elsewhere</td></tr></tbody></table>
+<h4>Control flow</h4>
+<ul><li>for and while test first; <b>do-while runs at least once</b>. <code>while(1)</code> and <code>for(;;)</code> are infinite <span class="y">2025</span>. <b>break</b> leaves the innermost loop or switch at once <span class="y">2025</span>; continue skips to the next iteration. Nested loops multiply (3 × 2 = 6 runs) <span class="y">2025</span>.</li>
+<li>switch: case labels are integer or char constants; without break, execution <b>falls through</b>; default is optional; switches can be nested <span class="y">2025</span>.</li></ul>
+<h4>Arrays, strings, pointers, functions</h4>
+<ul><li><code>a[i] ≡ *(a + i)</code>. An array name can't be assigned: <code>char a[6]; a = "text";</code> is an error <span class="y">2025</span> (use strcpy). <code>char s[] = "abc"</code> takes 4 bytes; strlen doesn't count '\0'. In <code>a[r][c]</code> the first index is the row <span class="y">2025</span>.</li>
+<li><code>&amp;x</code> = address, <code>*p</code> = value at p; pointer arithmetic moves by sizeof(type). Returning the address of a local is a bug unless the local is static <span class="y">2025</span>.</li>
+<li>C passes arguments <b>by value</b>; to change the caller's variable, pass its address <span class="y">2025</span>. Actual parameters are in the call, formal parameters in the definition <span class="y">2025</span>. Recursion needs a base case.</li>
+<li>union members share memory (size = largest member). malloc leaves memory uninitialised; calloc zero-fills.</li>
+<li>Missing semicolons or undeclared variables → <b>compile-time error</b> <span class="y">2025</span>.</li></ul>
+<h4>C++ essentials</h4>
+<ul><li>Class members are private by default (struct: public). Constructor: same name, no return type (default, parameterised, copy). Destructor: ~Name, no arguments.</li>
+<li>Overloading = compile-time polymorphism; virtual functions = run-time; a pure virtual (<code>= 0</code>) makes a class abstract. friend, this, <code>::</code>, cin/cout (iostream), new/delete, templates, references.</li></ul>
+<h4>Programming basics</h4>
+<ul><li>Compiler (whole program → object code) <span class="y">2023</span> · interpreter (line by line) · assembler (assembly → machine code) · linker · loader.</li>
+<li>Errors: syntax (compile time), runtime (e.g. division by zero), logical (wrong output). Flowchart: oval = start/stop, parallelogram = input/output, rectangle = process, diamond = decision.</li></ul></section>
+    <section class="sblk prob"><h2>Most probable questions</h2><ul>
+<li><b>“What is the output?”</b> (11 C questions in 2025). Trace on paper: integer division, ++/--, printf's return value, static locals, switch fall-through, loop counts, pointer and array arithmetic.</li>
+<li>Which array declaration or initialisation is invalid; true/false about storage classes, functions, loops and switch.</li>
+<li>Highest-precedence operator; what ends a loop; what makes it infinite.</li>
+<li>Header file of a library function.</li></ul></section>
+    <section class="sblk later"><h2>If time permits</h2><ul>
+<li>C89 has 32 keywords (auto … while). Identifiers: letters, digits and _, can't start with a digit, case-sensitive.</li>
+<li>Bitwise: <code>&amp; | ^ ~</code>; <code>x &lt;&lt; 1</code> doubles, <code>x &gt;&gt; 1</code> halves (non-negative x).</li>
+<li>Preprocessor: <code>#define</code> does text substitution (no type checking), <code>#include</code>, <code>#ifdef</code>.</li>
+<li>Files: fopen modes "r", "w" (truncate/create), "a", "r+"; fprintf, fscanf, fgets, fclose, feof.</li>
+<li><code>int main(int argc, char *argv[])</code>: argv[0] is the program name.</li>
+<li>C++: public/protected/private inheritance; virtual base classes (diamond problem); <code>::  .  .*  ?:  sizeof</code> can't be overloaded.</li></ul></section></article>
+  <div class="row noprint" style="margin-top:12px"><a class="btn" href="../cheat-sheets/digital-logic-number-systems.html">← Digital logic &amp; number systems</a><span class="spacer"></span><a class="btn" href="../cheat-sheets/data-structures-algorithms.html">Data structures &amp; algorithms →</a></div>
+<div class="card cta-end"><b>Practise in the real exam interface.</b> Full DSSSB papers in a CBT test window: sections that lock in order, the question palette, one 120-minute clock, +1 / −0.25 marking. Free, no sign-up. <a class="btn primary" href="../index.html#/mocks">Open the mock tests</a></div>
+</div></main>
+<footer class="site"><div class="wrap">
+  <nav aria-label="Pages to read"><a href="../index.html">Mock tests &amp; practice</a><a href="../papers/index.html">Previous year papers</a><a href="../cheat-sheets/index.html">Cheat sheets</a><a href="../resources/index.html">Study resources</a><a href="../exam-pattern.html">Exam pattern &amp; syllabus</a><a href="https://github.com/aafaque2/dsssb-tgt-cs-prep/issues" rel="noopener">Report an error</a></nav>
+  <p>Free and independent, not affiliated with DSSSB. Questions belong to DSSSB and are reproduced for exam practice.</p>
+</div></footer>
+</body>
+</html>

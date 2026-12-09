@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Java, OOP, Python &amp; .NET | DSSSB TGT CS Cheat Sheet</title>
+<meta name="description" content="Java, OOP, Python &amp; .NET for DSSSB TGT Computer Science: must-do facts, the most probable questions and what to read if time permits (about 4 questions per…">
+<link rel="canonical" href="https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/java-oop-python-dotnet.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TGT CS Prep">
+<meta property="og:title" content="Java, OOP, Python &amp; .NET | DSSSB TGT CS Cheat Sheet">
+<meta property="og:description" content="Java, OOP, Python &amp; .NET for DSSSB TGT Computer Science: must-do facts, the most probable questions and what to read if time permits (about 4 questions per…">
+<meta property="og:url" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/java-oop-python-dotnet.html">
+<meta property="og:image" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5fd0'/%3E%3Ctext x='32' y='43' font-size='28' text-anchor='middle' fill='white' font-family='Segoe UI,Arial,sans-serif' font-weight='700'%3ECS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../site.css">
+<script>try{var t=JSON.parse(localStorage.getItem("tgtcs41.v1")).settings.theme;if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/"},{"@type":"ListItem","position":2,"name":"Cheat sheets","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/"},{"@type":"ListItem","position":3,"name":"Java, OOP, Python & .NET","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/java-oop-python-dotnet.html"}]}</script>
+</head>
+<body class="static">
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html">TGT CS Prep<small>DSSSB</small></a>
+  <nav class="tabs"><a href="../index.html#/mocks">Mock tests</a><a href="../papers/index.html">Papers</a><a href="../cheat-sheets/index.html" class="on">Cheat sheets</a><a href="../resources/index.html">Resources</a><a href="../exam-pattern.html">Exam pattern</a></nav>
+</div></header>
+<main><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="../cheat-sheets/index.html">Cheat sheets</a> › <span>Java, OOP, Python &amp; .NET</span></nav>
+
+<div class="row noprint" style="margin-bottom:12px"><a class="btn sm" href="../cheat-sheets/index.html">← All sheets</a><span class="spacer"></span><a class="btn sm" href="../resources/java-oop-python-dotnet.html">Videos &amp; notes</a><button class="btn sm" onclick="window.print()">Print / save as PDF</button><a class="btn sm primary" href="../index.html#/drill/oop">Drill 20 questions</a></div>
+  <article class="card sheet" id="sheet-oop"><div class="row" style="gap:8px"><h1 style="margin:0">Java, OOP, Python &amp; .NET: cheat sheet</h1><span class="pill">If time permits</span><span class="pill">Section B · #12</span></div>
+    <p class="muted" style="margin:6px 0 0">≈ 4 questions per DoE paper together (Python was big only in the NDMC 2024 paper)</p>
+    <section class="sblk must"><h2>Must do</h2>
+<h4>OOP</h4>
+<ul><li><b>Encapsulation</b> bundles data and methods and hides data <span class="y">2025</span>; abstraction shows only essentials; inheritance (single, multilevel, hierarchical, multiple – C++ only, Java via interfaces, hybrid); polymorphism: compile-time (overloading, incl. <b>operator overloading</b> <span class="y">2023</span>) and run-time (overriding).</li>
+<li><code>obj.doActivity()</code> calls a method on an object <span class="y">2025</span>. <b>protected</b> members are visible in derived classes <span class="y">2023</span>.</li></ul>
+<h4>Java</h4>
+<ul><li>.java → javac → bytecode (.class) → JVM (platform independent). JDK ⊃ JRE ⊃ JVM. <code>static public void main(String... args)</code> is also valid <span class="y">2023</span>.</li>
+<li>Sizes: byte 1, short 2, int 4, long 8, float 4, double 8, <b>char 2</b> (Unicode), boolean.</li>
+<li>Access from least to most visible: private → default (package) → protected (package + subclasses) → public. The 2023 key put protected before package; see that question's note.</li>
+<li><b>final</b>: constant variable, method can't be overridden <span class="y">2023</span>, class can't be extended. <b>abstract</b> classes can't be instantiated <span class="y">2023</span>. <b>Interfaces</b> allow default methods since Java 8 <span class="y">2023</span>. <b>super</b> refers to the parent class <span class="y">2025</span>; this = current object.</li>
+<li>Exceptions: checked (IOException) vs unchecked (ArithmeticException, NullPointerException, ArrayIndexOutOfBoundsException). try → catch → <b>finally always runs</b>, inner finally before outer <span class="y">2025</span>; throw vs throws; custom exceptions extend Exception <span class="y">2025</span>.</li>
+<li>String is immutable (StringBuilder mutable); == compares references, equals() compares content.</li></ul>
+<h4>Python</h4>
+<ul><li>list [ ] mutable · tuple ( ) immutable · dict {k: v} · set. Slicing s[a:b:c] excludes b; s[::-1] reverses; negative indices count from the end.</li>
+<li>// floor division, ** power, % remainder; range(a, b, step) excludes b; input() returns a str; is (identity) vs == (equality).</li>
+<li>Methods: append, extend, insert, pop, remove, sort; upper, lower, split, join, strip, find, replace. def, lambda, import.</li></ul>
+<h4>.NET</h4>
+<ul><li>CLR runs code (JIT, garbage collection, security); CTS = common types; CLS = interoperability rules; MSIL/CIL = intermediate code; assemblies (.exe/.dll; shared ones in the GAC).</li>
+<li>Collections: ArrayList (by index), <b>Hashtable</b> / Dictionary (by unique key) <span class="y">2023</span>, List&lt;T&gt;, Stack, Queue, SortedList.</li>
+<li>ADO.NET: Connection, Command, DataReader (connected, forward-only), DataSet (disconnected), DataAdapter.</li></ul></section>
+    <section class="sblk prob"><h2>Most probable questions</h2><ul>
+<li>Output of Java code with exceptions and finally blocks (two in 2025).</li>
+<li>Definitions of OOP concepts; true/false about final, abstract, interfaces, main.</li>
+<li>Access-modifier order; what super/this do.</li>
+<li>Python slicing or list output (mostly NDMC); a .NET collection or CLR term.</li></ul></section>
+    <section class="sblk later"><h2>If time permits</h2><ul>
+<li>Java threads (extend Thread or implement Runnable; start() vs run(); synchronized); collections (ArrayList, LinkedList, HashMap, HashSet, TreeMap); wrapper classes and autoboxing; packages.</li>
+<li>Python: list comprehensions, *args/**kwargs, generators (yield), try/except/else/finally, with open().</li>
+<li>C#: value vs reference types, boxing/unboxing, properties, delegates and events, LINQ. ASP.NET state: ViewState, Session, Application, cookies.</li></ul></section></article>
+  <div class="row noprint" style="margin-top:12px"><a class="btn" href="../cheat-sheets/web-technologies.html">← Web technologies</a><span class="spacer"></span><a class="btn" href="../cheat-sheets/computer-organisation.html">Computer organisation →</a></div>
+<div class="card cta-end"><b>Practise in the real exam interface.</b> Full DSSSB papers in a CBT test window: sections that lock in order, the question palette, one 120-minute clock, +1 / −0.25 marking. Free, no sign-up. <a class="btn primary" href="../index.html#/mocks">Open the mock tests</a></div>
+</div></main>
+<footer class="site"><div class="wrap">
+  <nav aria-label="Pages to read"><a href="../index.html">Mock tests &amp; practice</a><a href="../papers/index.html">Previous year papers</a><a href="../cheat-sheets/index.html">Cheat sheets</a><a href="../resources/index.html">Study resources</a><a href="../exam-pattern.html">Exam pattern &amp; syllabus</a><a href="https://github.com/aafaque2/dsssb-tgt-cs-prep/issues" rel="noopener">Report an error</a></nav>
+  <p>Free and independent, not affiliated with DSSSB. Questions belong to DSSSB and are reproduced for exam practice.</p>
+</div></footer>
+</body>
+</html>

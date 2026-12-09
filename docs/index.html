@@ -3,8 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Free practice platform for DSSSB TGT Computer Science: 1,578 real previous-year questions from 8 actual papers, full timed mocks, topic drills, explanations, cheat sheets and a mistakes list. Works offline; no sign-up.">
-<title>DSSSB TGT CS Prep</title>
+<meta name="description" content="Real DSSSB TGT Computer Science papers in an exam-style CBT interface, incl. the 2026 paper with DSSSB's answer key. Free mocks, cheat sheets and notes.">
+<title>DSSSB TGT Computer Science: Free CBT Mock Tests & Real PYQs</title>
+<link rel="canonical" href="https://aafaque2.github.io/dsssb-tgt-cs-prep/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TGT CS Prep">
+<meta property="og:title" content="DSSSB TGT Computer Science: Free CBT Mock Tests & Real PYQs">
+<meta property="og:description" content="Real DSSSB TGT Computer Science papers in an exam-style CBT interface, incl. the 2026 paper with DSSSB's answer key. Free mocks, cheat sheets and notes.">
+<meta property="og:url" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/">
+<meta property="og:image" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TGT CS Prep","url":"https://aafaque2.github.io/dsssb-tgt-cs-prep/","inLanguage":"en","description":"Real DSSSB TGT Computer Science papers in an exam-style CBT interface, incl. the 2026 paper with DSSSB’s answer key. Free mocks, cheat sheets and notes."}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5fd0'/%3E%3Ctext x='32' y='43' font-size='28' text-anchor='middle' fill='white' font-family='Segoe UI,Arial,sans-serif' font-weight='700'%3ECS%3C/text%3E%3C/svg%3E">
 <style>
 :root{
@@ -169,6 +180,11 @@ select,input[type=date],input[type=number],input[type=text]{font:inherit;color:v
 .plan li{margin:4px 0}
 .plan .done{color:var(--muted);text-decoration:line-through}
 .footer-note{margin-top:28px;color:var(--muted);font-size:.82rem}
+footer.site{border-top:1px solid var(--border);padding:14px 0 26px;color:var(--muted);font-size:.85rem}
+footer.site nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-bottom:6px}
+footer.site p{margin:0}
+body:has(.exam) footer.site{display:none}
+@media print{footer.site{display:none}}
 /* ---------- cheat sheets ---------- */
 .y{display:inline-block;font-size:.68rem;font-weight:700;line-height:1.5;color:var(--purple);background:var(--purple-soft);border-radius:999px;padding:0 6px;margin-left:3px;vertical-align:1px;white-space:nowrap}
 .sheet .sblk{border-left:4px solid var(--border);padding:2px 0 2px 16px;margin:20px 0 0}
@@ -250,7 +266,7 @@ select,input[type=date],input[type=number],input[type=text]{font:inherit;color:v
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <div class="brand">TGT CS Prep<small>Post 41/26</small></div>
+  <div class="brand">TGT CS Prep<small>DSSSB</small></div>
   <nav class="tabs" id="tabs">
     <a href="#/home" data-t="home">Home</a>
     <a href="#/mocks" data-t="mocks">Mock tests</a>
@@ -264,7 +280,11 @@ select,input[type=date],input[type=number],input[type=text]{font:inherit;color:v
   </nav>
   <button class="iconbtn" id="themeBtn" title="Toggle light/dark">◐</button>
 </div></header>
-<main><div class="wrap" id="app"></div></main>
+<main><div class="wrap" id="app"><noscript><div class="card"><h1>DSSSB TGT Computer Science practice</h1><p>The mock tests need JavaScript. Without it you can still read the <a href="papers/index.html">previous year papers</a>, the <a href="cheat-sheets/index.html">cheat sheets</a> and the <a href="resources/index.html">study resources</a>.</p></div></noscript></div></main>
+<footer class="site"><div class="wrap">
+  <nav aria-label="Pages to read"><a href="papers/index.html">Previous year papers</a><a href="cheat-sheets/index.html">Cheat sheets</a><a href="resources/index.html">Study resources</a><a href="exam-pattern.html">Exam pattern &amp; syllabus</a></nav>
+  <p>Free and independent, not affiliated with DSSSB. Your progress stays in your own browser.</p>
+</div></footer>
 
 <script src="data/papers.js"></script>
 <script src="data/sheets-b.js"></script>
@@ -303,7 +323,8 @@ const paperPill = p => p.badge ? ["green", p.badge] : KIND_PILL[p.kind] || ["", 
 /* ======================================================================= store */
 const KEY = "tgtcs41.v1";
 // mockMode: how the last full mock was started, "cbt" (exam mode, sections locked) or "free"
-function fresh() { return { v: 1, settings: { examDate: "2026-11-27", category: "UR", theme: "auto", zoom: 1, lang: "en", mockMode: "cbt" }, attempts: {}, qs: {} }; }
+// examDate: "" until the user sets one (Settings); a date in the past counts as none
+function fresh() { return { v: 1, settings: { examDate: "", category: "UR", theme: "auto", zoom: 1, lang: "en", mockMode: "cbt" }, attempts: {}, qs: {} }; }
 function parseState(raw) { try { const s = JSON.parse(raw); if (s && s.v === 1) { s.settings = Object.assign(fresh().settings, s.settings || {}); s.attempts = s.attempts || {}; s.qs = s.qs || {}; return s; } } catch (e) {} return null; }
 const readStored = () => { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
 let S = parseState(readStored()) || fresh();
@@ -336,7 +357,9 @@ const fmt = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600
 const pct = (a, b) => b ? Math.round(a * 100 / b) : 0;
 const n2 = x => (Math.round(x * 100) / 100).toFixed(2).replace(/\.00$/, "");
 const today = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
-const daysLeft = () => { const d = new Date(S.settings.examDate + "T00:00:00"); return Math.round((d - today()) / 864e5); };
+// days to the exam date the user set, or null when none is set or it has passed
+const daysLeft = () => { if (!/^\d{4}-\d{2}-\d{2}$/.test(S.settings.examDate || "")) return null; const n = Math.round((new Date(S.settings.examDate + "T00:00:00") - today()) / 864e5); return n >= 0 ? n : null; };
+const isoDay = d => new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const uid = p => p + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 const shortDate = t => new Date(t).toLocaleDateString(undefined, { day: "numeric", month: "short" });
@@ -434,11 +457,15 @@ window.addEventListener("hashchange", route);
 function route() {
   if (cleanup) { try { cleanup(); } catch (e) {} cleanup = null; }
   const [, view, id, extra, qn] = (location.hash || "#/home").split("/");
-  document.querySelectorAll("#tabs a").forEach(a => a.classList.toggle("on", a.dataset.t === (view === "sheet" ? "sheets" : view === "result" || view === "review" ? "history" : view)));
+  document.querySelectorAll("#tabs a").forEach(a => a.classList.toggle("on", a.dataset.t === (view === "sheet" || view === "drill" ? "sheets" : view === "result" || view === "review" ? "history" : view === "start" ? "mocks" : view)));
   const tab = document.querySelector("#tabs a.on"), nav = tab && tab.parentElement; // on a phone the tab row scrolls: keep the current tab in view
   if (tab && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = tab.offsetLeft - nav.offsetLeft - (nav.clientWidth - tab.offsetWidth) / 2;
   window.scrollTo(0, 0);
-  const v = { home, mocks, practice, mistakesView, facts, settings, history: historyView, sheets: sheetsIndex, sheet: () => sheetView(id), resources: () => resourcesView(id), exam: () => runner(id), result: () => result(id), review: () => review(id, extra, +qn || 0) };
+  const v = { home, mocks, practice, mistakesView, facts, settings, history: historyView, sheets: sheetsIndex, sheet: () => sheetView(id), resources: () => resourcesView(id), exam: () => runner(id), result: () => result(id), review: () => review(id, extra, +qn || 0),
+    // deep links for the static pages and for sharing: #/start/<paper> opens a paper's mode chooser,
+    // #/drill/<sheet> starts a 20-question drill on a cheat sheet's topic. Both leave a normal page in the history.
+    start: () => { history.replaceState(null, "", "#/mocks"); mocks(); if (PMAP[id]) openMock(id); },
+    drill: () => { history.replaceState(null, "", SHEETS.some(s => s.id === id) ? "#/sheet/" + id : "#/sheets"); route(); if (SHEETS.some(s => s.id === id)) sheetDrill(id); } };
   const fn = view === "mistakes" ? v.mistakesView : v[view];
   (fn || home)();
 }
@@ -455,8 +482,10 @@ function home() {
   const weak = SECTIONS.map(s => ({ s, ...acc[s], a: acc[s].c + acc[s].w ? acc[s].c / (acc[s].c + acc[s].w) : null })).filter(x => x.a != null && x.c + x.w >= 5).sort((a, b) => a.a - b.a).slice(0, 3);
   const nextPaper = MOCK_ORDER.find(id => !OFFICIAL_2026.includes(id) && !mocksDone.some(m => m.pid === id));
   app.innerHTML = `
-  <h1>${dl > 0 ? `${dl} day${dl === 1 ? "" : "s"} to your exam` : dl === 0 ? "Exam day — all the best!" : "Exam date has passed"}</h1>
-  <p class="muted">Exam date set to <b>${new Date(S.settings.examDate + "T00:00").toDateString()}</b> · <a href="#/settings">change</a>. Exam window: 27, 28, 30 Nov and 1–4 Dec 2026; your shift is on your e-admit card.</p>
+  ${dl == null ? `<h1>Prepare for DSSSB TGT Computer Science</h1>
+  <p class="muted">Real DSSSB papers in an exam-style CBT interface, cheat sheets ranked by what the papers ask, and the best free videos and notes for every topic. No sign-up: your progress stays in this browser. Exam coming up? <a href="#/settings">Set its date</a> for a countdown and a day-by-day plan.</p>`
+  : `<h1>${dl > 0 ? `${dl} day${dl === 1 ? "" : "s"} to your exam` : "Exam day — all the best!"}</h1>
+  <p class="muted">Exam date set to <b>${new Date(S.settings.examDate + "T00:00").toDateString()}</b> · <a href="#/settings">change</a>.</p>`}
   ${live.length ? `<div class="note blue" style="margin:12px 0">You have ${live.length} unfinished test${live.length > 1 ? "s" : ""}: ${live.map(a => `<a href="#/exam/${a.id}">${esc(a.title)}</a>`).join(", ")}</div>` : ""}
   <div class="grid g4" style="margin:16px 0">
     <div class="card stat"><div class="v">${seen}<span class="muted small"> / ${ALL_REFS.length}</span></div><div class="l">real PYQs attempted</div></div>
@@ -499,7 +528,7 @@ function historyTable(list) {
   }).join("")}</tbody></table>`;
 }
 function planHTML(dl, done) {
-  if (dl < 0) return `<p class="muted">Set your exam date in Settings to get a plan.</p>`;
+  if (dl == null) return `<p class="muted">Set your exam date in <a href="#/settings">Settings</a> to get a day-by-day plan.</p>`;
   const doneIds = new Set(done.map(m => m.pid));
   const todo = MOCK_ORDER.filter(id => !doneIds.has(id));
   const days = []; let ti = 0;
@@ -1143,7 +1172,7 @@ function facts() {
 function settings() {
   app.innerHTML = `<h1>Settings</h1>
   <div class="card"><div class="grid g2">
-    <label>My exam date<br><input type="date" id="ed" value="${esc(S.settings.examDate)}" min="2026-11-01" max="2026-12-31"></label>
+    <label>My exam date <span class="muted small">(optional: for the countdown and the plan)</span><br><input type="date" id="ed" value="${daysLeft() == null ? "" : esc(S.settings.examDate)}" min="${isoDay(today())}"></label>
     <label>My category (for qualifying marks)<br><select id="ct">${Object.keys(QUAL).map(c => `<option ${c === S.settings.category ? "selected" : ""}>${c}</option>`).join("")}</select></label>
     <label>Theme<br><select id="th">${["auto", "light", "dark"].map(t => `<option ${t === S.settings.theme ? "selected" : ""}>${t}</option>`).join("")}</select></label>
     <label>Question size<br><input type="number" id="zz" min="0.6" max="1.8" step="0.1" value="${zoom()}"></label>
@@ -1152,7 +1181,7 @@ function settings() {
     <p class="muted small">Progress is stored in this browser only. Export a backup now and then — clearing browser data erases it.</p>
     <div class="row"><button class="btn" id="ex">Export backup</button><label class="btn">Import backup<input type="file" id="im" accept="application/json" class="hide"></label><span class="spacer"></span><button class="btn danger" id="rs">Reset all progress</button></div>
   </div>`;
-  app.querySelector("#ed").onchange = e => { if (e.target.value) { S.settings.examDate = e.target.value; save(); toast("Exam date saved"); } };
+  app.querySelector("#ed").onchange = e => { S.settings.examDate = e.target.value || ""; save(); toast(e.target.value ? "Exam date saved" : "Exam date cleared"); };
   app.querySelector("#ct").onchange = e => { S.settings.category = e.target.value; save(); };
   app.querySelector("#th").onchange = e => { S.settings.theme = e.target.value; save(); applyTheme(); };
   app.querySelector("#zz").onchange = e => { const v = parseFloat(e.target.value); if (v >= 0.6 && v <= 1.8) { S.settings.zoom = v; save(); } };
@@ -1329,7 +1358,7 @@ function resourcesView(arg) {
   const links = new Set(resIndex().map(e => e.it.url || (e.it.parts && e.it.parts[0].url) || e.it.name)).size;
   const dl = daysLeft(), { all } = resOrder();
   const weakest = all.filter(id => resSheet(id)).map(id => ({ id, a: resAcc(resSheet(id)) })).filter(x => x.a != null).sort((x, y) => x.a - y.a).slice(0, 3);
-  const advice = view !== "topics" || dl < 0 ? "" : dl === 0 ? "<b>Exam day.</b> Don't start anything new; a quick look at a cheat sheet is enough."
+  const advice = view !== "topics" || dl == null ? "" : dl === 0 ? "<b>Exam day.</b> Don't start anything new; a quick look at a cheat sheet is enough."
     : `<b>${dl} day${dl === 1 ? "" : "s"} to go.</b> ` + (dl <= 21
       ? `Attempt a full mock, then watch the same paper <a href="#/resources/papers">solved</a>. For a weak topic, open it and start with its PYQ videos; the <a href="#/resources/series">final-week series</a> revise everything.`
       : "There is time for full courses on the topics that carry the most marks; open a topic to see them.")

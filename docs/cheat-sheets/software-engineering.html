@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software engineering | DSSSB TGT CS Cheat Sheet</title>
+<meta name="description" content="Software engineering for DSSSB TGT Computer Science: must-do facts, the most probable questions and what to read if time permits (about 3 questions per DoE…">
+<link rel="canonical" href="https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/software-engineering.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TGT CS Prep">
+<meta property="og:title" content="Software engineering | DSSSB TGT CS Cheat Sheet">
+<meta property="og:description" content="Software engineering for DSSSB TGT Computer Science: must-do facts, the most probable questions and what to read if time permits (about 3 questions per DoE…">
+<meta property="og:url" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/software-engineering.html">
+<meta property="og:image" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5fd0'/%3E%3Ctext x='32' y='43' font-size='28' text-anchor='middle' fill='white' font-family='Segoe UI,Arial,sans-serif' font-weight='700'%3ECS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../site.css">
+<script>try{var t=JSON.parse(localStorage.getItem("tgtcs41.v1")).settings.theme;if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/"},{"@type":"ListItem","position":2,"name":"Cheat sheets","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/"},{"@type":"ListItem","position":3,"name":"Software engineering","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/software-engineering.html"}]}</script>
+</head>
+<body class="static">
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html">TGT CS Prep<small>DSSSB</small></a>
+  <nav class="tabs"><a href="../index.html#/mocks">Mock tests</a><a href="../papers/index.html">Papers</a><a href="../cheat-sheets/index.html" class="on">Cheat sheets</a><a href="../resources/index.html">Resources</a><a href="../exam-pattern.html">Exam pattern</a></nav>
+</div></header>
+<main><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="../cheat-sheets/index.html">Cheat sheets</a> › <span>Software engineering</span></nav>
+
+<div class="row noprint" style="margin-bottom:12px"><a class="btn sm" href="../cheat-sheets/index.html">← All sheets</a><span class="spacer"></span><a class="btn sm" href="../resources/software-engineering.html">Videos &amp; notes</a><button class="btn sm" onclick="window.print()">Print / save as PDF</button><a class="btn sm primary" href="../index.html#/drill/se">Drill 20 questions</a></div>
+  <article class="card sheet" id="sheet-se"><div class="row" style="gap:8px"><h1 style="margin:0">Software engineering: cheat sheet</h1><span class="pill">If time permits</span><span class="pill">Section B · #14</span></div>
+    <p class="muted" style="margin:6px 0 0">≈ 3 questions per DoE paper</p>
+    <section class="sblk must"><h2>Must do</h2>
+<ul><li>SDLC: requirements (SRS) → design → coding → testing → deployment → maintenance.</li>
+<li>Models: <b>waterfall/linear</b> (fixed requirements, so it can't handle changing ones <span class="y">2023</span>), V-model, incremental, prototyping (unclear requirements), <b>spiral</b> (Boehm; risk-driven), RAD, <b>agile</b> (Scrum sprints, XP pair programming; welcomes change).</li>
+<li>Functional requirements (what the system does) vs non-functional (performance, security, usability).</li>
+<li>Design order: <b>system → architectural → detailed</b> <span class="y">2023</span>. Aim for <b>low coupling, high cohesion</b> <span class="y">2023</span>. Coupling, best → worst: data, stamp, control, external, common, content. Cohesion, best → worst: functional, sequential, communicational, procedural, temporal, logical, coincidental.</li>
+<li>Pressman: framework activities (communication, planning, modelling, construction, deployment) vs umbrella activities (tracking, risk management, quality assurance, configuration management).</li>
+<li>Testing: unit → integration (top-down uses stubs, bottom-up uses drivers) → system → acceptance (alpha at the developer's site, beta at the user's). Black-box (equivalence partitioning, boundary values) vs white-box (statement/branch/path coverage). Regression testing after changes. Verification = built right; validation = right product.</li>
+<li>Cyclomatic complexity V(G) = E − N + 2P = decisions + 1.</li>
+<li>Maintenance: corrective, adaptive, perfective, preventive.</li>
+<li><b>CMM</b> = Capability Maturity Model: 1 initial, 2 repeatable, 3 defined, 4 managed, 5 optimising.</li></ul></section>
+    <section class="sblk prob"><h2>Most probable questions</h2><ul>
+<li>Model for a scenario (changing requirements → agile/evolutionary; high risk → spiral).</li>
+<li>Design order; coupling and cohesion; testing type; maintenance type; CMM.</li></ul></section>
+    <section class="sblk later"><h2>If time permits</h2><ul>
+<li>Estimation: COCOMO (organic, semi-detached, embedded), function points, LOC.</li>
+<li>UML: use case, class, sequence, activity, state, component, deployment diagrams. DFD level 0 = context diagram; data dictionary.</li>
+<li>Gantt and PERT/CPM charts (critical path); risk management; reverse engineering; CASE tools.</li></ul></section></article>
+  <div class="row noprint" style="margin-top:12px"><a class="btn" href="../cheat-sheets/computer-organisation.html">← Computer organisation</a><span class="spacer"></span><a class="btn" href="../cheat-sheets/graphics-multimedia.html">Graphics &amp; multimedia →</a></div>
+<div class="card cta-end"><b>Practise in the real exam interface.</b> Full DSSSB papers in a CBT test window: sections that lock in order, the question palette, one 120-minute clock, +1 / −0.25 marking. Free, no sign-up. <a class="btn primary" href="../index.html#/mocks">Open the mock tests</a></div>
+</div></main>
+<footer class="site"><div class="wrap">
+  <nav aria-label="Pages to read"><a href="../index.html">Mock tests &amp; practice</a><a href="../papers/index.html">Previous year papers</a><a href="../cheat-sheets/index.html">Cheat sheets</a><a href="../resources/index.html">Study resources</a><a href="../exam-pattern.html">Exam pattern &amp; syllabus</a><a href="https://github.com/aafaque2/dsssb-tgt-cs-prep/issues" rel="noopener">Report an error</a></nav>
+  <p>Free and independent, not affiliated with DSSSB. Questions belong to DSSSB and are reproduced for exam practice.</p>
+</div></footer>
+</body>
+</html>

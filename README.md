@@ -58,7 +58,8 @@ Many TGT CS "PYQ" collections are re-typed with errors, attributed to the wrong 
   - Resume unfinished tests, or delete attempts one at a time or in bulk. When deleting, you can also remove their answers from your accuracy stats.
   - History stays intact with the site open in several tabs.
 - **Mistakes notebook** lists every question you last got wrong, ready to re-attempt.
-- **Day-by-day plan** up to the exam date you set.
+- **Day-by-day plan** up to the exam date you set (optional; set it under Settings).
+- **Readable pages for every paper, cheat sheet and topic** ([papers](https://aafaque2.github.io/dsssb-tgt-cs-prep/papers/), [cheat sheets](https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/), [resources](https://aafaque2.github.io/dsssb-tgt-cs-prep/resources/), [exam pattern](https://aafaque2.github.io/dsssb-tgt-cs-prep/exam-pattern.html)). Each paper page has every question with its answer and explanation folded underneath, and a button that opens it as a CBT mock. These pages are plain HTML, so search engines can find them.
 - **Verified exam facts**: vacancies, pattern, qualifying rules, tie-breaks, dates, with sources.
 - **Comfort features**: keyboard shortcuts (`1`–`4`, `Enter`, `←`/`→`, `M`, `C`), dark mode, mobile layout, and a Hindi toggle for the transcribed papers.
 
@@ -161,6 +162,9 @@ docs/                 the website (served by GitHub Pages from /docs)
   data/sheets-*.js    the cheat sheets (Section B must-do, Section B if-time-permits, Section A)
   data/resources.js   study resources for each topic: videos, notes and books
   img/<paper>/        question and option crops, formula images
+  papers/ cheat-sheets/ resources/ exam-pattern.html
+                      readable pages for search engines, built from the app by research/scripts/build_seo.mjs
+  site.css, sitemap.xml, og.png   their styles (copied from index.html), the sitemap, the link-preview image
 screenshots/          images used in this README
 ```
 

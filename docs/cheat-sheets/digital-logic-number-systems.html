@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital logic &amp; number systems | DSSSB TGT CS Cheat Sheet</title>
+<meta name="description" content="Digital logic &amp; number systems for DSSSB TGT Computer Science: must-do facts, the most probable questions and what to read if time permits (about 8 questions…">
+<link rel="canonical" href="https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/digital-logic-number-systems.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TGT CS Prep">
+<meta property="og:title" content="Digital logic &amp; number systems | DSSSB TGT CS Cheat Sheet">
+<meta property="og:description" content="Digital logic &amp; number systems for DSSSB TGT Computer Science: must-do facts, the most probable questions and what to read if time permits (about 8 questions…">
+<meta property="og:url" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/digital-logic-number-systems.html">
+<meta property="og:image" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5fd0'/%3E%3Ctext x='32' y='43' font-size='28' text-anchor='middle' fill='white' font-family='Segoe UI,Arial,sans-serif' font-weight='700'%3ECS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../site.css">
+<script>try{var t=JSON.parse(localStorage.getItem("tgtcs41.v1")).settings.theme;if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/"},{"@type":"ListItem","position":2,"name":"Cheat sheets","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/"},{"@type":"ListItem","position":3,"name":"Digital logic & number systems","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/digital-logic-number-systems.html"}]}</script>
+</head>
+<body class="static">
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html">TGT CS Prep<small>DSSSB</small></a>
+  <nav class="tabs"><a href="../index.html#/mocks">Mock tests</a><a href="../papers/index.html">Papers</a><a href="../cheat-sheets/index.html" class="on">Cheat sheets</a><a href="../resources/index.html">Resources</a><a href="../exam-pattern.html">Exam pattern</a></nav>
+</div></header>
+<main><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="../cheat-sheets/index.html">Cheat sheets</a> › <span>Digital logic &amp; number systems</span></nav>
+
+<div class="row noprint" style="margin-bottom:12px"><a class="btn sm" href="../cheat-sheets/index.html">← All sheets</a><span class="spacer"></span><a class="btn sm" href="../resources/digital-logic-number-systems.html">Videos &amp; notes</a><button class="btn sm" onclick="window.print()">Print / save as PDF</button><a class="btn sm primary" href="../index.html#/drill/digital">Drill 20 questions</a></div>
+  <article class="card sheet" id="sheet-digital"><div class="row" style="gap:8px"><h1 style="margin:0">Digital logic &amp; number systems: cheat sheet</h1><span class="pill green">Must do</span><span class="pill">Section B · #4</span></div>
+    <p class="muted" style="margin:6px 0 0">≈ 8 questions per DoE paper</p>
+    <section class="sblk must"><h2>Must do</h2>
+<h4>Numbers and codes</h4>
+<ul><li>Binary ↔ octal: groups of 3 bits; ↔ hex: groups of 4. Decimal → base b: divide repeatedly (integer part), multiply repeatedly (fraction).</li>
+<li><b>1's complement</b> = flip all bits; <b>2's complement</b> = 1's + 1 (2's complement of 1100 = 0100 <span class="y">2025</span>). n-bit 2's-complement range: −2<sup>n−1</sup> … 2<sup>n−1</sup> − 1.</li>
+<li><b>BCD (8421)</b>: 4 bits per decimal digit; 1010–1111 are invalid; (1000)<sub>10</sub> needs 16 bits. A BCD adder adds 0110 when the sum &gt; 9 or carries; with two 4-bit inputs, 256 − 100 = <b>156</b> combinations are invalid <span class="y">2023</span>.</li>
+<li><b>Gray code</b>: one bit changes per step. Binary → Gray: keep the MSB, then XOR neighbouring bits ((743)<sub>8</sub> = 111100011 → 100010010 <span class="y">2023</span>). Gray → binary: XOR cumulatively.</li>
+<li>Excess-3 = BCD + 3 (self-complementing). ASCII is 7-bit: 'A' 65, 'a' 97, '0' 48. EBCDIC 8-bit; Unicode.</li></ul>
+<h4>Gates and Boolean algebra</h4>
+<ul><li><b>NAND and NOR are universal</b> <span class="y">2025</span>. XOR = 1 when the inputs differ (odd number of 1s) <span class="y">2025</span>; XNOR = 1 when they are equal (A = 1, B = 0 → 0) <span class="y">2025</span>.</li>
+<li>NAND gates needed: NOT 1, AND 2, OR 3, XOR 4, XNOR 5. NOR gates: NOT 1, OR 2, AND 3, XNOR 4, XOR 5.</li>
+<li>Laws: A + A = A · A + 1 = 1 · A + A' = 1 · <b>A + AB = A</b> · A(A + B) = A · <b>A + A'B = A + B</b> · A + BC = (A + B)(A + C) · De Morgan (AB)' = A' + B', (A + B)' = A'B' · consensus AB + A'C + BC = AB + A'C.</li>
+<li>3-input XOR complemented: (A ⊕ B ⊕ C)' = A ⊕ (B ⊙ C) <span class="y">2023</span>.</li>
+<li><b>K-map</b>: cells in Gray-code order; group 1s in blocks of 1, 2, 4, 8 (as large as possible, edges wrap round); don't-cares may be used; SOP = Σm, POS = ΠM <span class="y">2025</span>.</li></ul>
+<h4>Combinational circuits</h4>
+<ul><li>Half adder: S = A ⊕ B, C = AB. Full adder: S = A ⊕ B ⊕ C<sub>in</sub>, C<sub>out</sub> = AB + C<sub>in</sub>(A ⊕ B). Half subtractor: D = A ⊕ B, borrow = A'B.</li>
+<li>MUX: 2<sup>n</sup> inputs, n select lines, 1 output. Decoder: n → 2<sup>n</sup>; encoder: 2<sup>n</sup> → n.</li></ul>
+<h4>Flip-flops and counters</h4>
+<table class="t"><tbody><tr><th>FF</th><th>Next state Q⁺</th><th>Note</th></tr>
+<tr><td>SR</td><td>S + R'Q</td><td>S = R = 1 not allowed</td></tr>
+<tr><td>JK</td><td>JQ' + K'Q</td><td>J = K = 1 toggles; race-around → master–slave</td></tr>
+<tr><td>D</td><td>D</td><td>'delay'; used in registers</td></tr>
+<tr><td>T</td><td>T ⊕ Q</td><td>T = 1 toggles; used in counters</td></tr></tbody></table>
+<ul><li>Mod-N counter needs ⌈log₂N⌉ flip-flops. Mod-M and mod-N in cascade = mod-(M × N). Ring counter with n FFs = mod-n; Johnson = mod-2n.</li>
+<li>Ripple counter: f<sub>max</sub> = 1 ÷ (n × t<sub>pd</sub>), so t<sub>pd</sub> ≤ 1 ÷ (n × f).</li>
+<li>Dividing a binary number by 2 = shift right by one bit (10100 → 01010) <span class="y">2023</span>.</li></ul></section>
+    <section class="sblk prob"><h2>Most probable questions</h2><ul>
+<li>Convert or complement a number; decimal value of a binary number; Gray code of a number.</li>
+<li>BCD questions: bits needed, invalid combinations.</li>
+<li>Output of a gate for given inputs; true/false about universal gates and K-maps.</li>
+<li>Counter questions: modulus of a cascade, flip-flops needed, ripple-counter delay.</li>
+<li>Which ALU operation gives 1 only when the inputs differ (XOR) <span class="y">2025</span>.</li></ul></section>
+    <section class="sblk later"><h2>If time permits</h2><ul>
+<li>Shift registers: SISO, SIPO, PISO, PIPO. Synchronous (common clock) vs asynchronous (ripple) counters.</li>
+<li>Logic families: TTL, CMOS (lowest power), ECL (fastest); fan-in, fan-out, propagation delay, noise margin.</li>
+<li>Priority encoders, comparators, parity generators.</li>
+<li>IEEE 754: single = 1 sign + 8 exponent (bias 127) + 23 mantissa bits; double = 1 + 11 + 52.</li></ul></section></article>
+  <div class="row noprint" style="margin-top:12px"><a class="btn" href="../cheat-sheets/networks-security.html">← Networks &amp; security</a><span class="spacer"></span><a class="btn" href="../cheat-sheets/c-cpp-programming-basics.html">C / C++ &amp; programming basics →</a></div>
+<div class="card cta-end"><b>Practise in the real exam interface.</b> Full DSSSB papers in a CBT test window: sections that lock in order, the question palette, one 120-minute clock, +1 / −0.25 marking. Free, no sign-up. <a class="btn primary" href="../index.html#/mocks">Open the mock tests</a></div>
+</div></main>
+<footer class="site"><div class="wrap">
+  <nav aria-label="Pages to read"><a href="../index.html">Mock tests &amp; practice</a><a href="../papers/index.html">Previous year papers</a><a href="../cheat-sheets/index.html">Cheat sheets</a><a href="../resources/index.html">Study resources</a><a href="../exam-pattern.html">Exam pattern &amp; syllabus</a><a href="https://github.com/aafaque2/dsssb-tgt-cs-prep/issues" rel="noopener">Report an error</a></nav>
+  <p>Free and independent, not affiliated with DSSSB. Questions belong to DSSSB and are reproduced for exam practice.</p>
+</div></footer>
+</body>
+</html>

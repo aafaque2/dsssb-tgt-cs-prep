@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data structures &amp; algorithms | DSSSB TGT CS Cheat Sheet</title>
+<meta name="description" content="Data structures &amp; algorithms for DSSSB TGT Computer Science: must-do facts, the most probable questions and what to read if time permits (about 7 questions…">
+<link rel="canonical" href="https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/data-structures-algorithms.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TGT CS Prep">
+<meta property="og:title" content="Data structures &amp; algorithms | DSSSB TGT CS Cheat Sheet">
+<meta property="og:description" content="Data structures &amp; algorithms for DSSSB TGT Computer Science: must-do facts, the most probable questions and what to read if time permits (about 7 questions…">
+<meta property="og:url" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/data-structures-algorithms.html">
+<meta property="og:image" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5fd0'/%3E%3Ctext x='32' y='43' font-size='28' text-anchor='middle' fill='white' font-family='Segoe UI,Arial,sans-serif' font-weight='700'%3ECS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../site.css">
+<script>try{var t=JSON.parse(localStorage.getItem("tgtcs41.v1")).settings.theme;if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/"},{"@type":"ListItem","position":2,"name":"Cheat sheets","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/"},{"@type":"ListItem","position":3,"name":"Data structures & algorithms","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/data-structures-algorithms.html"}]}</script>
+</head>
+<body class="static">
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html">TGT CS Prep<small>DSSSB</small></a>
+  <nav class="tabs"><a href="../index.html#/mocks">Mock tests</a><a href="../papers/index.html">Papers</a><a href="../cheat-sheets/index.html" class="on">Cheat sheets</a><a href="../resources/index.html">Resources</a><a href="../exam-pattern.html">Exam pattern</a></nav>
+</div></header>
+<main><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="../cheat-sheets/index.html">Cheat sheets</a> › <span>Data structures &amp; algorithms</span></nav>
+
+<div class="row noprint" style="margin-bottom:12px"><a class="btn sm" href="../cheat-sheets/index.html">← All sheets</a><span class="spacer"></span><a class="btn sm" href="../resources/data-structures-algorithms.html">Videos &amp; notes</a><button class="btn sm" onclick="window.print()">Print / save as PDF</button><a class="btn sm primary" href="../index.html#/drill/dsa">Drill 20 questions</a></div>
+  <article class="card sheet" id="sheet-dsa"><div class="row" style="gap:8px"><h1 style="margin:0">Data structures &amp; algorithms: cheat sheet</h1><span class="pill green">Must do</span><span class="pill">Section B · #6</span></div>
+    <p class="muted" style="margin:6px 0 0">≈ 7 questions per DoE paper, mostly complexity</p>
+    <section class="sblk must"><h2>Must do</h2>
+<h4>Complexity table</h4>
+<table class="t"><tbody><tr><th>Algorithm</th><th>Best</th><th>Average</th><th>Worst</th><th>Remember</th></tr>
+<tr><td>Linear search</td><td>O(1)</td><td>O(n)</td><td>O(n)</td><td>any list</td></tr>
+<tr><td>Binary search</td><td>O(1)</td><td>O(log&nbsp;n)</td><td>O(log&nbsp;n) <span class="y">2025</span></td><td>sorted array; divide &amp; conquer</td></tr>
+<tr><td>Bubble sort</td><td>O(n)*</td><td>O(n²)</td><td>O(n²)</td><td>*with a 'swapped' flag; stable</td></tr>
+<tr><td>Selection sort</td><td>O(n²)</td><td>O(n²)</td><td>O(n²) <span class="y">2023</span></td><td>at most n − 1 swaps</td></tr>
+<tr><td>Insertion sort</td><td>O(n)</td><td>O(n²)</td><td>O(n²)</td><td>best for nearly sorted data; stable</td></tr>
+<tr><td>Merge sort</td><td>O(n&nbsp;log&nbsp;n)</td><td>O(n&nbsp;log&nbsp;n) <span class="y">2023</span></td><td>O(n&nbsp;log&nbsp;n)</td><td>stable, O(n) extra space; best for linked lists <span class="y">2025</span></td></tr>
+<tr><td>Quick sort</td><td>O(n&nbsp;log&nbsp;n)</td><td>O(n&nbsp;log&nbsp;n)</td><td>O(n²)</td><td>in place; worst on sorted input with an end pivot</td></tr>
+<tr><td>Heap sort</td><td>O(n&nbsp;log&nbsp;n)</td><td>O(n&nbsp;log&nbsp;n)</td><td>O(n&nbsp;log&nbsp;n)</td><td>in place, not stable</td></tr></tbody></table>
+<p>Analysis has best, average and worst cases; there is no “test case” <span class="y">2025</span>. O = upper bound, Ω = lower bound, Θ = tight bound.</p>
+<h4>Linear structures</h4>
+<ul><li>Linear: array <span class="y">2023</span>, linked list, stack, queue. Non-linear: tree, graph.</li>
+<li><b>Stack</b> (LIFO): push/pop O(1); used for function calls and recursion, undo, expression evaluation, infix → postfix, bracket matching, DFS. <code>A + B * C</code> → postfix <code>A B C * +</code>, prefix <code>+ A * B C</code>.</li>
+<li><b>Queue</b> (FIFO): insert at the rear, delete at the front; circular queue full when (rear + 1) % size == front; deque; priority queue (heap). Used for BFS, scheduling, buffers.</li>
+<li><b>Linked list</b>: node = data + address of the next node <span class="y">2025</span>; no random access, so reaching the k-th node is O(n) <span class="y">2025</span>. Doubly linked: prev + data + next. Deleting the first element of an array is O(n) (shifting) <span class="y">2025</span>.</li></ul>
+<h4>Trees</h4>
+<ul><li>Binary tree: at most 2<sup>l</sup> nodes on level l (root = 0); at most 2<sup>h+1</sup> − 1 nodes with height h; n nodes have n − 1 edges; leaves = (nodes with two children) + 1.</li>
+<li>Traversals: inorder L-N-R (sorted order for a BST) · preorder N-L-R · postorder L-R-N · level order (queue).</li>
+<li>BST search O(log&nbsp;n) on average, O(n) when skewed. AVL: balance factor −1, 0 or +1; LL, RR, LR, RL rotations. Heap: complete binary tree; insert/delete O(log&nbsp;n); build-heap O(n). B/B+ trees index databases.</li></ul>
+<h4>Graphs</h4>
+<ul><li>Adjacency matrix O(V²) space; adjacency list O(V + E).</li>
+<li>BFS uses a queue (shortest path in unweighted graphs); DFS uses a stack/recursion (topological sort, cycle detection).</li>
+<li>MST: Kruskal (sort edges, skip cycles), Prim (grow from a vertex), both greedy. Shortest path: Dijkstra (no negative edges), Bellman–Ford (negative edges allowed), Floyd–Warshall (all pairs).</li>
+<li>Complete graph: n(n − 1)/2 edges; a tree or path graph with n vertices has n − 1 edges. An articulation point disconnects the graph when removed.</li></ul>
+<h4>Design paradigms</h4>
+<ul><li>Divide &amp; conquer: binary search, merge sort <span class="y">2023</span>, quick sort. Greedy: Kruskal, Prim, Dijkstra, Huffman, fractional knapsack. Dynamic programming: 0/1 knapsack, Floyd–Warshall, LCS, matrix-chain. Backtracking: N-queens, sudoku.</li></ul></section>
+    <section class="sblk prob"><h2>Most probable questions</h2><ul>
+<li>Complexity of a sort or search in a stated case (several per paper).</li>
+<li>Best sort for a linked list; paradigm of an algorithm.</li>
+<li>Which structure is linear, or is used for BFS, recursion or undo.</li>
+<li>Traversal of a drawn tree; infix ↔ postfix; counting nodes or edges; articulation points.</li>
+<li>Linked-list node structure and drawbacks.</li></ul></section>
+    <section class="sblk later"><h2>If time permits</h2><ul>
+<li>Hashing: division (k mod m), mid-square, folding; collisions by chaining or open addressing (linear probing clusters, quadratic probing, double hashing); load factor = n ÷ m.</li>
+<li>Recurrences: T(n) = 2T(n/2) + n → O(n&nbsp;log&nbsp;n); T(n) = T(n/2) + 1 → O(log&nbsp;n); T(n) = T(n − 1) + n → O(n²).</li>
+<li>Row-major address of a[i][j] = base + (i × cols + j) × size.</li>
+<li>Tower of Hanoi needs 2<sup>n</sup> − 1 moves. Number of binary trees with n nodes = C(2n, n) ÷ (n + 1).</li></ul></section></article>
+  <div class="row noprint" style="margin-top:12px"><a class="btn" href="../cheat-sheets/c-cpp-programming-basics.html">← C / C++ &amp; programming basics</a><span class="spacer"></span><a class="btn" href="../cheat-sheets/operating-systems-linux.html">Operating systems &amp; Linux →</a></div>
+<div class="card cta-end"><b>Practise in the real exam interface.</b> Full DSSSB papers in a CBT test window: sections that lock in order, the question palette, one 120-minute clock, +1 / −0.25 marking. Free, no sign-up. <a class="btn primary" href="../index.html#/mocks">Open the mock tests</a></div>
+</div></main>
+<footer class="site"><div class="wrap">
+  <nav aria-label="Pages to read"><a href="../index.html">Mock tests &amp; practice</a><a href="../papers/index.html">Previous year papers</a><a href="../cheat-sheets/index.html">Cheat sheets</a><a href="../resources/index.html">Study resources</a><a href="../exam-pattern.html">Exam pattern &amp; syllabus</a><a href="https://github.com/aafaque2/dsssb-tgt-cs-prep/issues" rel="noopener">Report an error</a></nav>
+  <p>Free and independent, not affiliated with DSSSB. Questions belong to DSSSB and are reproduced for exam practice.</p>
+</div></footer>
+</body>
+</html>

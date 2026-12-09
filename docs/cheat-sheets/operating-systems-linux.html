@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operating systems &amp; Linux | DSSSB TGT CS Cheat Sheet</title>
+<meta name="description" content="Operating systems &amp; Linux for DSSSB TGT Computer Science: must-do facts, the most probable questions and what to read if time permits (about 6 questions per…">
+<link rel="canonical" href="https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/operating-systems-linux.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TGT CS Prep">
+<meta property="og:title" content="Operating systems &amp; Linux | DSSSB TGT CS Cheat Sheet">
+<meta property="og:description" content="Operating systems &amp; Linux for DSSSB TGT Computer Science: must-do facts, the most probable questions and what to read if time permits (about 6 questions per…">
+<meta property="og:url" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/operating-systems-linux.html">
+<meta property="og:image" content="https://aafaque2.github.io/dsssb-tgt-cs-prep/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5fd0'/%3E%3Ctext x='32' y='43' font-size='28' text-anchor='middle' fill='white' font-family='Segoe UI,Arial,sans-serif' font-weight='700'%3ECS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../site.css">
+<script>try{var t=JSON.parse(localStorage.getItem("tgtcs41.v1")).settings.theme;if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/"},{"@type":"ListItem","position":2,"name":"Cheat sheets","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/"},{"@type":"ListItem","position":3,"name":"Operating systems & Linux","item":"https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/operating-systems-linux.html"}]}</script>
+</head>
+<body class="static">
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html">TGT CS Prep<small>DSSSB</small></a>
+  <nav class="tabs"><a href="../index.html#/mocks">Mock tests</a><a href="../papers/index.html">Papers</a><a href="../cheat-sheets/index.html" class="on">Cheat sheets</a><a href="../resources/index.html">Resources</a><a href="../exam-pattern.html">Exam pattern</a></nav>
+</div></header>
+<main><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> › <a href="../cheat-sheets/index.html">Cheat sheets</a> › <span>Operating systems &amp; Linux</span></nav>
+
+<div class="row noprint" style="margin-bottom:12px"><a class="btn sm" href="../cheat-sheets/index.html">← All sheets</a><span class="spacer"></span><a class="btn sm" href="../resources/operating-systems-linux.html">Videos &amp; notes</a><button class="btn sm" onclick="window.print()">Print / save as PDF</button><a class="btn sm primary" href="../index.html#/drill/os">Drill 20 questions</a></div>
+  <article class="card sheet" id="sheet-os"><div class="row" style="gap:8px"><h1 style="margin:0">Operating systems &amp; Linux: cheat sheet</h1><span class="pill green">Must do</span><span class="pill">Section B · #7</span></div>
+    <p class="muted" style="margin:6px 0 0">≈ 6 questions per DoE paper</p>
+    <section class="sblk must"><h2>Must do</h2>
+<h4>Processes</h4>
+<ul><li>The OS is the bridge between the user and the hardware <span class="y">2023</span>; the kernel is its core, the shell its command interpreter. System calls: <code>fork()</code> creates a child, exec, wait, exit; <code>getpid()</code> returns the calling process's ID <span class="y">2025</span>.</li>
+<li>States: new → ready → running → terminated; running → waiting (I/O) → ready; running → ready when pre-empted. Memory is released after <b>running → terminated</b> <span class="y">2023</span>.</li>
+<li>PCB: PID, state, program counter, registers, scheduling, memory and I/O information. Thread = lightweight process (shares code, data and files; has its own stack and registers). Zombie: finished but not yet waited for; orphan: parent ended first.</li></ul>
+<h4>Scheduling</h4>
+<ul><li>FCFS (non-pre-emptive; convoy effect) · SJF (lowest average waiting time; SRTF is the pre-emptive version; may starve) · priority (starvation, cured by ageing) · round robin (time quantum; time-sharing) · multilevel feedback queue.</li>
+<li>Turnaround = completion − arrival; waiting = turnaround − burst; response = first run − arrival. The earliest a process can start is its arrival time <span class="y">2025</span>.</li>
+<li>Disk: FCFS, SSTF (nearest first), <b>SCAN</b> = elevator, sweeps one way then reverses <span class="y">2025</span>, C-SCAN, LOOK.</li></ul>
+<h4>Deadlock and synchronisation</h4>
+<ul><li>Four conditions, all needed: <b>mutual exclusion, hold and wait, no pre-emption, circular wait</b>. Handling: prevention (break one), avoidance (Banker's algorithm, safe state), detection and recovery, ignore.</li>
+<li>n processes each needing up to k units of a resource: deadlock is impossible with at least n(k − 1) + 1 units.</li>
+<li>Critical section needs mutual exclusion, progress, bounded waiting. Semaphores (wait/P, signal/V; binary and counting), mutex, monitors.</li></ul>
+<h4>Memory</h4>
+<ul><li>First fit, <b>best fit</b> (smallest hole that fits; leaves tiny useless holes and slows the system <span class="y">2025</span>), worst fit. Internal fragmentation (fixed partitions, paging) vs external (variable partitions; fixed by compaction or paging).</li>
+<li>Paging: logical address = page number + offset; page table; TLB caches translations. <b>Virtual memory</b> extends RAM with disk space <span class="y">2025</span>; a <b>page fault</b> = the page isn't in memory; thrashing = more paging than work.</li>
+<li>Replacement: FIFO (Belady's anomaly), optimal (fewest faults; theoretical), LRU.</li></ul>
+<h4>Linux</h4>
+<ul><li>Directories: <b>/etc</b> configuration files <span class="y">2023</span> · /bin essential commands · /sbin system binaries · /home user homes · /root root's home · /dev device files · /proc process information · /var logs · /tmp · /boot · /usr · /lib.</li>
+<li><b>ext4</b> is the default file system <span class="y">2023</span> (ext3 = ext2 + journaling). Acyclic-graph directories share files through <b>symbolic (soft) or hard links</b> <span class="y">2025</span>.</li>
+<li>Commands: ls (-l, -a), cd, pwd, mkdir, <b>rmdir</b> (empty directory), <b>rm</b> (files; <code>rm -r</code> directory trees) <span class="y">2023</span>, cp, mv (move or rename), cat, head/tail, touch, chmod, chown, grep, find, ps, top, kill, df, du, man, wc, sort, whoami, sudo, tar.</li>
+<li>chmod digits: r = 4, w = 2, x = 1, so 755 = rwxr-xr-x and 644 = rw-r--r--.</li></ul></section>
+    <section class="sblk prob"><h2>Most probable questions</h2><ul>
+<li>Process-state transitions; what a system call returns.</li>
+<li>Scheduling: an algorithm from its property, or waiting/turnaround time from a table.</li>
+<li>Disk algorithm from a description.</li>
+<li>Deadlock conditions; minimum resources to avoid deadlock.</li>
+<li>Page fault, virtual memory, fragmentation, fit strategies.</li>
+<li>Linux: directory for configuration, command for a task, default file system, permissions in octal.</li></ul></section>
+    <section class="sblk later"><h2>If time permits</h2><ul>
+<li>OS types: batch, multiprogramming, time-sharing, multiprocessing, distributed, network, real-time: <b>hard</b> (deadlines must never be missed; pacemakers, missiles) vs <b>soft</b> (occasional misses tolerated; streaming), embedded.</li>
+<li>Boot: BIOS/UEFI → POST → bootloader (GRUB) → kernel → init/systemd. Kernels: monolithic (Linux), microkernel, hybrid (Windows).</li>
+<li>IPC: pipes, message queues, shared memory, signals, <b>sockets</b> (end-point = IP + port) <span class="y">2023</span>. fork() and join() together make a complete subroutine <span class="y">2023</span>.</li>
+<li>Classic problems: producer–consumer, readers–writers, dining philosophers. Spooling, buffering, DMA.</li>
+<li>Shell scripts: <code>#!/bin/bash</code>, $1 (first argument), $# (argument count), $? (last exit status).</li></ul></section></article>
+  <div class="row noprint" style="margin-top:12px"><a class="btn" href="../cheat-sheets/data-structures-algorithms.html">← Data structures &amp; algorithms</a><span class="spacer"></span><a class="btn" href="../cheat-sheets/dbms-sql.html">DBMS &amp; SQL →</a></div>
+<div class="card cta-end"><b>Practise in the real exam interface.</b> Full DSSSB papers in a CBT test window: sections that lock in order, the question palette, one 120-minute clock, +1 / −0.25 marking. Free, no sign-up. <a class="btn primary" href="../index.html#/mocks">Open the mock tests</a></div>
+</div></main>
+<footer class="site"><div class="wrap">
+  <nav aria-label="Pages to read"><a href="../index.html">Mock tests &amp; practice</a><a href="../papers/index.html">Previous year papers</a><a href="../cheat-sheets/index.html">Cheat sheets</a><a href="../resources/index.html">Study resources</a><a href="../exam-pattern.html">Exam pattern &amp; syllabus</a><a href="https://github.com/aafaque2/dsssb-tgt-cs-prep/issues" rel="noopener">Report an error</a></nav>
+  <p>Free and independent, not affiliated with DSSSB. Questions belong to DSSSB and are reproduced for exam practice.</p>
+</div></footer>
+</body>
+</html>
