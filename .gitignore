@@ -1,9 +1,11 @@
-# ---- Local-only material: never part of the public repository ----
-# research notes, raw paper extracts and data-pipeline scratch
+# ---- Kept on the maintainer's machine only: never part of the public repository ----
+# research/: candidates' answer-key and response sheets (personal details), the saved pages of the
+# transcription source and its explanations (third-party work), raw extracts, audit notes, the
+# outreach notes, and research/private-patterns.txt (personal terms the tests scan the site for)
 research/
-# original prototype file
+# the original prototype the project started from
 dsssb_tgt_cs_prep_hub*.html
-# optional local add-ons (never published)
+# the source's own explanations, loaded only when the site is opened from the file system
 docs/data/extras.js
 docs/img-local/
 
@@ -15,3 +17,5 @@ desktop.ini
 ~$*
 .vscode/
 .idea/
+__pycache__/
+node_modules/

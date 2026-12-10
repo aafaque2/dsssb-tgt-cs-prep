@@ -1,0 +1,1479 @@
+;; Sample paper 2 · 2026 pattern — written for this site. Part A: GA, Reasoning, Arithmetic.
+@section General Awareness
+Q: Who took oath as the 53rd Chief Justice of India in November 2025?
+- B. R. Gavai
+* Surya Kant
+- Vikram Nath
+- Sanjiv Khanna
+E: Justice **Surya Kant** became the 53rd Chief Justice of India on 24 November 2025, succeeding Justice B. R. Gavai.
+
+Q: Who was elected Vice-President of India in September 2025?
+- Jagdeep Dhankhar
+* C. P. Radhakrishnan
+- B. Sudershan Reddy
+- Om Birla
+E: **C. P. Radhakrishnan** was elected the 15th Vice-President in September 2025, after Jagdeep Dhankhar resigned. B. Sudershan Reddy was the opposition's candidate.
+
+Q: Which country won the ICC Women's Cricket World Cup 2025?
+- Australia
+- England
+* India
+- South Africa
+E: **India**, captained by Harmanpreet Kaur, beat South Africa in the final at Navi Mumbai on 2 November 2025 to win their first Women's World Cup.
+
+Q: 'Mitra Shakti' is a joint military exercise between India and which country?
+- Nepal
+* Sri Lanka
+- Bangladesh
+- Maldives
+E: **Mitra Shakti** is the India–**Sri Lanka** army exercise. Surya Kiran is with Nepal, Sampriti with Bangladesh and Ekuverin with the Maldives.
+
+Q: Which chess player received the Major Dhyan Chand Khel Ratna for 2024?
+- R. Praggnanandhaa
+* D. Gukesh
+- Arjun Erigaisi
+- Viswanathan Anand
+E: The 2024 Khel Ratna went to **D. Gukesh** (world chess champion), Manu Bhaker, Harmanpreet Singh and Praveen Kumar.
+
+Q: The 77th Republic Day parade in January 2026 celebrated 150 years of which national song?
+- Jana Gana Mana
+* Vande Mataram
+- Saare Jahan Se Achha
+- Jhanda Uncha Rahe Hamara
+E: **Vande Mataram**, written by Bankim Chandra Chattopadhyay in 1875, completed 150 years, and the 2026 parade made it a central theme.
+
+Q: Under which Article can the President promulgate ordinances when Parliament is not in session?
+- Article 72
+* Article 123
+- Article 213
+- Article 356
+E: **Article 123** gives the President the power to promulgate ordinances. Article 213 is the Governor's equivalent, Article 72 the pardoning power and Article 356 President's Rule.
+
+Q: What is the maximum strength of the Rajya Sabha?
+- 245
+* 250
+- 238
+- 552
+E: The maximum is **250**: up to 238 elected representatives of the states and union territories, and 12 members nominated by the President. The present strength is 245.
+
+Q: Which Article of the Constitution abolishes untouchability?
+- Article 14
+- Article 15
+* Article 17
+- Article 21A
+E: **Article 17** abolishes untouchability and forbids its practice in any form.
+
+Q: Under which Article is the Election Commission of India constituted?
+- Article 280
+- Article 315
+* Article 324
+- Article 338
+E: **Article 324** vests the superintendence of elections in the Election Commission. Article 280 sets up the Finance Commission and Article 315 the Public Service Commissions.
+
+Q: Who founded the Arya Samaj in 1875?
+- Raja Ram Mohan Roy
+* Swami Dayananda Saraswati
+- Swami Vivekananda
+- Keshab Chandra Sen
+E: **Swami Dayananda Saraswati** founded the Arya Samaj in Bombay in 1875 ("Go back to the Vedas"). Ram Mohan Roy founded the Brahmo Samaj (1828).
+
+Q: In the Battle of Plassey (1757), the East India Company defeated:
+- Mir Qasim
+* Siraj-ud-Daulah
+- Tipu Sultan
+- Shuja-ud-Daula
+E: Robert Clive defeated Nawab **Siraj-ud-Daulah** of Bengal at Plassey in 1757. Mir Qasim and Shuja-ud-Daula lost at Buxar in 1764.
+
+Q: The Fourth Buddhist Council was held in Kashmir under the patronage of:
+- Ashoka
+* Kanishka
+- Ajatashatru
+- Harshavardhana
+E: The Fourth Council met in Kashmir under the Kushana king **Kanishka**. Ajatashatru sponsored the First Council (Rajagriha) and Ashoka the Third (Pataliputra).
+
+Q: Who founded the Slave (Mamluk) dynasty of the Delhi Sultanate?
+- Iltutmish
+- Balban
+* Qutb-ud-din Aibak
+- Razia Sultan
+E: **Qutb-ud-din Aibak** founded the dynasty in 1206 and began the Qutb Minar, which Iltutmish completed.
+
+Q: The Strait of Malacca separates the Malay Peninsula from:
+- Java
+- Borneo
+* Sumatra
+- Sri Lanka
+E: The **Strait of Malacca** lies between the Malay Peninsula and the Indonesian island of **Sumatra**.
+
+Q: Black soil (regur) is best suited for growing:
+- rice
+- tea
+* cotton
+- jute
+E: Black soil holds moisture well and is rich in lime and iron, making it ideal for **cotton**. It is also called black cotton soil.
+
+Q: Garba is a folk dance of which state?
+- Rajasthan
+* Gujarat
+- Maharashtra
+- Goa
+E: **Garba** (with Dandiya) is a folk dance of **Gujarat**, performed especially during Navratri.
+
+Q: What is the SI unit of electric charge?
+- Ampere
+- Volt
+* Coulomb
+- Ohm
+E: Charge is measured in **coulombs** (1 C = 1 A × 1 s). The ampere measures current, the volt potential difference and the ohm resistance.
+
+Q: Which organ of the human body produces insulin?
+- Liver
+* Pancreas
+- Kidney
+- Thyroid
+E: The beta cells of the islets of Langerhans in the **pancreas** secrete insulin, which lowers blood sugar.
+
+Q: From which date did the Goods and Services Tax (GST) come into force in India?
+- 1 April 2017
+* 1 July 2017
+- 1 January 2018
+- 8 November 2016
+E: GST came into force on **1 July 2017** under the 101st Constitutional Amendment (2016). 8 November 2016 was the date of demonetisation.
+
+@section Reasoning
+Q: Find the next number in the series: 2, 3, 5, 8, 12, 17, ?
+- 22
+* 23
+- 24
+- 25
+E: The differences are 1, 2, 3, 4, 5, so the next difference is 6: 17 + 6 = **23**.
+
+Q: Find the next term: AZ, BY, CX, DW, ?
+* EV
+- EU
+- FV
+- EW
+E: The first letters go forward (A, B, C, D, **E**) and the second letters go backward (Z, Y, X, W, **V**).
+
+Q: If CAT is coded as 24 (3 + 1 + 20), how is DOG coded?
+- 24
+* 26
+- 27
+- 25
+E: Add the alphabet positions: D(4) + O(15) + G(7) = **26**.
+
+Q: Pointing to a photograph, Aman says, "She is the daughter of my father's father's only son." How is the woman related to Aman?
+- Cousin
+* Sister
+- Aunt
+- Niece
+E: Aman's father's father's only son is Aman's father, and his daughter is Aman's **sister**.
+
+Q: Ravi faces north. He turns 90° clockwise, then 180° anticlockwise, and then 45° clockwise. Which direction is he facing now?
+- North-east
+* North-west
+- South-west
+- South-east
+E: North → (90° clockwise) east → (180° anticlockwise) west → (45° clockwise) **north-west**.
+
+Q: Seema is 9th from the top and 16th from the bottom in her class. How many students are there in the class?
+* 24
+- 25
+- 23
+- 26
+E: Total = 9 + 16 − 1 = **24**.
+
+Q: Six friends P, Q, R, S, T and U sit around a circular table facing the centre. P sits opposite S. Q sits to the immediate right of P. T sits to the immediate left of S. U is not a neighbour of P. Who sits opposite Q?
+- R
+- S
+- T
+* U
+E: Facing the centre, right is the anticlockwise neighbour. Going clockwise from P: P, R, U, S, T, Q. Q's seat is opposite U's, so the answer is **U**.
+
+Q: Statements: Some teachers are writers. All writers are readers.
+Conclusions: I. Some teachers are readers. II. All readers are writers.
+* Only conclusion I follows
+- Only conclusion II follows
+- Both I and II follow
+- Neither I nor II follows
+E: The teachers who are writers are also readers, so I follows. "All writers are readers" does not mean all readers are writers. **Only I**.
+
+Q: Statements: Some pens are blue. Some blue things are boxes.
+Conclusions: I. Some pens are boxes. II. No pen is a box.
+- Only conclusion I follows
+- Only conclusion II follows
+* Either I or II follows
+- Neither I nor II follows
+E: Two "some" statements give no definite conclusion. But I and II form a complementary pair (exactly one of them must be true), so **either I or II** follows.
+
+Q: Book : Author :: Statue : ?
+- Painter
+* Sculptor
+- Architect
+- Carpenter
+E: An author creates a book; a **sculptor** creates a statue.
+
+Q: Find the odd one out: Mercury, Venus, Mars, Moon
+- Mercury
+- Venus
+- Mars
+* Moon
+E: Mercury, Venus and Mars are planets; the **Moon** is a natural satellite.
+
+Q: Which arrangement correctly shows the relationship among Kerala, India and Asia?
+* Three circles, one inside the other (Kerala inside India inside Asia)
+- Three separate circles
+- Two overlapping circles and one separate circle
+- Kerala and India overlapping, Asia separate
+E: Kerala is part of India and India is part of Asia: **concentric circles**.
+
+Q: In the sequence B 7 # 4 K @ 3 M 9 $ P 2 % R 5, how many numbers are immediately preceded by a letter and immediately followed by a symbol?
+- 2
+* 3
+- 4
+- 5
+E: B 7 # ✓, M 9 $ ✓, P 2 % ✓. In "# 4 K" and "@ 3 M" the number is preceded by a symbol, and the final 5 has nothing after it. Count = **3**.
+
+Q: Find the missing number: 1, 8, 27, 64, ?, 216
+- 100
+* 125
+- 150
+- 144
+E: The cubes of 1 to 6: the missing one is 5³ = **125**.
+
+Q: Which word cannot be formed from the letters of EDUCATION (each letter used only once)?
+- CAUTION
+- ACTION
+- AUDIT
+* NATION
+E: EDUCATION has only one N, but **NATION** needs two.
+
+Q: How many times do the hour and minute hands of a clock coincide in a day (24 hours)?
+- 24
+* 22
+- 44
+- 48
+E: The hands coincide 11 times in every 12 hours, so **22 times** a day.
+
+Q: A clock shows 3:15. What time does its mirror image show?
+* 8:45
+- 9:45
+- 8:15
+- 9:15
+E: Mirror time = 11:60 − 3:15 = **8:45**.
+
+Q: In a code, every consonant is replaced by the next letter of the alphabet and every vowel by the previous letter. How is MONEY written in that code?
+* NNODZ
+- NPOFZ
+- LNMDX
+- NNOFZ
+E: M → N, O → N, N → O, E → D, Y → Z, giving **NNODZ**.
+
+Q: 6 : 35 :: 8 : ?
+* 63
+- 64
+- 65
+- 48
+E: The rule is n² − 1: 6² − 1 = 35, so 8² − 1 = **63**.
+
+Q: Find the next letter: Z, X, U, Q, ?
+* L
+- M
+- K
+- N
+E: The positions fall by 2, 3, 4, 5: 26, 24, 21, 17, so next is 17 − 5 = 12 = **L**.
+
+@section Arithmetic
+Q: An article marked at ₹3,200 is sold at a discount of 12.5%. What is its selling price?
+* ₹2,800
+- ₹2,750
+- ₹2,900
+- ₹2,600
+E: 12.5% = 1/8, so the discount is 400 and SP = **₹2,800**.
+
+Q: A shopkeeper allows a 15% discount and still gains 2%. If the cost price is ₹500, what is the marked price?
+* ₹600
+- ₹580
+- ₹620
+- ₹650
+E: SP = 500 × 1.02 = 510. MP = 510 ÷ 0.85 = **₹600**.
+
+Q: By selling an article for ₹1,140, a man loses 5%. At what price should he sell it to gain 5%?
+* ₹1,260
+- ₹1,250
+- ₹1,197
+- ₹1,300
+E: CP = 1,140 ÷ 0.95 = 1,200. To gain 5%, SP = 1,200 × 1.05 = **₹1,260**.
+
+Q: Two successive increases of 20% and 10% are equal to a single increase of:
+- 30%
+* 32%
+- 28%
+- 31%
+E: 20 + 10 + (20 × 10)/100 = **32%** (1.2 × 1.1 = 1.32).
+
+Q: A man used to save 20% of his income. His income rises by 10% and his expenditure by 5%. By what percentage do his savings increase?
+- 25%
+* 30%
+- 20%
+- 35%
+E: Take income 100: expenditure 80, savings 20. New income 110, expenditure 84, savings 26. The rise is 6/20 = **30%**.
+
+Q: In how many years will ₹6,000 amount to ₹7,800 at 6% per annum simple interest?
+- 4 years
+* 5 years
+- 6 years
+- 3 years
+E: SI = 1,800 = 6,000 × 6 × T / 100 = 360T, so T = **5 years**.
+
+Q: What is the compound interest on ₹8,000 for 3 years at 5% per annum, compounded annually?
+- ₹1,200
+* ₹1,261
+- ₹1,323
+- ₹1,281
+E: Amount = 8,000 × (21/20)³ = 9,261, so CI = **₹1,261**. (₹1,200 is the simple interest.)
+
+Q: A sum of money at compound interest amounts to ₹6,050 in 2 years and to ₹6,655 in 3 years. What is the rate of interest?
+- 8%
+* 10%
+- 12%
+- 11%
+E: The third year's interest is 6,655 − 6,050 = 605, which is 605/6,050 = **10%** of the previous amount.
+
+Q: What is the compound interest on ₹10,000 for 1 year at 10% per annum, compounded half-yearly?
+- ₹1,000
+* ₹1,025
+- ₹1,050
+- ₹1,102.50
+E: Half-yearly: 5% for 2 periods. 10,000 × 1.05² = 11,025, so CI = **₹1,025**.
+
+Q: A and B together can finish a work in 12 days. A alone can finish it in 20 days. In how many days can B alone finish it?
+- 25 days
+* 30 days
+- 32 days
+- 28 days
+E: B's rate = 1/12 − 1/20 = 2/60 = 1/30, so **30 days**.
+
+Q: A can do a job in 6 days and B in 12 days. Working together they finish it and are paid ₹1,800. What is A's share?
+* ₹1,200
+- ₹900
+- ₹600
+- ₹1,000
+E: Wages are shared by work done: the rates are 1/6 : 1/12 = 2 : 1, so A gets 2/3 of 1,800 = **₹1,200**.
+
+Q: Two pipes can fill a tank in 12 hours and 15 hours, and a third pipe can empty it in 20 hours. If all three are opened together, in how many hours will the empty tank be filled?
+- 8 hours
+* 10 hours
+- 12 hours
+- 9 hours
+E: Net rate = 1/12 + 1/15 − 1/20 = (5 + 4 − 3)/60 = 1/10, so **10 hours**.
+
+Q: The average age of 30 students is 14 years. When the teacher's age is included, the average becomes 15 years. What is the teacher's age?
+- 40 years
+* 45 years
+- 46 years
+- 44 years
+E: 31 × 15 − 30 × 14 = 465 − 420 = **45 years**.
+
+Q: The average of 10 numbers was found to be 40, but one number, 75, had been wrongly read as 57. What is the correct average?
+* 41.8
+- 38.2
+- 42
+- 41
+E: The total was short by 75 − 57 = 18. Correct total = 400 + 18 = 418, so the average is **41.8**.
+
+Q: Two numbers are in the ratio 3 : 5. If 9 is subtracted from each, the ratio becomes 12 : 23. What are the numbers?
+* 33 and 55
+- 30 and 50
+- 36 and 60
+- 27 and 45
+E: (3x − 9)/(5x − 9) = 12/23 gives 69x − 207 = 60x − 108, so x = 11. The numbers are **33 and 55**.
+
+Q: In what ratio must rice costing ₹40 per kg be mixed with rice costing ₹55 per kg to get a mixture worth ₹45 per kg?
+- 1 : 2
+* 2 : 1
+- 3 : 2
+- 2 : 3
+E: By alligation: (55 − 45) : (45 − 40) = 10 : 5 = **2 : 1**.
+
+Q: A car goes from A to B at 60 km/h and returns at 40 km/h. What is its average speed for the whole journey?
+- 50 km/h
+* 48 km/h
+- 45 km/h
+- 52 km/h
+E: For equal distances, average speed = 2xy/(x + y) = 2 × 60 × 40/100 = **48 km/h**.
+
+Q: What is the volume of a cylinder of radius 7 cm and height 10 cm? (Take π = 22/7.)
+* 1,540 cm³
+- 1,450 cm³
+- 3,080 cm³
+- 770 cm³
+E: V = πr²h = 22/7 × 49 × 10 = **1,540 cm³**.
+
+Q: A solid lead sphere of radius 4 cm is melted and recast into small balls of radius 1 cm. How many balls are made?
+- 16
+- 32
+* 64
+- 48
+E: Volume scales with the cube of the radius: (4/1)³ = **64**.
+
+Q: A family spends its monthly income of ₹60,000 as shown. How much more does it spend on food than on education?
+| Head | Food | Rent | Education | Transport | Savings |
+| Share of income | 30% | 25% | 15% | 10% | 20% |
+* ₹9,000
+- ₹6,000
+- ₹12,000
+- ₹15,000
+E: The difference is 30% − 15% = 15% of 60,000 = **₹9,000**.
+
+;; Sample paper 2 — Part A: Hindi, English
+@section Hindi
+@passage
+निम्नलिखित गद्यांश को ध्यानपूर्वक पढ़िए और नीचे दिए गए प्रश्नों के उत्तर दीजिए।
+
+'जल ही जीवन है' — यह वाक्य हम बचपन से सुनते आ रहे हैं, पर इसके अर्थ पर कम ही विचार करते हैं। पृथ्वी का लगभग तीन-चौथाई भाग जल से ढका है, फिर भी पीने योग्य मीठा जल बहुत थोड़ा है। बढ़ती जनसंख्या, शहरों का फैलाव और खेती में पानी के अंधाधुंध उपयोग ने भूजल का स्तर तेज़ी से नीचे गिरा दिया है। कई नगरों में गर्मियों में टैंकरों के आगे लंबी कतारें लगना आम बात हो गई है।
+
+समस्या जितनी बड़ी है, उसका समाधान उतना ही सरल भी है। वर्षा के जल का संचयन, टपकते नलों की मरम्मत, सिंचाई के लिए टपक-विधि और घरों में पानी का संयमित उपयोग — ये छोटे-छोटे कदम मिलकर बड़ा परिवर्तन ला सकते हैं। हमारे पूर्वज बावड़ियों, तालाबों और कुओं के माध्यम से जल-संरक्षण करते थे। आज आवश्यकता है कि हम उस पारंपरिक ज्ञान को आधुनिक तकनीक के साथ जोड़ें। स्मरण रहे, जल की हर बूँद अनमोल है; जो आज इसे बचाएगा, वही कल सुरक्षित रहेगा।
+@end
+Q: गद्यांश के अनुसार इनमें से कौन-सा भूजल-स्तर गिरने का कारण **नहीं** है?
+- बढ़ती जनसंख्या
+- शहरों का फैलाव
+- खेती में पानी का अंधाधुंध उपयोग
+* वर्षा-जल का संचयन
+E: वर्षा-जल का संचयन तो गद्यांश में **समाधान** के रूप में बताया गया है; बाकी तीनों कारण हैं।
+
+Q: गद्यांश में जल-संरक्षण के कौन-से पारंपरिक साधन बताए गए हैं?
+* बावड़ी, तालाब और कुएँ
+- टैंकर और नल
+- बाँध और नहरें
+- टपक-विधि और फव्वारे
+E: "हमारे पूर्वज **बावड़ियों, तालाबों और कुओं** के माध्यम से जल-संरक्षण करते थे।"
+
+Q: गद्यांश में प्रयुक्त 'अनमोल' शब्द का अर्थ है —
+- सस्ता
+* जिसका मूल्य आँका न जा सके
+- बेकार
+- थोड़ा
+E: अनमोल = जिसका कोई मोल (मूल्य) न लगाया जा सके, अर्थात् **बहुमूल्य**।
+
+Q: गद्यांश का केंद्रीय भाव है —
+* जल की हर बूँद बचाना आवश्यक है और यह छोटे प्रयासों से संभव है
+- खेती बंद कर देनी चाहिए
+- शहरों में टैंकरों की संख्या बढ़ानी चाहिए
+- पृथ्वी पर जल की कोई कमी नहीं है
+E: गद्यांश जल-संकट बताकर छोटे-छोटे उपायों से **जल बचाने** की आवश्यकता पर बल देता है।
+
+Q: 'जल' शब्द का पर्यायवाची **नहीं** है —
+- नीर
+- वारि
+- अंबु
+* अनल
+E: नीर, वारि और अंबु जल के पर्यायवाची हैं। **अनल** का अर्थ अग्नि है।
+
+@nopassage
+Q: 'यथाशक्ति' में कौन-सा समास है?
+* अव्ययीभाव
+- तत्पुरुष
+- द्विगु
+- द्वंद्व
+E: यथाशक्ति = शक्ति के अनुसार। पहला पद 'यथा' अव्यय है और प्रधान है, इसलिए **अव्ययीभाव** समास है।
+
+Q: 'त्रिलोक' में कौन-सा समास है?
+* द्विगु
+- बहुव्रीहि
+- कर्मधारय
+- द्वंद्व
+E: त्रिलोक = तीन लोकों का समाहार। पहला पद संख्यावाचक है, इसलिए **द्विगु** समास है।
+
+Q: 'इत्यादि' का सही संधि-विच्छेद है —
+- इत्य + आदि
+* इति + आदि
+- इत् + यादि
+- इति + यादि
+E: इति + आदि: इ + आ = या, इसलिए यह **यण संधि** है।
+
+Q: 'जगन्नाथ' (जगत् + नाथ) में कौन-सी संधि है?
+- स्वर संधि
+* व्यंजन संधि
+- विसर्ग संधि
+- गुण संधि
+E: 'त्' व्यंजन के बाद 'न' आने पर 'त्' का 'न्' हो गया, इसलिए यह **व्यंजन संधि** है।
+
+Q: 'क्षेत्र' का तद्भव रूप है —
+* खेत
+- क्षेत्री
+- छेत्र
+- खेती
+E: तत्सम 'क्षेत्र' से तद्भव **खेत** बना है।
+
+Q: 'कपूर' का तत्सम रूप है —
+* कर्पूर
+- कपूरक
+- कर्पूरा
+- कपुर
+E: 'कपूर' तद्भव है; इसका तत्सम रूप **कर्पूर** है।
+
+Q: इनमें से विदेशज शब्द कौन-सा है?
+- कमल
+* दफ़्तर
+- लोटा
+- अग्नि
+E: **दफ़्तर** फ़ारसी से आया विदेशज शब्द है। कमल और अग्नि तत्सम हैं और लोटा देशज है।
+
+Q: 'कमल' का पर्यायवाची है —
+* जलज
+- जलद
+- जलधि
+- जलचर
+E: **जलज** = जल में जन्म लेने वाला, अर्थात् कमल। जलद = बादल, जलधि = समुद्र, जलचर = जल में रहने वाले जीव।
+
+Q: 'आस्तिक' का विलोम है —
+* नास्तिक
+- आस्था
+- अनास्तिक
+- विश्वासी
+E: आस्तिक (ईश्वर में विश्वास रखने वाला) ↔ **नास्तिक**।
+
+Q: 'दाँत खट्टे करना' मुहावरे का अर्थ है —
+* बुरी तरह पराजित करना
+- खट्टी चीज़ खाना
+- दाँतों में दर्द होना
+- बहुत डर जाना
+E: 'दाँत खट्टे करना' = **बुरी तरह हराना**।
+
+Q: 'अधजल गगरी छलकत जाय' लोकोक्ति का अर्थ है —
+* थोड़ा ज्ञान रखने वाला अधिक दिखावा करता है
+- आधा भरा घड़ा जल्दी टूटता है
+- पानी की बचत करनी चाहिए
+- मेहनत का फल मीठा होता है
+E: अधूरे ज्ञान वाला व्यक्ति **अधिक दिखावा** करता है, जैसे आधी भरी गगरी अधिक छलकती है।
+
+Q: शुद्ध वाक्य चुनिए।
+- मेरे पास अनेकों पुस्तकें हैं।
+* मेरे पास अनेक पुस्तकें हैं।
+- मेरे पास अनेक पुस्तक है।
+- मेरे पास अनेकों पुस्तक हैं।
+E: 'अनेक' स्वयं बहुवचन है, इसलिए 'अनेकों' अशुद्ध है। शुद्ध वाक्य: **मेरे पास अनेक पुस्तकें हैं।**
+
+Q: शुद्ध वर्तनी वाला शब्द चुनिए।
+- उज्वल
+* उज्ज्वल
+- उज्जवल
+- उजज्वल
+E: शुद्ध वर्तनी **उज्ज्वल** (उत् + ज्वल) है।
+
+Q: 'जो किए गए उपकार को न माने' के लिए एक शब्द है —
+- कृतज्ञ
+* कृतघ्न
+- उपकारी
+- स्वार्थी
+E: उपकार न मानने वाला = **कृतघ्न**। उपकार मानने वाला = कृतज्ञ।
+
+Q: 'चरण-कमल बंदौं हरि राई' में कौन-सा अलंकार है?
+- उपमा
+* रूपक
+- यमक
+- उत्प्रेक्षा
+E: चरणों पर कमल का अभेद आरोप है (चरण ही कमल हैं) और कोई वाचक शब्द नहीं है, इसलिए **रूपक** अलंकार है।
+
+@section English
+@passage
+Read the passage and answer the questions that follow.
+
+Reading a book from cover to cover is becoming a rare habit. Most of us now read in short bursts, a headline here and a message there, while switching between apps. Psychologists warn that this constant switching trains the brain to expect quick rewards and makes it harder to concentrate on long, complex texts. The problem is not the screen itself but the way we use it.
+
+Deep reading, in contrast, is slow and demanding. It asks the reader to follow an argument, to remember what came before and to imagine what might follow. In return, it builds vocabulary, sharpens reasoning and helps us understand people whose lives are very different from our own. Teachers have noticed that students who read regularly for pleasure write more clearly and argue more convincingly.
+
+The good news is that the habit can be rebuilt. Setting aside a fixed time each day, keeping the phone in another room and starting with books that genuinely interest us are simple steps that work. Like a muscle, attention grows stronger with patient exercise.
+@end
+Q: According to the passage, what is the main effect of constantly switching between apps?
+* It makes it harder to concentrate on long, complex texts
+- It improves vocabulary
+- It makes reading slower and deeper
+- It damages eyesight
+E: The passage says switching "makes it **harder to concentrate on long, complex texts**".
+
+Q: Which of the following is NOT mentioned as a benefit of deep reading?
+- It builds vocabulary
+- It sharpens reasoning
+- It helps us understand people unlike ourselves
+* It makes us quicker at switching between tasks
+E: The passage criticises task-switching. The other three are named benefits.
+
+Q: The word 'demanding', as used in the passage, means:
+- asking for money
+* needing much effort and attention
+- easy and relaxing
+- loud
+E: Deep reading "is slow and **demanding**": it takes real effort.
+
+Q: To what does the writer compare attention?
+- A screen
+* A muscle
+- A reward
+- An argument
+E: "Like a **muscle**, attention grows stronger with patient exercise."
+
+Q: Which statement best expresses the writer's view?
+- Screens should be banned for students
+* The habit of deep reading is declining, but it can be rebuilt
+- Short messages are better than books
+- Only teachers can improve reading habits
+E: The writer describes the decline, then says "the habit **can be rebuilt**" with simple steps. Screens themselves are not blamed.
+
+@nopassage
+Q: Choose the correct passive form: "Somebody has stolen my bicycle."
+- My bicycle was stolen by somebody.
+* My bicycle has been stolen.
+- My bicycle had been stolen.
+- My bicycle is stolen by somebody.
+E: Present perfect active → **has been + past participle**. An indefinite agent such as "somebody" is usually left out.
+
+Q: Which of the following sentences is NOT in the passive voice?
+- The match was won by India.
+- The letter has been posted.
+* The children are playing in the garden.
+- The cake will be cut at six.
+E: "The children **are playing**" is present continuous **active**. The others use be + past participle.
+
+Q: Choose the correct indirect speech: He said, "I will help you tomorrow."
+- He said that he will help me tomorrow.
+* He said that he would help me the next day.
+- He said that I would help him the next day.
+- He told that he would help me tomorrow.
+E: will → **would**, I → he, you → me, tomorrow → **the next day**. "Told" needs an object.
+
+Q: Choose the correct indirect speech: The teacher said to the students, "Do not make a noise."
+* The teacher told the students not to make a noise.
+- The teacher said the students do not make a noise.
+- The teacher asked the students that do not make a noise.
+- The teacher told to the students not making a noise.
+E: A negative command is reported with **told / ordered + object + not to + verb**.
+
+Q: Choose the word closest in meaning to CANDID.
+* Frank
+- Secretive
+- Polite
+- Angry
+E: Candid = open and honest, **frank**.
+
+Q: Choose the word closest in meaning to DILIGENT.
+- Lazy
+* Hard-working
+- Clever
+- Careless
+E: Diligent = careful and **hard-working**.
+
+Q: Choose the word opposite in meaning to ANCIENT.
+- Old
+- Antique
+* Modern
+- Historic
+E: Ancient ↔ **modern**.
+
+Q: Choose the word opposite in meaning to EXPAND.
+- Enlarge
+* Contract
+- Extend
+- Spread
+E: Expand (become larger) ↔ **contract** (become smaller).
+
+Q: What does the idiom 'a piece of cake' mean?
+* Something very easy
+- Something delicious
+- A small share
+- A celebration
+E: "The test was **a piece of cake**" means it was very easy.
+
+Q: What does the idiom 'to turn a deaf ear' mean?
+- To become deaf
+* To ignore a request or advice
+- To listen carefully
+- To speak in a whisper
+E: To turn a deaf ear (to something) = **to refuse to listen**; to ignore it.
+
+Q: One word for 'a list of books and articles referred to in a piece of writing':
+- Biography
+* Bibliography
+- Autobiography
+- Anthology
+E: **Bibliography**. A biography is a life story, and an anthology is a collection of poems or stories.
+
+Q: One word for 'an abnormal fear of heights':
+- Hydrophobia
+- Claustrophobia
+* Acrophobia
+- Xenophobia
+E: **Acrophobia**. Hydrophobia is fear of water, claustrophobia fear of closed spaces and xenophobia fear or dislike of foreigners.
+
+Q: Choose the correctly spelt word.
+- Neccessary
+* Necessary
+- Necesary
+- Neccesary
+E: **Necessary**: one c and a double s.
+
+Q: Find the part of the sentence that has an error: "The quality of the mangoes / were not good / this year, / so we bought only a few."
+- The quality of the mangoes
+* were not good
+- this year,
+- so we bought only a few
+E: The subject is "quality" (singular), so the verb must be **was**: The quality of the mangoes was not good.
+
+Q: Fill in the blank: She is very good ___ mathematics.
+- in
+* at
+- on
+- with
+E: We say **good at** a subject or skill.
+
+;; Sample paper 2 — Section B
+@section Discipline 1
+Q: The binary equivalent of the hexadecimal number F2 is:
+* 1111 0010
+- 1111 0100
+- 1110 0010
+- 0010 1111
+E: F = 1111 and 2 = 0010, giving **1111 0010** (= 242 in decimal).
+
+Q: The binary equivalent of the decimal number 100 is:
+* 1100100
+- 1010100
+- 1100010
+- 1101100
+E: 100 = 64 + 32 + 4, so the bits are **1100100**.
+
+Q: The decimal value of the octal number 157 is:
+* 111
+- 157
+- 109
+- 117
+E: 1 × 64 + 5 × 8 + 7 × 1 = 64 + 40 + 7 = **111**.
+
+Q: What is the BCD (8421) code of the decimal number 59?
+* 0101 1001
+- 0011 1011
+- 0101 1010
+- 1001 0101
+E: In BCD each decimal digit gets its own 4 bits: 5 = 0101 and 9 = 1001, giving **0101 1001**. (0011 1011 is the pure binary form of 59.)
+
+Q: What is the 1's complement of 1011 0100?
+* 0100 1011
+- 0100 1100
+- 1011 0011
+- 1100 1011
+E: Invert every bit: 1011 0100 → **0100 1011**. Adding 1 would give the 2's complement, 0100 1100.
+
+Q: Which two gates are called universal gates?
+- AND and OR
+* NAND and NOR
+- XOR and XNOR
+- NOT and AND
+E: Any Boolean function can be built using only **NAND** gates, or only **NOR** gates.
+
+Q: In a half adder, the carry output is given by:
+- A ⊕ B
+* A · B
+- A + B
+- (A · B)′
+E: A half adder gives Sum = A ⊕ B and **Carry = A · B** (an AND gate).
+
+Q: How many rows does the truth table of a 4-variable Boolean function have?
+- 8
+* 16
+- 4
+- 32
+E: n variables give 2ⁿ input combinations: 2⁴ = **16**.
+
+Q: In a Karnaugh map, a group of four adjacent 1s (a quad) eliminates how many variables?
+- 1
+* 2
+- 3
+- 4
+E: A pair eliminates 1 variable, a **quad 2** and an octet 3.
+
+Q: Which input combination is not allowed in an SR flip-flop made of NOR gates?
+- S = 0, R = 0
+- S = 0, R = 1
+- S = 1, R = 0
+* S = 1, R = 1
+E: **S = R = 1** tries to set and reset together and leaves the output invalid. The JK flip-flop turns this case into toggling.
+
+Q: What is the minimum number of flip-flops needed to build a mod-10 (decade) counter?
+- 3
+* 4
+- 5
+- 10
+E: 3 flip-flops give only 8 states, so **4** are needed (16 states, of which 10 are used).
+
+Q: Cache memory is placed between:
+* the CPU and main memory
+- main memory and the hard disk
+- the keyboard and the CPU
+- ROM and RAM
+E: **Cache** is a small, fast memory between the **CPU and main memory** that holds recently used data and instructions.
+
+Q: Which feature is typical of a RISC processor?
+* A small set of simple instructions, most executing in one clock cycle
+- A very large set of complex, variable-length instructions
+- Few general-purpose registers
+- Instructions that work only on memory operands
+E: **RISC** uses simple, fixed-length instructions, many registers and load/store access to memory. CISC has many complex instructions.
+
+Q: In which addressing mode is the operand itself part of the instruction?
+- Direct
+- Indirect
+* Immediate
+- Register
+E: In **immediate** addressing (for example `MVI A, 05H`) the data is inside the instruction.
+
+Q: Pipelining improves CPU performance by:
+* overlapping the stages of several instructions so that more instructions finish per unit time
+- increasing the size of the main memory
+- running one instruction at a time from start to finish
+- replacing the cache with registers
+E: In a **pipeline**, fetch, decode, execute and so on work on different instructions at the same time, which raises throughput.
+
+Q: An interrupt is:
+* a signal that makes the CPU suspend its current work to deal with an event
+- a permanent error in the hardware
+- an instruction that stops the computer
+- a type of memory
+E: On an **interrupt** (for example a key press), the CPU saves its state, runs the interrupt service routine and then resumes.
+
+Q: Which of the following is volatile memory?
+- ROM
+* RAM
+- Hard disk
+- Flash drive
+E: **RAM** loses its contents when the power goes off. ROM, disks and flash memory keep their data.
+
+Q: Virtual memory allows:
+* a program to use more memory than is physically present, by using part of the disk
+- the CPU to run without any memory
+- data to be stored in the cache permanently
+- two CPUs to share one register
+E: **Virtual memory** keeps pages on disk and brings them into RAM when they are needed (paging).
+
+Q: Standard ASCII is a code of how many bits, representing 128 characters?
+* 7
+- 8
+- 16
+- 32
+E: Standard ASCII uses **7 bits** (2⁷ = 128 characters). Extended ASCII uses 8 bits, and Unicode (UTF-16) uses 16-bit units.
+
+Q: Which of these audio formats uses lossless compression?
+- MP3
+- AAC
+* FLAC
+- Ogg Vorbis
+E: **FLAC** (Free Lossless Audio Codec) compresses audio without losing any data. MP3, AAC and Vorbis are lossy.
+
+@section Discipline 2
+Q: What is the output of this C code?
+```
+int a = 10, b = 3;
+printf("%d %d", a / b, a % b);
+```
+* 3 1
+- 3.33 1
+- 3 0
+- 1 3
+E: Integer division gives 10 / 3 = 3 and the remainder 10 % 3 = 1, so it prints **3 1**.
+
+Q: In C, what does `sizeof(char)` return?
+* 1
+- 2
+- 4
+- It depends on the compiler
+E: The C standard defines `sizeof(char)` as **1** on every system.
+
+Q: What is the output of this C code?
+```
+int i = 0;
+while (i < 5) {
+    i++;
+    if (i == 3) continue;
+    printf("%d ", i);
+}
+```
+* 1 2 4 5
+- 0 1 2 4
+- 1 2 3 4 5
+- 1 2
+E: `continue` skips the printf only when i is 3, so it prints **1 2 4 5**.
+
+Q: What is the output of this C code?
+```
+int n = 2;
+switch (n) {
+    case 1: printf("A");
+    case 2: printf("B");
+    case 3: printf("C");
+    default: printf("D");
+}
+```
+- B
+- BC
+* BCD
+- D
+E: Control jumps to case 2, and with no `break` it falls through every case after it: **BCD**.
+
+Q: What is the output of this C code?
+```
+int x = 25;
+int *p = &x;
+*p = *p + 5;
+printf("%d", x);
+```
+- 25
+* 30
+- 5
+- the address of x
+E: p points to x, so changing the pointed-to value changes x itself: 25 + 5 = **30**.
+
+Q: Which C++ access specifier makes members accessible inside the class and its derived classes, but not outside them?
+- public
+- private
+* protected
+- friend
+E: **protected** members can be used by derived classes but not by outside code. private members are visible only inside the class. (friend is a keyword, not an access specifier.)
+
+Q: In C++, virtual functions are used to achieve:
+- compile-time polymorphism
+* run-time polymorphism
+- encapsulation
+- operator overloading
+E: A call through a base-class pointer or reference to a **virtual** function is resolved at **run time** (dynamic binding).
+
+Q: What is the output of this C++ program?
+```
+class A {
+public:
+    A()  { cout << "A"; }
+    ~A() { cout << "a"; }
+};
+class B : public A {
+public:
+    B()  { cout << "B"; }
+    ~B() { cout << "b"; }
+};
+int main() { B obj; return 0; }
+```
+* ABba
+- BAab
+- ABab
+- BAba
+E: Constructors run base first (A, then B); destructors run in reverse (b, then a): **ABba**.
+
+Q: Which OOP feature lets a new class reuse the properties and methods of an existing class?
+- Polymorphism
+* Inheritance
+- Abstraction
+- Overloading
+E: **Inheritance** lets a derived (child) class acquire the members of a base (parent) class.
+
+Q: Which of these is NOT a primitive data type in Java?
+- int
+- boolean
+- char
+* String
+E: **String** is a class (a reference type). Java's eight primitive types are byte, short, int, long, float, double, char and boolean.
+
+Q: What is the output of this Java code?
+```
+String s = "DSSSB";
+System.out.println(s.length() + s.charAt(1));
+```
+- 5S
+* 88
+- 6
+- A compile-time error
+E: `s.length()` is the int 5 and `s.charAt(1)` is the char 'S'. int + char is numeric addition, and 'S' has code 83, so it prints **88**. (`"" + 5 + 'S'` would print 5S.)
+
+Q: Which Java keyword prevents a method from being overridden in a subclass?
+* final
+- abstract
+- super
+- this
+E: A **final** method cannot be overridden, and a final class cannot be extended. An abstract method must be overridden.
+
+Q: In Visual Basic 6.0, which function shows a dialog box that waits for the user to type some text?
+- MsgBox
+* InputBox
+- TextBox
+- Print
+E: **InputBox** returns the text the user types. MsgBox only shows a message with buttons, and TextBox is a control, not a function.
+
+Q: In Visual Basic 6.0, what is the extension of a form file?
+* .frm
+- .vbp
+- .bas
+- .exe
+E: Forms are saved as **.frm**, projects as .vbp and standard modules as .bas.
+
+Q: In Visual Basic 6.0, which control runs code at regular time intervals?
+* Timer
+- Clock
+- Shape
+- Line
+E: The **Timer** control fires its Timer event every Interval milliseconds while it is enabled.
+
+Q: In Visual Basic 6.0, which loop checks its condition at the start and repeats while the condition is True?
+* Do While … Loop
+- Do … Loop Until
+- For … Next
+- Select Case
+E: **Do While … Loop** tests first, so its body may not run at all. Do … Loop Until tests at the end. For … Next is a counted loop, and Select Case is not a loop.
+
+Q: In Visual Basic 6.0, a misspelt keyword or a missing End If produces which type of error?
+* Syntax error
+- Run-time error
+- Logic error
+- Overflow error
+E: Breaking the rules of the language is a **syntax** (compile) error. Division by zero at run time is a run-time error, and a wrong formula is a logic error.
+
+Q: Which PHP function returns the number of elements in an array?
+* count()
+- length()
+- size()
+- strlen()
+E: **count($arr)** gives the number of elements. strlen() gives the length of a string.
+
+Q: In PHP, which superglobal holds the data sent by an HTML form with method="post"?
+- $_GET
+* $_POST
+- $_FORM
+- $_SERVER
+E: Form fields sent with the POST method are read from **$_POST**, as in `$_POST['name']`. $_FORM does not exist.
+
+Q: Which operator joins (concatenates) two strings in PHP?
+- +
+* . (dot)
+- &
+- ++
+E: PHP uses the **dot**: `"Hello" . " World"`. (In JavaScript, + joins strings.)
+
+@section Discipline 3
+Q: Which SQL command adds a new row to a table?
+- ADD ROW
+* INSERT INTO
+- UPDATE
+- ALTER TABLE
+E: `INSERT INTO table VALUES (...)` adds rows. UPDATE changes existing rows, and ALTER changes the table's structure.
+
+Q: Which SQL aggregate function returns the number of rows?
+- SUM()
+* COUNT()
+- MAX()
+- TOTAL()
+E: `COUNT(*)` counts rows; `COUNT(column)` counts the non-NULL values.
+
+Q: Which SQL command cancels the changes made by the current transaction?
+- COMMIT
+* ROLLBACK
+- GRANT
+- SAVE
+E: **ROLLBACK** undoes the uncommitted changes. COMMIT makes them permanent, and GRANT gives privileges.
+
+Q: A foreign key in a table:
+* refers to the primary key of another table (or the same table)
+- must always be unique
+- can never be NULL
+- is the same as the primary key of its own table
+E: A **foreign key** links two tables and enforces referential integrity. It may repeat and may be NULL unless constrained.
+
+Q: In a relation, if A → B and B → C hold (and B does not determine A), then A → C is a:
+- partial dependency
+* transitive dependency
+- multivalued dependency
+- trivial dependency
+E: A → B → C makes A → C a **transitive dependency**. Removing it is the aim of 3NF.
+
+Q: A minimal super key (one with no unnecessary attributes) is called a:
+- super key
+* candidate key
+- foreign key
+- composite key
+E: A **candidate key** is a super key from which no attribute can be removed. One candidate key is chosen as the primary key.
+
+Q: Using FIFO page replacement with 3 frames, how many page faults occur for the reference string 1, 2, 3, 4, 1, 2?
+- 4
+- 5
+* 6
+- 3
+E: 1, 2, 3 fill the frames (3 faults). 4 replaces 1, then 1 replaces 2, then 2 replaces 3. Every reference is a fault: **6**.
+
+Q: Which of these scheduling algorithms can lead to starvation of long processes?
+- FCFS
+- Round Robin
+* Shortest Job First
+- None of them
+E: **SJF** keeps choosing shorter jobs, so a long job can wait indefinitely. Aging solves this.
+
+Q: Thrashing occurs when:
+* a process spends more time swapping pages in and out than executing
+- the CPU is idle because there are no processes
+- two processes wait for each other forever
+- the hard disk becomes full
+E: **Thrashing** comes from too few frames: page faults keep happening and CPU use falls. Two processes waiting for each other is a deadlock.
+
+Q: A process in the 'ready' state is:
+- waiting for an I/O operation to finish
+* waiting to be given the CPU
+- currently running on the CPU
+- terminated
+E: **Ready** means the process could run and is waiting in the ready queue for the CPU. A process waiting for I/O is in the waiting (blocked) state.
+
+Q: A solution to the critical-section problem must satisfy mutual exclusion, progress and:
+* bounded waiting
+- circular wait
+- preemption
+- paging
+E: The three requirements are mutual exclusion, progress and **bounded waiting**. Circular wait is a deadlock condition.
+
+Q: Port number 53 is used by:
+* DNS
+- FTP
+- Telnet
+- DHCP
+E: **DNS** uses port 53. FTP uses 20/21, Telnet 23 and DHCP 67/68.
+
+Q: Which device works at the data link layer and forwards frames using MAC addresses?
+- Hub
+- Repeater
+* Switch
+- Router
+E: A **switch** learns MAC addresses and forwards each frame only to the right port. Hubs and repeaters work at the physical layer, and routers at the network layer.
+
+Q: How many layers does the OSI reference model have?
+- 4
+- 5
+* 7
+- 8
+E: The OSI model has **7** layers: Physical, Data link, Network, Transport, Session, Presentation and Application. TCP/IP is usually described with 4.
+
+Q: Which statement about UDP is correct?
+- It is connection-oriented and reliable
+* It is connectionless and does not guarantee delivery
+- It uses a three-way handshake
+- It always delivers data in order
+E: **UDP** sends datagrams without setting up a connection and without acknowledgements, which makes it fast but unreliable. TCP is the reliable, connection-oriented protocol.
+
+Q: In which network topology are all nodes connected to a central hub or switch?
+- Bus
+- Ring
+* Star
+- Mesh
+E: In a **star** topology every device connects to a central device, so one cable failure affects only that device.
+
+Q: Which protocol automatically assigns IP addresses to hosts on a network?
+- DNS
+* DHCP
+- ARP
+- ICMP
+E: **DHCP** leases IP addresses (with subnet mask, gateway and DNS) to hosts. ARP maps an IP address to a MAC address.
+
+Q: A firewall is used to:
+* monitor and control incoming and outgoing network traffic according to security rules
+- speed up the processor
+- store backups of files
+- repair damaged hard disks
+E: A **firewall** (hardware or software) allows or blocks traffic according to rules, keeping out unauthorised access.
+
+Q: Malware that encrypts a victim's files and demands payment to unlock them is called:
+- adware
+* ransomware
+- a worm
+- a rootkit
+E: **Ransomware** (for example WannaCry) locks data and demands a ransom.
+
+Q: Which of the following is the strongest password?
+- password123
+- Rahul1990
+- qwerty
+* T#8vLq!2zR
+E: **T#8vLq!2zR** is long and mixes upper and lower case, digits and symbols, with no dictionary words or personal details.
+
+@section Discipline 4
+Q: A stack is empty. After push(1), push(2), pop(), push(3), push(4), pop(), which element is at the top?
+- 1
+* 3
+- 4
+- 2
+E: The stack goes [1, 2] → pop → [1] → [1, 3] → [1, 3, 4] → pop → [1, 3]. The top is **3**.
+
+Q: What is the time complexity of searching for a key in a balanced binary search tree with n nodes?
+- O(1)
+* O(log n)
+- O(n)
+- O(n log n)
+E: Each comparison discards half the remaining tree, so the search takes **O(log n)**. A badly unbalanced (skewed) BST can degrade to O(n).
+
+Q: Which sorting algorithm repeatedly compares adjacent elements and swaps them if they are in the wrong order?
+- Selection sort
+- Insertion sort
+* Bubble sort
+- Merge sort
+E: **Bubble sort** swaps neighbouring elements, so the largest "bubbles" to the end in each pass.
+
+Q: What is the worst-case time complexity of merge sort?
+- O(n²)
+* O(n log n)
+- O(n)
+- O(log n)
+E: Merge sort always splits in half and merges in linear time: **O(n log n)** in every case, at the cost of O(n) extra space.
+
+Q: In a singly linked list, each node contains data and:
+- a pointer to the previous node
+- pointers to both the next and previous nodes
+* a pointer to the next node
+- the index of the node
+E: A singly linked node has data and a **next** pointer. A doubly linked node also has a previous pointer.
+
+Q: In hashing, a collision occurs when:
+* two different keys are mapped to the same hash address
+- the hash table becomes empty
+- a key is stored twice at different addresses
+- the hash function returns a negative number
+E: A **collision** means two keys hash to the same slot. It is handled by chaining or open addressing (linear probing and so on).
+
+Q: Which statement best describes the Agile approach to software development?
+* Software is built in short iterations with frequent customer feedback
+- All requirements are fixed before any design begins
+- Testing is done only once, at the end
+- Documentation matters more than working software
+E: **Agile** (Scrum and others) delivers working software in short sprints and welcomes change through regular customer involvement.
+
+Q: A program's control flow graph has 9 edges and 7 nodes. What is its cyclomatic complexity?
+- 2
+- 3
+* 4
+- 16
+E: V(G) = E − N + 2 = 9 − 7 + 2 = **4**, the number of independent paths to test.
+
+Q: Which testing is carried out by real users at their own site before the final release?
+- Alpha testing
+* Beta testing
+- Unit testing
+- Integration testing
+E: **Beta testing** is done by end users in their real environment. Alpha testing is done at the developer's site.
+
+Q: Which HTML tag creates an ordered (numbered) list?
+- `<ul>`
+* `<ol>`
+- `<li>`
+- `<dl>`
+E: `<ol>` makes a numbered list and `<ul>` a bulleted one; `<li>` marks each item.
+
+Q: Which HTML tag displays an image?
+- `<image>`
+* `<img>`
+- `<pic>`
+- `<src>`
+E: `<img src="photo.jpg" alt="...">`: **img** is an empty tag, and src is its attribute.
+
+Q: What does the JavaScript statement `console.log(2 + "3");` print?
+- 5
+* 23
+- 2 + 3
+- NaN
+E: When one operand is a string, + joins strings: 2 becomes "2" and the result is **"23"**.
+
+Q: Which JavaScript method writes text directly into the HTML document?
+- console.log()
+* document.write()
+- window.print()
+- alert()
+E: **document.write()** writes into the page. console.log() writes to the browser console, alert() shows a pop-up, and window.print() prints the page.
+
+Q: A well-formed XML document must have:
+* exactly one root element that contains all the other elements
+- at least two root elements
+- no closing tags
+- only predefined tags
+E: Well-formed XML has **a single root element**, properly nested and closed tags, and case-sensitive matching tag names.
+
+Q: If A is a 2 × 3 matrix and B is a 3 × 4 matrix, what is the order of the product AB?
+* 2 × 4
+- 3 × 3
+- 4 × 2
+- AB is not defined
+E: (m × n)(n × p) gives m × p: (2 × 3)(3 × 4) = **2 × 4**.
+
+Q: What is the median of 7, 3, 9, 5, 11, 13?
+- 7
+* 8
+- 9
+- 8.5
+E: In order: 3, 5, 7, 9, 11, 13. With an even count, the median is the mean of the two middle values: (7 + 9)/2 = **8**.
+
+Q: Two fair coins are tossed. What is the probability of getting at least one head?
+- 1/4
+- 1/2
+* 3/4
+- 1
+E: The outcomes are HH, HT, TH, TT. Only TT has no head, so P = 1 − 1/4 = **3/4**.
+
+Q: For a given gas, the rms speed of its molecules is proportional to:
+- T
+* √T
+- T²
+- 1/T
+E: v_rms = √(3RT/M), so for a given gas it varies as **√T** (absolute temperature).
+
+Q: How many translational degrees of freedom does a monoatomic gas molecule have?
+* 3
+- 5
+- 6
+- 7
+E: A monoatomic molecule (He, Ne, Ar) can only move along x, y and z: **3** degrees of freedom. A diatomic molecule has 5 at ordinary temperatures.
+
+Q: A current of 2 A flows through a 10 Ω resistor. What is the potential difference across it?
+- 5 V
+* 20 V
+- 12 V
+- 0.2 V
+E: By Ohm's law V = IR = 2 × 10 = **20 V**.
+
+@section Discipline 5
+Q: When goods are bought for cash, which account is debited?
+- Cash account
+* Purchases account
+- Sales account
+- Capital account
+E: The entry is: **Purchases A/c Dr.**, to Cash A/c. Purchases (an expense) are debited and cash (an asset going out) is credited.
+
+Q: Goods taken by the owner for personal use are recorded in the:
+* Drawings account
+- Capital account
+- Sales account
+- Purchases account
+E: Drawings A/c Dr., to Purchases A/c. Anything the owner withdraws goes to **Drawings**, which is later deducted from capital.
+
+Q: Which of the following is a current asset?
+- Machinery
+- Land
+* Stock (inventory)
+- Goodwill
+E: **Stock** is expected to turn into cash within a year. Machinery and land are fixed assets, and goodwill is an intangible asset.
+
+Q: In which book are all transactions first recorded in chronological order?
+- Ledger
+* Journal
+- Trial balance
+- Balance sheet
+E: The **journal** is the book of original (prime) entry. Its entries are then posted to the ledger.
+
+Q: Under perfect competition, an individual firm is a:
+- price maker
+* price taker
+- monopolist
+- member of a cartel
+E: Under **perfect competition** there are many sellers of an identical product, so each firm must accept the market price: it is a **price taker**.
+
+Q: Price elasticity of demand measures how strongly the quantity demanded responds to a change in:
+- supply
+* price
+- taxes
+- technology
+E: Price elasticity = % change in quantity demanded ÷ % change in **price**.
+
+Q: Which of the following is an example of C2C e-commerce?
+* A person selling a used phone to another person on a resale website
+- A company buying raw material from another company online
+- A shop selling goods to customers on its website
+- A government department taking bids online
+E: **C2C** is consumer to consumer, as on OLX. The others are B2B, B2C and B2G or G2B.
+
+Q: Electronic Data Interchange (EDI) is used for:
+* computer-to-computer exchange of business documents such as orders and invoices in a standard format
+- sending personal e-mail
+- designing web pages
+- playing online games
+E: **EDI** lets the computers of trading partners exchange documents directly in standard formats, with no paperwork.
+
+Q: A Decision Support System (DSS) mainly helps managers to:
+* make semi-structured decisions using data, models and analysis
+- record daily transactions
+- repair office equipment
+- print salary slips only
+E: A **DSS** offers interactive what-if analysis for semi-structured problems. Recording transactions is the job of a TPS.
+
+Q: A machine costs ₹1,00,000 and has a scrap value of ₹10,000 after 9 years. What is the annual depreciation by the straight-line method?
+* ₹10,000
+- ₹11,111
+- ₹9,000
+- ₹12,000
+E: Straight-line depreciation = (Cost − Scrap value) ÷ Life = 90,000 ÷ 9 = **₹10,000** a year.
+
+@section Teaching Methodology
+Q: Two students keep disturbing your lesson by chatting. What is the best response?
+* Involve them in the lesson with a task or question, and speak to them privately later
+- Send them out of the classroom
+- Shout at them in front of the class
+- Ignore it completely
+E: **Re-engaging** the students keeps the lesson going without humiliating them, and a private talk deals with the cause. Exclusion and public shouting are harmful.
+
+Q: In Pavlov's experiment, after conditioning, the sound of the bell is the:
+- unconditioned stimulus
+* conditioned stimulus
+- unconditioned response
+- reinforcement schedule
+E: The food is the unconditioned stimulus. After repeated pairing, the bell becomes the **conditioned stimulus** that brings on salivation, the conditioned response.
+
+Q: According to Piaget, a child first understands that objects still exist when they are out of sight (object permanence) in which stage?
+* Sensorimotor
+- Preoperational
+- Concrete operational
+- Formal operational
+E: **Object permanence** develops in the **sensorimotor** stage (birth to about 2 years).
+
+Q: Howard Gardner is known for the theory of:
+* multiple intelligences
+- classical conditioning
+- cognitive development in four stages
+- the hierarchy of needs
+E: **Gardner** proposed multiple intelligences: linguistic, logical-mathematical, spatial, musical, bodily-kinaesthetic, interpersonal, intrapersonal and naturalist. The hierarchy of needs is Maslow's.
+
+Q: Summative assessment is mainly used to:
+* judge what students have achieved at the end of a unit, term or course
+- give feedback during every lesson
+- find the causes of a learning difficulty
+- plan the next lesson
+E: **Summative** assessment (end-of-term exams and so on) sums up achievement. Formative assessment gives ongoing feedback, and diagnostic assessment finds the causes of difficulties.
+
+Q: Kohlberg's theory deals with the development of:
+- intelligence
+* moral reasoning
+- language
+- motor skills
+E: **Kohlberg** described three levels of moral reasoning (pre-conventional, conventional and post-conventional), each with two stages.
+
+Q: Which school structure does the National Education Policy (NEP) 2020 recommend?
+- 10 + 2
+* 5 + 3 + 3 + 4
+- 4 + 4 + 4
+- 5 + 5 + 2
+E: NEP 2020 replaces 10 + 2 with **5 + 3 + 3 + 4**: Foundational (ages 3–8), Preparatory (8–11), Middle (11–14) and Secondary (14–18).
+
+Q: A student who has moved from another state struggles with the language of instruction. What is the best approach?
+* Use the child's home language as a bridge and give extra language support
+- Tell the child to speak only in the language of instruction
+- Seat the child separately until he or she learns the language
+- Give the child lower marks until he or she improves
+E: A **multilingual** approach treats the home language as a resource, as NEP 2020 recommends, and builds the new language step by step.
+
+Q: According to constructivism, learners:
+* build their own understanding through experience and interaction
+- receive knowledge passively from the teacher
+- learn only through reward and punishment
+- learn best by memorising facts
+E: **Constructivism** (Piaget, Vygotsky) sees learners as active builders of knowledge through activities and social interaction.
+
+Q: Which of these is a projected teaching aid?
+- A chart
+- A model
+* Slides shown with a projector
+- A blackboard
+E: **Projected aids** need a projector to show an image on a screen (slides, transparencies). Charts, models and blackboards are non-projected aids.

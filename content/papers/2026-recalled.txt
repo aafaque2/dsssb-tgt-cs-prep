@@ -1,0 +1,1534 @@
+;; 2026 TGT CS (41/26) — questions candidates recalled from the shifts held 27–30 Nov 2026.
+;; R: <shift> | r = the question itself was recalled (wording tidied) ; t = only the topic was recalled (question rebuilt here)
+@section General Awareness
+Q: DUSTLIK, whose 7th edition was held at Namangan in April 2026, is a joint military exercise between India and which country?
+- Kazakhstan
+* Uzbekistan
+- Kyrgyzstan
+- Tajikistan
+E: **DUSTLIK** is the India–**Uzbekistan** army exercise. The 2026 edition ran from 12 to 25 April 2026 at the Gurumsaray training area, Namangan; the 2025 edition was held in Pune. Kazakhstan's exercise with India is KAZIND and Kyrgyzstan's is Khanjar.
+R: 27 Nov · Shift 1; 30 Nov · Shift 2 | r
+
+Q: Who was the first Indian batsman to score a triple century in Test cricket (309 against Pakistan at Multan in 2004)?
+- Sachin Tendulkar
+* Virender Sehwag
+- Rahul Dravid
+- V. V. S. Laxman
+E: **Virender Sehwag** made 309 at Multan in 2004 and later 319 against South Africa (2008). Karun Nair is the only other Indian with a Test triple century (303 not out, 2016).
+R: 27 Nov · Shift 1 | r
+
+Q: Who was the first Indian to be elected to the British House of Commons?
+* Dadabhai Naoroji
+- W. C. Bonnerjee
+- Gopal Krishna Gokhale
+- Pherozeshah Mehta
+E: **Dadabhai Naoroji**, the 'Grand Old Man of India', won Finsbury Central for the Liberal Party in 1892. His 'drain theory' is in *Poverty and Un-British Rule in India*.
+R: 27 Nov · Shift 1 | r
+
+Q: Under which Article of the Constitution is the Prime Minister appointed by the President?
+- Article 72
+* Article 75
+- Article 78
+- Article 80
+E: **Article 75**: the President appoints the Prime Minister, and the other ministers on the PM's advice; the Council of Ministers is collectively responsible to the Lok Sabha. Article 78 lists the PM's duty to keep the President informed.
+R: 27 Nov · Shift 1 (a question on Article 75) | t
+
+Q: Which Article of the Constitution lays down the composition of the Council of States (Rajya Sabha)?
+- Article 79
+* Article 80
+- Article 81
+- Article 85
+E: **Article 80**: at most 250 members, 12 nominated by the President for literature, science, art and social service. Article 79 constitutes Parliament, Article 81 sets the composition of the Lok Sabha and Article 85 deals with sessions.
+R: 27 Nov · Shift 1 (a question on Article 80) | t
+
+Q: Which Article of the Constitution contains special provisions about major ports and aerodromes?
+- Article 352
+- Article 360
+* Article 364
+- Article 370
+E: **Article 364** lets the President direct that a law will not apply, or will apply with changes, to a major port or aerodrome. Article 352 covers national emergencies, Article 360 financial emergencies and Article 370 Jammu and Kashmir.
+R: 27 Nov · Shift 1 (a question on Article 364) | t
+
+Q: Article 168 of the Constitution deals with:
+* the constitution of State Legislatures
+- the appointment of the Chief Minister
+- the Council of Ministers to aid and advise the Governor
+- the composition of the Legislative Councils
+E: **Article 168**: every state has a Legislature made up of the Governor and one House (Legislative Assembly) or two Houses (with a Legislative Council). Article 164 covers the appointment of the CM, Article 163 the Council of Ministers and Article 171 the Legislative Councils.
+R: 28 Nov · Shift 1; 27 Nov · Shift 3 | r
+
+Q: According to Article 163, who aids and advises the Governor in the exercise of his functions (except his discretionary functions)?
+- The Chief Justice of the High Court
+* The Council of Ministers headed by the Chief Minister
+- The State Election Commissioner
+- The Speaker of the Legislative Assembly
+E: **Article 163**: a Council of Ministers with the Chief Minister at its head aids and advises the Governor, except where the Constitution allows him to act in his discretion.
+R: 28 Nov · Shift 1 | r
+
+Q: Article 39A (equal justice and free legal aid) was added to the Directive Principles by which amendment?
+- 44th Amendment, 1978
+* 42nd Amendment, 1976
+- 73rd Amendment, 1992
+- 86th Amendment, 2002
+E: The **42nd Amendment (1976)** added Articles 39A, 43A and 48A, and the Fundamental Duties (Article 51A). The Legal Services Authorities Act, 1987 gives effect to Article 39A.
+R: 27 Nov · Shift 3 | r
+
+Q: According to Article 9 of the Constitution, a person who voluntarily acquires the citizenship of a foreign country:
+* ceases to be a citizen of India
+- becomes a dual citizen
+- loses only the right to vote
+- remains an Indian citizen for five years
+E: **Article 9**: no person who has voluntarily acquired a foreign citizenship is a citizen of India. India has no dual citizenship. (Article 8 covers persons of Indian origin living abroad.)
+R: 27–28 Nov (a question on Articles 8 and 9) | t
+
+Q: Which dynasty, founded by Gopala, ruled Bengal and Bihar from about 750 to the 12th century CE?
+- Chola
+* Pala
+- Pandya
+- Rashtrakuta
+E: The **Pala** dynasty (founded by Gopala about 750 CE) were Buddhist patrons; Dharmapala founded Vikramashila. The Cholas ruled the Kaveri delta and the Pandyas Madurai.
+R: 28 Nov · Shift 1 | r
+
+Q: The Chola kingdom grew up in the delta of which river?
+- Krishna
+- Godavari
+* Kaveri
+- Tungabhadra
+E: The Cholas rose in the fertile **Kaveri (Cauvery)** delta, with capitals at Uraiyur and later Thanjavur and Gangaikonda Cholapuram. Vijayalaya revived the line in the 9th century.
+R: 30 Nov (Shifts 1–2) | t
+
+Q: Which Governor-General is associated with the Doctrine of Lapse?
+- Lord Wellesley
+- Lord William Bentinck
+* Lord Dalhousie
+- Lord Cornwallis
+E: Under **Dalhousie's** Doctrine of Lapse, a state whose ruler died without a natural male heir was annexed: Satara (1848), Jhansi (1853), Nagpur (1854) and others.
+R: 28 Nov · Shift 1 | r
+
+Q: The Permanent Settlement of land revenue (1793) was introduced by:
+* Lord Cornwallis
+- Lord Wellesley
+- Warren Hastings
+- Lord Dalhousie
+E: **Lord Cornwallis** brought in the Permanent Settlement in Bengal, Bihar and Odisha in 1793. It fixed the revenue permanently and made the zamindars owners of the land.
+R: 27 Nov · Shift 3 | r
+
+Q: The Hindu Widows' Remarriage Act, 1856 was passed mainly because of the efforts of:
+- Raja Ram Mohan Roy
+* Ishwar Chandra Vidyasagar
+- Swami Dayananda Saraswati
+- Jyotirao Phule
+E: **Ishwar Chandra Vidyasagar** campaigned for widow remarriage, and the Act was passed in 1856 (Act XV). Ram Mohan Roy's campaign was against sati.
+R: 27 Nov · Shift 3 | r
+
+Q: Sati was declared illegal in Bengal by Regulation XVII of 1829 under which Governor-General?
+* Lord William Bentinck
+- Lord Cornwallis
+- Lord Dalhousie
+- Lord Canning
+E: **Lord William Bentinck** banned sati in 1829, supported by the campaign of Raja Ram Mohan Roy.
+R: 27 Nov · Shift 3 | r
+
+Q: Which leader of the Revolt of 1857 was a close associate and general of Nana Sahib?
+* Tatya Tope
+- Kunwar Singh
+- Bakht Khan
+- Maulvi Ahmadullah
+E: **Tatya Tope** was Nana Sahib's general at Kanpur and later fought alongside Rani Lakshmibai. Kunwar Singh led the revolt in Bihar.
+R: 27 Nov · Shift 2 (a question on Tatya Tope / 1857) | t
+
+Q: The movement known as 'Ulgulan' (the Great Tumult) of 1899–1900 in the Chotanagpur region was led by:
+* Birsa Munda
+- Sidhu Murmu
+- Alluri Sitarama Raju
+- Tirot Singh
+E: **Birsa Munda** led the Ulgulan of the Munda tribals against the British and the landlords. The Santhal rebellion (1855) was led by Sidhu and Kanhu Murmu.
+R: 30 Nov · Shift 2 | r
+
+Q: The covered drains and planned streets of Harappan cities mainly show:
+* careful town planning and concern for sanitation
+- the use of iron tools
+- the worship of many gods
+- trade with Rome
+E: Harappan cities had a grid plan and covered brick drains along the streets, which shows **planned towns and attention to public hygiene**. Iron came much later.
+R: 30 Nov · Shift 2 | r
+
+Q: The Singhbhum region of Jharkhand is well known for its deposits of:
+* copper
+- mica
+- coal
+- bauxite
+E: The **Singhbhum copper belt** (Ghatsila, Mosabani) is India's best-known copper region. Mica comes from Koderma, coal from Jharia and bauxite from Lohardaga.
+R: 27 Nov · Shift 3 | r
+
+Q: Which of the following is NOT one of the major coral reef areas of India?
+- Gulf of Mannar
+- Gulf of Kutch
+- Lakshadweep
+* Gulf of Khambhat
+E: India's main coral reefs are in the Gulf of Mannar, the Gulf of Kutch, Lakshadweep (atolls) and the Andaman and Nicobar Islands. The muddy **Gulf of Khambhat** has none.
+R: 28 Nov · Shift 1 | t
+
+Q: The Northern Plains of India were formed mainly by:
+* alluvial deposits of the Indus, Ganga and Brahmaputra river systems
+- lava flows from volcanoes
+- the movement of glaciers
+- wind-blown sand from the Thar
+E: The **alluvium** brought down by the Indus, Ganga and Brahmaputra and their tributaries built the plains. Their old and new alluvium are called bhangar and khadar.
+R: 27 Nov · Shift 2 | r
+
+Q: The heavy rainfall on India's western coast is mainly caused by:
+* the south-west monsoon winds rising against the Western Ghats
+- the north-east monsoon winds
+- western disturbances
+- cyclones from the Bay of Bengal
+E: Moist **south-west monsoon** winds from the Arabian Sea are forced up the Western Ghats and shed heavy orographic rain on the windward (western) side.
+R: 27 Nov · Shift 2 | r
+
+Q: Which of the following is a folk dance of Punjab?
+* Bhangra
+- Garba
+- Bihu
+- Ghoomar
+E: **Bhangra** (and Giddha, performed by women) are folk dances of Punjab; Punjab has no classical dance form. Garba is from Gujarat, Bihu from Assam and Ghoomar from Rajasthan.
+R: 28 Nov · Shift 1 | r
+
+Q: Mohiniyattam is a classical dance of which state?
+- Tamil Nadu
+* Kerala
+- Karnataka
+- Odisha
+E: **Mohiniyattam** and Kathakali are from **Kerala**.
+R: 27 Nov · Shift 2 | r
+
+Q: The procedure for the removal of a judge of the Supreme Court is regulated by the:
+* Judges (Inquiry) Act, 1968
+- Contempt of Courts Act, 1971
+- Representation of the People Act, 1951
+- Advocates Act, 1961
+E: The **Judges (Inquiry) Act, 1968** sets out the inquiry into charges of proven misbehaviour or incapacity under Article 124(4). Removal also needs a special majority in both Houses.
+R: 27 Nov · Shift 2 | r
+
+Q: NITI Aayog was set up in 2015 by:
+- an Act of Parliament
+- a Constitutional Amendment
+* a resolution of the Union Cabinet
+- a Presidential ordinance
+E: NITI Aayog is a non-statutory, non-constitutional body created by an **executive resolution of the Union Cabinet** (1 January 2015). It replaced the Planning Commission.
+R: 27 Nov · Shift 2 | r
+
+Q: 'Garibi Hatao' (removal of poverty) is associated with which Five-Year Plan?
+- Third Plan
+* Fifth Plan
+- Sixth Plan
+- Eighth Plan
+E: The **Fifth Plan (1974–79)** aimed at removing poverty (Garibi Hatao) and achieving self-reliance.
+R: 27 Nov · Shift 2 | r
+
+Q: Who proposed that moving electrons (and all matter) have wave properties?
+- Ernest Rutherford
+- Niels Bohr
+* Louis de Broglie
+- J. J. Thomson
+E: **de Broglie** (1924): every moving particle has a wavelength λ = h/mv. Rutherford discovered the nucleus, Bohr proposed fixed orbits and Thomson discovered the electron.
+R: 27 Nov · Shift 2 | r
+
+Q: When magnesium ribbon burns in air, it gives a dazzling white flame and forms:
+* magnesium oxide
+- magnesium chloride
+- magnesium hydroxide
+- magnesium carbonate
+E: 2Mg + O₂ → 2**MgO**, a white powder. Its solution in water is basic (magnesium hydroxide).
+R: 27 Nov · Shift 3 (a question on the reaction of magnesium) | t
+
+Q: What is the SI unit of electric current?
+* Ampere
+- Ohm
+- Coulomb
+- Volt
+E: Current is measured in **amperes**. Resistance is in ohms, charge in coulombs and potential difference in volts.
+R: 30 Nov · Shift 2 | r
+
+Q: The Ustad Bismillah Khan Yuva Puraskar is given by the Sangeet Natak Akademi to young artists up to what age?
+- 30 years
+- 35 years
+* 40 years
+- 45 years
+E: The Sangeet Natak Akademi gives the **Ustad Bismillah Khan Yuva Puraskar** to talented artists **under 40** in music, dance and drama.
+R: 30 Nov · Shift 2 | r
+
+Q: The 2024 Hindi film 'Chandu Champion' is based on the life of:
+* Murlikant Petkar, India's first Paralympic gold medallist
+- Milkha Singh, the 'Flying Sikh'
+- Devendra Jhajharia, javelin thrower
+- Mariyappan Thangavelu, high jumper
+E: **Chandu Champion** (with Kartik Aaryan) tells the story of **Murlikant Petkar**, who won swimming gold at the 1972 Heidelberg Paralympics. He received the Arjuna Award (Lifetime) for 2024.
+R: 27 Nov · Shift 2 (a question on the film 'Chandu Champion') | t
+
+Q: The Dhyan Chand Award for lifetime achievement in sports is now given under which name?
+* Arjuna Award (Lifetime)
+- Dronacharya Award (Lifetime)
+- Khel Ratna (Lifetime)
+- Rashtriya Khel Protsahan Puraskar
+E: Since the 2023 awards, the lifetime-achievement award for sportspersons is called the **Arjuna Award (Lifetime)**. Dronacharya (Lifetime) is a separate award for coaches.
+R: 28 Nov · Shift 1 (a question on the Arjuna Award (Lifetime)) | t
+
+Q: Who became the first BJP Chief Minister of West Bengal in May 2026?
+- Mamata Banerjee
+* Suvendu Adhikari
+- Samik Bhattacharya
+- Dilip Ghosh
+E: **Suvendu Adhikari** was sworn in on 9 May 2026 after the BJP won the 2026 Assembly election.
+R: 27 Nov · Shift 3 | r
+
+Q: Where was the 18th BRICS Summit, chaired by India, held in September 2026?
+* New Delhi
+- Mumbai
+- Hyderabad
+- Goa
+E: The 18th BRICS Summit was held on 12–13 September 2026 at **Bharat Mandapam, New Delhi**. BRICS now has 11 members.
+R: 27 Nov · Shift 3 (a question on the BRICS meeting) | t
+
+Q: What was the theme of the International Day of Yoga 2026?
+- Yoga for One Earth, One Health
+* Yoga for Healthy Ageing
+- Yoga for Self and Society
+- Yoga for Humanity
+E: The IDY 2026 theme was **"Yoga for Healthy Ageing"**. The others are the themes of 2025, 2024 and 2022.
+R: 27 Nov · Shift 2 (a question on the Yoga Day theme) | t
+
+@section Reasoning
+Q: Which letters fill the blanks so that the series follows a pattern? a b _ a _ c a b _ a b _
+* c b c c
+- c b c a
+- b c c c
+- c c b c
+E: The series repeats **abc**: a b **c** a **b** c a b **c** a b **c**.
+R: 27 Nov · Shift 1 (letter series with blanks to fill) | t
+
+Q: Five friends J, K, L, M and N sit around a circular table facing the centre. K sits second to the left of J. L sits to the immediate right of J. N is not an immediate neighbour of L. Who sits to the immediate left of K?
+- J
+- L
+* M
+- N
+E: Facing the centre, left is the clockwise neighbour. Going clockwise from J: J, N, K, M, L. K's immediate left is **M**.
+R: 27 Nov · Shift 1 (circular seating of five people) | t
+
+Q: Meena walks 5 km east, turns left and walks 3 km, then turns left again and walks 9 km. How far is she from her starting point, and in which direction?
+* 5 km north-west
+- 5 km north-east
+- 7 km west
+- 4 km west
+E: She ends 9 − 5 = 4 km west and 3 km north of the start. The distance is √(4² + 3²) = **5 km**, towards the **north-west**.
+R: 27 Nov · Shift 1 (direction and distance) | t
+
+Q: In a row, A is 12th from the left and B is 15th from the right. When they interchange places, A becomes 20th from the left. How many people are in the row?
+* 34
+- 35
+- 33
+- 32
+E: A takes B's seat, so B's seat is 20th from the left and 15th from the right. Total = 20 + 15 − 1 = **34**.
+R: 27 Nov · Shift 1 (ranking) | t
+
+Q: Find the next number: 3, 6, 12, 24, 48, ?
+- 72
+* 96
+- 94
+- 84
+E: Each term is doubled: 48 × 2 = **96**.
+R: 27 Nov · Shift 2 (doubling number series) | t
+
+Q: Find the next letter: Z, T, N, H, ?
+* B
+- C
+- A
+- D
+E: The positions fall by 6 each time: 26, 20, 14, 8, so next is **2 = B**.
+R: 27 Nov · Shift 2 (alphabet series with a constant shift of −6) | t
+
+Q: Which statement correctly describes the relationship among Flowers, Roses and Lavender?
+* Roses and Lavender are two separate groups, both inside Flowers
+- All three groups overlap partly
+- Roses lie inside Lavender, which lies inside Flowers
+- The three groups are completely separate
+E: Roses and lavender are both flowers, but no rose is lavender: **two separate circles inside the Flowers circle**.
+R: 27 Nov · Shift 2 | r
+
+Q: 'A + B' means A is the father of B, and 'A − B' means A is the sister of B. What does P + Q − R mean?
+- P is the brother of R
+* P is the father of R
+- P is the sister of R
+- P is the uncle of R
+E: P is the father of Q, and Q is the sister of R, so R is also P's child: **P is the father of R**.
+R: 30 Nov · Shift 2 | r
+
+Q: 'A # B' means A is the brother of B, and 'A $ B' means A is the father of B. If P # Q $ R, how is P related to R?
+- Father
+* Uncle
+- Brother
+- Grandfather
+E: P is the brother of Q, and Q is the father of R, so P is R's (paternal) **uncle**.
+R: 27 Nov · Shift 2 (coded blood relation) | t
+
+Q: Statements: All books are pens. Some pens are pencils.
+Conclusions: I. Some books are pencils. II. Some pencils are pens.
+- Only conclusion I follows
+* Only conclusion II follows
+- Both I and II follow
+- Neither I nor II follows
+E: "Some pens are pencils" converts to "some pencils are pens", so II follows. The pencils may lie outside the books, so I need not follow. **Only II**.
+R: 27 Nov · Shift 2 | r
+
+Q: If POND is written as OPND in a certain code, how will LAMP be written in that code?
+* ALMP
+- ALPM
+- LAPM
+- MALP
+E: The first two letters swap places and the rest stay: LA|MP → **AL**MP.
+R: 30 Nov · Shift 2 | r
+
+Q: In the sequence 2 @ 5 # 4 $ 7 % 6 & 9 ★ 3, how many symbols are immediately preceded by an even number and immediately followed by an odd number?
+- 2
+* 3
+- 4
+- 1
+E: 2 @ 5 ✓, 4 $ 7 ✓, 6 & 9 ✓. The symbols #, % and ★ are preceded by odd numbers. Count = **3**.
+R: 30 Nov · Shift 2 | r
+
+Q: In the word PLANET, each vowel is replaced by the next letter of the alphabet and each consonant by the previous letter. Which letter is third from the left in the new word?
+* B
+- M
+- K
+- F
+E: P → O, L → K, A → B, N → M, E → F, T → S gives OKBMFS. The third letter is **B**.
+R: 27–28 Nov (coding in which vowels and consonants change differently) | t
+
+Q: A clock shows 9:20. What time does its mirror image show?
+* 2:40
+- 3:40
+- 2:20
+- 3:20
+E: Mirror time = 11:60 − 9:20 = **2:40**.
+R: 27 Nov · Shift 1 (mirror image) | t
+
+@section Arithmetic
+Q: The marked price of an article is ₹1,700 and a discount of 13% is given. What is the selling price?
+* ₹1,479
+- ₹1,497
+- ₹1,513
+- ₹1,450
+E: SP = 1,700 × 0.87 = **₹1,479** (the discount is ₹221).
+R: 27 Nov · Shift 2 | r
+
+Q: A man spends 75% of his income and saves the rest. His income rises by 20% and his expenditure by 10%. By what percentage do his savings increase?
+- 30%
+- 40%
+* 50%
+- 45%
+E: Take income 100: expenditure 75, savings 25. New income 120, expenditure 82.5, savings 37.5. The rise is 12.5/25 = **50%**.
+R: 27 Nov · Shift 2 | r
+
+Q: A price is first increased by 20% and then decreased by 20%. What is the net effect?
+- No change
+* 4% decrease
+- 4% increase
+- 2% decrease
+E: 1.2 × 0.8 = 0.96, so the net effect is a **4% decrease** (= −x²/100 with x = 20).
+R: 28 Nov · Shift 1 | r
+
+Q: ₹1,72,000 is divided among four persons. The first gets 25% and the second gets 40% of the amount. What is the difference between their shares?
+* ₹25,800
+- ₹43,000
+- ₹68,800
+- ₹17,200
+E: The difference is 40% − 25% = 15% of 1,72,000 = **₹25,800**.
+R: 30 Nov · Shift 2 | r
+
+Q: Two successive discounts of 20% and 10% are equal to a single discount of:
+- 30%
+* 28%
+- 32%
+- 25%
+E: 20 + 10 − (20 × 10)/100 = **28%** (0.8 × 0.9 = 0.72).
+R: 30 Nov · Shift 2 | r
+
+Q: What is the difference between the compound interest and the simple interest on ₹8,000 for 2 years at 5% per annum?
+* ₹20
+- ₹40
+- ₹10
+- ₹25
+E: For 2 years, CI − SI = P(R/100)² = 8,000 × (1/20)² = **₹20**.
+R: 27–28 Nov (CI–SI difference) | t
+
+Q: The compound interest on a sum for 2 years at 10% per annum is ₹420. What is the compound interest on the same sum for 3 years at the same rate?
+* ₹662
+- ₹630
+- ₹640
+- ₹682
+E: 0.21P = 420, so P = 2,000. CI for 3 years = 2,000 × (1.331 − 1) = **₹662**.
+R: 27 Nov · Shift 1 (CI over 2 years compared with 3 years) | t
+
+Q: What is the compound interest on ₹8,000 for 1½ years at 10% per annum, compounded half-yearly?
+* ₹1,261
+- ₹1,200
+- ₹1,240
+- ₹1,323
+E: 5% for 3 half-years: 8,000 × 1.05³ = 9,261, so CI = **₹1,261**.
+R: 27 Nov · Shift 1 (CI for 18 months) | t
+
+Q: What annual instalment will repay a debt of ₹2,100 due in 2 years at 10% per annum simple interest?
+* ₹1,000
+- ₹1,050
+- ₹1,100
+- ₹950
+E: The first instalment x earns interest for 1 year: x + 0.1x + x = 2,100, so 2.1x = 2,100 and x = **₹1,000**.
+R: 27 Nov · Shifts 1 and 3 (instalments) | t
+
+Q: If the rate of simple interest on a sum is raised by 2% per annum, the interest for 3 years increases by ₹360. What is the sum?
+* ₹6,000
+- ₹5,000
+- ₹7,200
+- ₹3,600
+E: Extra interest = P × 2 × 3/100 = 0.06P = 360, so P = **₹6,000**.
+R: 30 Nov · Shift 2 (rate raised by 2%) | t
+
+Q: The average of 10 numbers was calculated as 50, but 88 was entered by mistake instead of 61. What is the correct average?
+* 47.3
+- 52.7
+- 48.8
+- 47.7
+E: The total was too high by 88 − 61 = 27. Correct total = 500 − 27 = 473, so the average is **47.3**.
+R: 27 Nov · Shift 2 (88 entered instead of 61) | t
+
+Q: A and B together can do a job in 10 days, and B alone can do it in 15 days. In how many days can A alone do it?
+- 25 days
+* 30 days
+- 20 days
+- 12 days
+E: A's rate = 1/10 − 1/15 = 1/30, so **30 days**.
+R: 27 Nov · Shift 2 (A + B together, find one alone) | t
+
+Q: In what ratio must sugar costing ₹50 per kg be mixed with sugar costing ₹60 per kg so that the mixture is worth ₹54 per kg?
+* 3 : 2
+- 2 : 3
+- 1 : 1
+- 5 : 4
+E: By alligation: (60 − 54) : (54 − 50) = 6 : 4 = **3 : 2**.
+R: 27 Nov · Shift 2 (sugar at ₹50 and ₹60) | t
+
+Q: The areas of two circles are in the ratio 16 : 25. What is the ratio of their radii?
+* 4 : 5
+- 16 : 25
+- 8 : 5
+- 2 : 5
+E: Area ∝ r², so the radii are in the ratio √16 : √25 = **4 : 5**.
+R: 28 Nov · Shift 1 | r
+
+Q: What is the mean proportional between 4 and 25?
+* 10
+- 14.5
+- 20
+- 50
+E: Mean proportional = √(4 × 25) = √100 = **10**.
+R: 27 Nov · Shift 1 (mean proportional) | t
+
+Q: A solid metal sphere of radius 21 cm is melted and recast into cubes of edge 2 cm. How many cubes are formed? (Take π = 22/7.)
+* 4,851
+- 4,581
+- 9,702
+- 2,425
+E: Sphere volume = 4/3 × 22/7 × 21³ = 38,808 cm³. Each cube is 8 cm³, so 38,808 ÷ 8 = **4,851** cubes.
+R: 30 Nov · Shift 2 (a sphere melted into cubes of side 2) | t
+
+Q: In an election, 20% of the votes cast were invalid. The winner got 60% of the valid votes and won by 4,800 votes. How many votes were cast in all?
+* 30,000
+- 24,000
+- 36,000
+- 40,000
+E: Valid votes = 0.8T. The winner gets 0.48T and the loser 0.32T, so the margin is 0.16T = 4,800 and T = **30,000**.
+R: 30 Nov · Shift 2 (valid and invalid votes) | t
+
+Q: A boat covers 24 km upstream in 6 hours and 24 km downstream in 4 hours. What is the speed of the stream?
+* 1 km/h
+- 2 km/h
+- 1.5 km/h
+- 0.5 km/h
+E: Upstream speed = 4 km/h and downstream speed = 6 km/h. Stream speed = (6 − 4)/2 = **1 km/h**.
+R: 27 Nov · Shift 3 (boat and stream) | t
+
+@section Hindi
+Q: 'बाल' (सिर के) का पर्यायवाची है —
+* केश
+- कच्छप
+- कलश
+- केतु
+E: सिर के बाल = **केश**, कुंतल, कच। (कच्छप = कछुआ, कलश = घड़ा, केतु = ध्वजा।)
+R: 27 Nov · Shift 2 | r
+
+Q: 'भगवती' का पुल्लिंग रूप है —
+* भगवान
+- भक्त
+- भाग्यवान
+- भागवत
+E: भगवती (स्त्रीलिंग) ↔ **भगवान** (पुल्लिंग)। 'भाग्यवान' का स्त्रीलिंग 'भाग्यवती' होता है।
+R: 27 Nov · Shift 2 | r
+
+Q: 'सौंदर्य' संज्ञा का कौन-सा भेद है?
+- जातिवाचक
+- व्यक्तिवाचक
+* भाववाचक
+- द्रव्यवाचक
+E: 'सौंदर्य' (सुंदर का भाव) एक गुण/भाव का नाम है, इसलिए **भाववाचक** संज्ञा है।
+R: 27 Nov · Shift 2 | r
+
+Q: 'गधा' का तत्सम रूप है —
+* गर्दभ
+- गदहा
+- गधैया
+- गर्दन
+E: 'गधा' तद्भव है; इसका तत्सम रूप **गर्दभ** है।
+R: 30 Nov · Shift 2 | r
+
+Q: 'अग्नि' का तद्भव रूप है —
+* आग
+- अगन
+- अंगार
+- अगिन
+E: तत्सम 'अग्नि' से तद्भव **आग** बना है।
+R: 28 Nov · Shift 1 | r
+
+Q: 'माता-पिता' में कौन-सा समास है?
+- तत्पुरुष
+* द्वंद्व
+- द्विगु
+- बहुव्रीहि
+E: माता **और** पिता: दोनों पद प्रधान हैं और 'और' से जुड़े हैं, इसलिए **द्वंद्व** समास है।
+R: 28 Nov · Shift 1 | r
+
+Q: 'राकेश' शब्द का अर्थ है —
+- सूर्य
+* चंद्रमा
+- इंद्र
+- शिव
+E: राका (पूर्णिमा की रात) + ईश (स्वामी) = पूर्णिमा का स्वामी, अर्थात् **चंद्रमा**।
+R: 30 Nov (Shifts 1–2) | r
+
+Q: 'कनक कनक ते सौ गुनी मादकता अधिकाय' में कौन-सा अलंकार है?
+* यमक
+- श्लेष
+- अनुप्रास
+- उपमा
+E: 'कनक' दो बार आया है, पर अर्थ अलग हैं (सोना और धतूरा)। एक शब्द की आवृत्ति भिन्न अर्थों में हो तो **यमक** अलंकार होता है। (श्लेष में शब्द एक ही बार आता है, पर उसके अनेक अर्थ निकलते हैं।)
+R: 27 Nov · Shift 3; 30 Nov | r
+
+Q: 'चारु चंद्र की चंचल किरणें' में कौन-सा अलंकार है?
+- यमक
+* अनुप्रास
+- रूपक
+- उत्प्रेक्षा
+E: 'च' वर्ण की बार-बार आवृत्ति है, इसलिए **अनुप्रास** अलंकार है।
+R: 27–28 Nov (अनुप्रास अलंकार) | t
+
+Q: 'मुख मानो चंद्रमा है' में कौन-सा अलंकार है?
+- उपमा
+- रूपक
+* उत्प्रेक्षा
+- यमक
+E: 'मानो' से उपमेय (मुख) में उपमान (चंद्रमा) की संभावना प्रकट की गई है, इसलिए **उत्प्रेक्षा** अलंकार है।
+R: 30 Nov · Shift 2 (रूपक, उपमा, उत्प्रेक्षा) | t
+
+Q: शुद्ध वाक्य चुनिए।
+- मेरे को अभी बाज़ार जाना है।
+* मुझे अभी बाज़ार जाना है।
+- मैंने अभी बाज़ार जाना है।
+- मेरे को अभी बाज़ार को जाना है।
+E: 'मेरे को' और 'मैंने ... जाना है' अशुद्ध प्रयोग हैं। शुद्ध वाक्य: **मुझे अभी बाज़ार जाना है।**
+R: 30 Nov · Shift 2 | r
+
+Q: 'प्रतिदिन' में कौन-सा समास है?
+* अव्ययीभाव
+- तत्पुरुष
+- द्विगु
+- कर्मधारय
+E: प्रतिदिन = दिन-दिन (हर दिन)। पहला पद 'प्रति' अव्यय है, इसलिए **अव्ययीभाव** समास है।
+R: 30 Nov · Shift 2 (समास, अव्ययीभाव) | t
+
+Q: 'नीलकमल' में कौन-सा समास है?
+- द्वंद्व
+* कर्मधारय
+- बहुव्रीहि
+- अव्ययीभाव
+E: नीलकमल = नीला है जो कमल। 'नील' विशेषण है और 'कमल' विशेष्य, इसलिए **कर्मधारय** समास है।
+R: 27–28 Nov (समास) | t
+
+Q: 'राजपुत्र' में कौन-सा समास है?
+* तत्पुरुष
+- द्वंद्व
+- द्विगु
+- बहुव्रीहि
+E: राजपुत्र = राजा **का** पुत्र। 'का' संबंध कारक की विभक्ति का लोप हुआ है, इसलिए यह संबंध **तत्पुरुष** है।
+R: 27–28 Nov (समास) | t
+
+Q: 'विद्यालय' (विद्या + आलय) में कौन-सी संधि है?
+* दीर्घ संधि
+- गुण संधि
+- वृद्धि संधि
+- यण संधि
+E: आ + आ = आ: दो सजातीय दीर्घ स्वर मिलकर दीर्घ हो गए, इसलिए **दीर्घ संधि** है।
+R: 27–28 Nov (संधि) | t
+
+Q: 'महोत्सव' (महा + उत्सव) में कौन-सी संधि है?
+- दीर्घ संधि
+* गुण संधि
+- वृद्धि संधि
+- यण संधि
+E: आ + उ = ओ, इसलिए **गुण संधि** है।
+R: 27–28 Nov (संधि) | t
+
+Q: 'कौन' किस प्रकार का सर्वनाम है?
+- निश्चयवाचक
+* प्रश्नवाचक
+- संबंधवाचक
+- निजवाचक
+E: 'कौन' से प्रश्न पूछा जाता है ("कौन आया?"), इसलिए यह **प्रश्नवाचक** सर्वनाम है।
+R: 28 Nov · Shift 1 (संज्ञा और सर्वनाम) | t
+
+Q: 'दिल्ली' किस प्रकार की संज्ञा है?
+* व्यक्तिवाचक
+- जातिवाचक
+- भाववाचक
+- समूहवाचक
+E: 'दिल्ली' एक विशेष स्थान का नाम है। किसी विशेष व्यक्ति, स्थान या वस्तु का नाम **व्यक्तिवाचक** संज्ञा होता है।
+R: 27–28 Nov (संज्ञा के भेद) | t
+
+Q: 'दुग्ध' का तद्भव रूप है —
+* दूध
+- दही
+- दुग्धा
+- दुधार
+E: तत्सम 'दुग्ध' से तद्भव **दूध** बना है।
+R: 27–28 Nov (तत्सम–तद्भव) | t
+
+@section English
+Q: Choose the word closest in meaning to PRUDENT.
+* Judicious
+- Reckless
+- Generous
+- Timid
+E: Prudent = acting with care and good judgement, which is **judicious**. Reckless is its opposite.
+R: 28 Nov · Shift 1 | r
+
+Q: Choose the word opposite in meaning to LUCID.
+- Clear
+* Obscure
+- Bright
+- Simple
+E: Lucid (clear, easy to understand) ↔ **obscure** (unclear, hard to understand).
+R: 28 Nov · Shift 1 | r
+
+Q: What does the idiom 'at sixes and sevens' mean?
+* In a state of confusion or disorder
+- Very happy
+- Counting carefully
+- Working very fast
+E: To be **at sixes and sevens** is to be in confusion or disorder.
+R: 28 Nov · Shift 1 | r
+
+Q: One word for 'a person who knows and can use several languages':
+- Linguist
+* Polyglot
+- Bilingual
+- Translator
+E: **Polyglot**. A linguist studies the science of language; bilingual means speaking two languages.
+R: 28 Nov · Shift 1; 30 Nov | r
+
+Q: One word for 'the scientific study of the stars, planets and other heavenly bodies':
+- Astrology
+* Astronomy
+- Cosmetology
+- Geology
+E: **Astronomy** is the science. Astrology claims the stars influence human affairs; cosmetology is the study of beauty treatment.
+R: 27 Nov · Shift 2 | r
+
+Q: One word for 'the study of the origin and history of words':
+- Phonetics
+* Etymology
+- Entomology
+- Philology
+E: **Etymology**. Phonetics studies speech sounds; entomology studies insects.
+R: 27 Nov · Shift 2 | r
+
+Q: Choose the correct indirect speech: She said, "I am ready."
+* She said that she was ready.
+- She said that I am ready.
+- She says that she was ready.
+- She said that she is being ready.
+E: The reporting verb is in the past, so "am" becomes **was** and "I" becomes "she".
+R: 30 Nov · Shift 2 | r
+
+Q: Choose the correct active form: "The answer sheets have been checked by the teacher."
+- The teacher checked the answer sheets.
+* The teacher has checked the answer sheets.
+- The teacher had checked the answer sheets.
+- The teacher is checking the answer sheets.
+E: "Have been checked" is the present perfect passive, so the active is the present perfect: **has checked**.
+R: 30 Nov · Shift 2 (passive with "has/have been") | t
+
+Q: Which of the following sentences is NOT in the passive voice?
+- The bridge was built in 1990.
+- The results will be announced tomorrow.
+* The farmers are harvesting the wheat.
+- English is spoken all over the world.
+E: "The farmers **are harvesting** the wheat" is present continuous **active**. The others use be + past participle.
+R: 30 Nov (Shifts 1–2) (which sentence is not passive) | t
+
+Q: Find the part of the sentence that has an error: "The list of items / are / on the table / in the office."
+- The list of items
+* are
+- on the table
+- in the office
+E: The subject is "list" (singular), so the verb must be **is**. "Of items" does not change the subject.
+R: 27 Nov · Shift 2 (subject–verb agreement) | t
+
+Q: Fill in the blank with the correct article: He is ___ European.
+* a
+- an
+- the
+- no article
+E: "European" begins with a "yoo" (consonant) sound, so it takes **a**.
+R: 30 Nov (Shifts 1–2) (articles) | t
+
+Q: Fill in the blank: I ___ my homework already, so I can go out now.
+* have finished
+- had finished
+- finish
+- am finishing
+E: "Already", with an action whose result matters now, takes the present perfect: **have finished**.
+R: 27 Nov · Shift 3 (use of the present perfect) | t
+
+;; Section B — grouped by topic: Discipline 1 = number systems, digital logic and computer organisation;
+;; 2 = programming and web; 3 = DBMS, OS, networks and security; 4 = data structures, SE, multimedia, maths and physics;
+;; 5 = business, accounting and economics.
+@section Discipline 1
+Q: The binary equivalent of the hexadecimal number 2F is:
+* 0010 1111
+- 0010 1110
+- 1111 0010
+- 0010 0111
+E: Replace each hex digit by 4 bits: 2 = 0010 and F = 1111, giving **0010 1111** (= 47).
+R: 27 Nov · Shifts 1 and 2 (hexadecimal to binary) | t
+
+Q: The octal equivalent of the binary number 101110 is:
+* 56
+- 65
+- 46
+- 54
+E: Group in threes from the right: 101 | 110 = 5 | 6, so **(56)₈**.
+R: 27 Nov · Shift 1 (binary to octal) | t
+
+Q: What is the 2's complement of 0110 1100?
+* 1001 0100
+- 1001 0011
+- 0110 1101
+- 1001 1100
+E: Invert the bits to get 1001 0011 (1's complement), then add 1: **1001 0100**.
+R: 27 Nov · Shift 3 (2's complement) | t
+
+Q: The output of an AND gate is 1 when:
+* all of its inputs are 1
+- any one of its inputs is 1
+- all of its inputs are 0
+- its inputs are different
+E: AND gives 1 **only when every input is 1**. OR gives 1 when any input is 1.
+R: 27 Nov · Shift 1 | r
+
+Q: What is the output of a 2-input XNOR gate for the inputs A = 1, B = 0?
+* 0
+- 1
+- Undefined
+- It depends on the previous output
+E: XNOR gives 1 only when the inputs are equal. With A = 1 and B = 0 they differ, so the output is **0**.
+R: 27 Nov · Shift 1 (XNOR) | t
+
+Q: What is the output of a 2-input NOR gate when both inputs are 0?
+* 1
+- 0
+- Undefined
+- It depends on the clock
+E: NOR = NOT(A + B) = NOT(0) = **1**. For any other input combination the output is 0.
+R: 27 Nov · Shift 1 (NOR gate table) | t
+
+Q: When the input T of a T flip-flop is 0, the flip-flop:
+* holds its present state
+- toggles on every clock pulse
+- is reset to 0
+- is set to 1
+E: T = 0 → **no change (hold)**; T = 1 → toggle.
+R: 27 Nov · Shift 1 | r
+
+Q: In a JK flip-flop, what happens on a clock pulse when J = 1 and K = 1?
+- The output is set to 1
+- The output is reset to 0
+* The output toggles
+- The state is invalid
+E: J = K = 1 makes the JK flip-flop **toggle**. In an SR flip-flop, S = R = 1 is the invalid state.
+R: 27 Nov · Shift 3 (flip-flops) | t
+
+Q: A multiplexer is also called a:
+* data selector
+- data distributor
+- encoder
+- comparator
+E: A **MUX** selects one of many inputs onto a single output using its select lines. A demultiplexer is the data distributor.
+R: 27 Nov · Shift 1 (MUX and decoder) | t
+
+Q: An instruction such as ADD R1, R2 belongs to which group of instructions?
+* Arithmetic instructions
+- Data transfer instructions
+- Program control instructions
+- Input/output instructions
+E: ADD, SUB, INC and DEC are **arithmetic** instructions. MOV and LOAD are data transfer; JMP and CALL are program control.
+R: 30 Nov · Shift 2 (types of instruction) | t
+
+Q: During the instruction cycle, which register holds the instruction that is being decoded and executed?
+- Program Counter
+* Instruction Register
+- Memory Address Register
+- Memory Buffer Register
+E: The fetched instruction is placed in the **Instruction Register (IR)** for decoding. The PC holds the address of the next instruction.
+R: 30 Nov · Shift 2 (fetch–decode–execute) | t
+
+Q: The opcode part of a machine instruction specifies:
+* the operation to be performed
+- the address of the next instruction
+- the size of the memory
+- the speed of the clock
+E: The **opcode** names the operation (add, load, jump and so on); the operand fields give the data or addresses.
+R: 30 Nov · Shift 2 (function of the opcode) | t
+
+Q: In computers, USB stands for:
+* Universal Serial Bus
+- Universal System Bus
+- Unified Serial Bus
+- Universal Synchronous Bus
+E: **Universal Serial Bus**: data travels one bit after another over the bus.
+R: 27 Nov · Shift 2 (computer architecture: serial bus) | t
+
+@section Discipline 2
+Q: Which technology lets a web page update part of its content without reloading the whole page?
+* AJAX
+- HTML
+- FTP
+- SMTP
+E: **AJAX** (Asynchronous JavaScript and XML) exchanges data with the server in the background, so only part of the page changes.
+R: 27 Nov · Shift 1 | r
+
+Q: Which protocol does a web browser normally use to request web pages from a web server?
+- FTP
+* HTTP
+- SMTP
+- SNMP
+E: Browsers use **HTTP**, or HTTPS, its secure form on port 443. FTP transfers files, SMTP sends mail and SNMP manages networks.
+R: 27 Nov · Shift 1 | r
+
+Q: Which of the following is a valid integer variable declaration in C++?
+- `int 2value = 10;`
+* `int Value_2 = 10;`
+- `int Value-2 = 10;`
+- `int Value 2 = 10;`
+E: An identifier may contain letters, digits and underscores, must not start with a digit, and cannot contain spaces or hyphens. So `Value_2` is valid.
+R: 27 Nov · Shift 1 | r
+
+Q: Which of the following is a valid array declaration in C++?
+* `int array[5];`
+- `int array = [5];`
+- `array int[5];`
+- `int[5] array;`
+E: In C++ the size follows the name: **`int array[5];`**. (`int[] a` is Java syntax.)
+R: 27 Nov · Shift 1 | r
+
+Q: What is printed by this Java code?
+```
+int y = 5;
+int x = ++y;
+x = y++;
+System.out.println(y);
+```
+- 5
+- 6
+* 7
+- 8
+E: `++y` makes y 6 (x = 6). Then `x = y++` gives x the old value 6 and makes y 7. It prints **7**.
+R: 27 Nov · Shift 1 (++y followed by y++) | t
+
+Q: In Java, the class whose members are inherited by another class is called the:
+* superclass
+- subclass
+- inner class
+- final class
+E: The class being inherited from is the **superclass** (parent); the inheriting class is the subclass (child): `class Dog extends Animal`.
+R: 27 Nov · Shift 3 (superclass and subclass) | t
+
+Q: Method overriding is an example of:
+- compile-time polymorphism
+* run-time polymorphism
+- encapsulation
+- abstraction
+E: The overriding method to call is chosen at **run time** from the actual object type (dynamic dispatch). Overloading is compile-time polymorphism.
+R: 30 Nov (Shifts 1–2) (polymorphism) | t
+
+Q: Which statement about a constructor in C++ is correct?
+* It has the same name as the class and no return type
+- It must always return an int
+- It must be called explicitly after an object is created
+- A class can have only one constructor
+E: A **constructor** shares the class's name, has no return type, runs automatically when an object is created and can be overloaded.
+R: 27–28 Nov (constructors) | t
+
+Q: Which loop is the most suitable when the number of repetitions is known in advance?
+* for loop
+- while loop
+- do-while loop
+- goto statement
+E: A **for** loop keeps the initialisation, condition and update together, so it suits counted repetitions. while and do-while suit condition-controlled loops.
+R: 27 Nov · Shift 2 (use of for and do-while) | t
+
+Q: In Visual Basic 6.0, which control lets the user choose only one option from a group of choices?
+* OptionButton
+- CheckBox
+- ListBox
+- Image
+E: **OptionButtons** in a group are mutually exclusive. CheckBoxes allow several choices at once.
+R: 27 Nov · Shift 1 (VB6 controls) | t
+
+Q: In Visual Basic 6.0, which property holds the text shown on a CommandButton?
+* Caption
+- Text
+- Name
+- Value
+E: A CommandButton or Label shows its **Caption**. Text is the content of a TextBox, and Name is the identifier used in code.
+R: 28 Nov · Shift 1 (VB6 theory) | t
+
+Q: In Visual Basic 6.0, what kind of error is dividing a number by zero while the program is running?
+- Syntax error
+* Run-time error
+- Logic error
+- Compile error
+E: The program compiles, but fails when it **runs** (Run-time error 11, "Division by zero").
+R: 30 Nov (VB6 error types) | t
+
+Q: In Visual Basic 6.0, which values does i take in `For i = 1 To 10 Step 3`?
+* 1, 4, 7, 10
+- 1, 3, 6, 9
+- 3, 6, 9
+- 1, 4, 7
+E: i starts at 1 and goes up by 3 while it is ≤ 10: **1, 4, 7, 10**.
+R: 30 Nov (VB6 loops) | t
+
+Q: Where is PHP code executed?
+- In the user's web browser
+* On the web server
+- In the database only
+- In the operating system kernel
+E: PHP is a **server-side** language. The server runs the code and sends only the resulting HTML to the browser.
+R: 27 Nov · Shift 1 (PHP back end) | t
+
+Q: Which PHP statement is used to output text to the page?
+* echo
+- printf only
+- cout
+- System.out.print
+E: **echo** (or print) sends output in PHP. cout is C++, and System.out.print is Java.
+R: 28 Nov · Shift 1 (PHP theory) | t
+
+Q: Which of the following correctly declares a variable in JavaScript?
+* `var total = 10;`
+- `variable total = 10;`
+- `int total = 10;`
+- `dim total = 10`
+E: JavaScript declares variables with **var**, let or const; there is no type name like int.
+R: 27 Nov · Shift 2 (JavaScript variable declaration) | t
+
+Q: Which HTML tag produces the largest heading?
+* `<h1>`
+- `<h6>`
+- `<head>`
+- `<heading>`
+E: Headings run from `<h1>` (largest) to `<h6>` (smallest). `<head>` holds page metadata, not a heading.
+R: 27 Nov · Shift 2; 28 Nov · Shift 1 (HTML tags) | t
+
+Q: XML stands for:
+* eXtensible Markup Language
+- eXecutable Markup Language
+- eXtra Modern Language
+- eXternal Markup Link
+E: **eXtensible Markup Language**: users define their own tags to describe and carry data.
+R: 30 Nov (XML) | t
+
+Q: In PHP, Java and C++, the first element of an array has index:
+* 0
+- 1
+- −1
+- It depends on the array's size
+E: These languages use **zero-based** indexing: `a[0]` is the first element of a.
+R: 30 Nov · Shift 2 (zero-based indexing) | r
+
+@section Discipline 3
+Q: Which SQL command adds a new column Email to an existing table Employee?
+* `ALTER TABLE Employee ADD Email VARCHAR(150);`
+- `UPDATE Employee ADD Email VARCHAR(150);`
+- `INSERT INTO Employee COLUMN Email;`
+- `MODIFY Employee ADD Email;`
+E: **ALTER TABLE ... ADD** changes the table's structure (DDL). UPDATE and INSERT change data (DML).
+R: 27 Nov · Shift 1 | r
+
+Q: In the ACID properties of a transaction, 'I' stands for:
+- Integrity
+* Isolation
+- Indexing
+- Independence
+E: ACID = Atomicity, Consistency, **Isolation** and Durability.
+R: 27 Nov · Shift 1 | r
+
+Q: In an E-R diagram, a weak entity set is represented by a:
+- double ellipse
+* double rectangle
+- dashed ellipse
+- diamond
+E: A weak entity is a **double rectangle**, linked to its owner by a double diamond.
+R: 27 Nov · Shift 1 | r
+
+Q: Fifth normal form (5NF) is concerned with removing:
+- partial dependencies
+- transitive dependencies
+- multivalued dependencies
+* join dependencies
+E: 2NF removes partial dependencies, 3NF transitive dependencies, 4NF multivalued dependencies and **5NF join dependencies**.
+R: 27 Nov · Shift 1 (3NF and 5NF) | t
+
+Q: Which of the following is a correctly written SQL command?
+* `SELECT name FROM student WHERE marks > 50;`
+- `SELECT FROM student name WHERE marks > 50;`
+- `SELECT name WHERE marks > 50 FROM student;`
+- `FROM student SELECT name WHERE marks > 50;`
+E: The order of clauses is **SELECT columns FROM table WHERE condition**.
+R: 27 Nov · Shift 3 (which SQL command is correct) | t
+
+Q: Which SQL command shows all the details (every column and row) of the table student?
+* `SELECT * FROM student;`
+- `SHOW student;`
+- `DISPLAY * student;`
+- `GET ALL FROM student;`
+E: `SELECT *` returns every column, and without a WHERE clause it returns every row.
+R: 27–28 Nov (query to show a table's full details) | r
+
+Q: Which command makes the changes of the current transaction permanent?
+* COMMIT
+- ROLLBACK
+- SAVEPOINT
+- REVOKE
+E: **COMMIT** saves the changes permanently. ROLLBACK undoes them, and SAVEPOINT marks a point to roll back to.
+R: 28 Nov · Shift 1; 30 Nov (COMMIT and ROLLBACK) | t
+
+Q: Processes P1, P2 and P3 arrive at times 0, 1 and 2 with burst times 4, 3 and 1. Under FCFS scheduling, what is the average turnaround time?
+* 5.33
+- 4.67
+- 6
+- 5
+E: Completion times: P1 = 4, P2 = 7, P3 = 8. Turnaround = completion − arrival: 4, 6 and 6, so the average is 16/3 = **5.33**.
+R: 27 Nov · Shift 2 (FCFS with arrival, burst and completion times) | t
+
+Q: The waiting time of a process in CPU scheduling is the total time it spends:
+* in the ready queue, waiting for the CPU
+- doing I/O
+- executing on the CPU
+- in the job queue on disk
+E: **Waiting time = turnaround time − burst time**: the time spent in the ready queue.
+R: 30 Nov · Shift 2 | r
+
+Q: The time a process needs on the CPU to complete its execution is called its:
+* burst time
+- arrival time
+- waiting time
+- response time
+E: **Burst time** (CPU time) is the processing time the process needs.
+R: 30 Nov (Shifts 1–2) (burst time) | t
+
+Q: Which page replacement algorithm replaces the page that will not be used for the longest time in the future?
+- FIFO
+- LRU
+* Optimal
+- LFU
+E: The **Optimal** algorithm gives the fewest page faults but needs knowledge of the future, so it serves as a benchmark. LRU replaces the page used least recently.
+R: 27 Nov · Shifts 1 and 2 (page replacement) | t
+
+Q: A mutex is used to:
+* make sure only one process at a time enters a critical section
+- speed up the processor's clock
+- allocate memory to processes
+- schedule disk requests
+E: A **mutex** (mutual exclusion lock) protects a critical section so that only one process or thread uses the shared resource at a time.
+R: 27 Nov · Shift 1 (semaphore, mutex and critical section) | t
+
+Q: The Banker's algorithm is used for:
+* deadlock avoidance
+- deadlock detection only
+- CPU scheduling
+- page replacement
+E: Dijkstra's **Banker's algorithm** grants a request only if the system stays in a safe state, so it **avoids** deadlock.
+R: 27 Nov · Shift 2 (deadlock) | t
+
+Q: How many layers does the TCP/IP model (as usually taught) have?
+- 7
+* 4
+- 5
+- 3
+E: TCP/IP has **4** layers: Application, Transport, Internet and Network Access (Link). Some books give a 5-layer version.
+R: 27 Nov · Shift 3 (TCP/IP reference model) | t
+
+Q: In the TCP/IP model, which layer corresponds to the network layer of the OSI model and routes packets using IP?
+- Application layer
+- Transport layer
+* Internet layer
+- Network access layer
+E: The **Internet layer** (IP, ICMP, ARP) handles logical addressing and routing.
+R: 27 Nov · Shift 3 (TCP/IP layers and their jobs) | t
+
+Q: Which port number does SMTP use by default?
+* 25
+- 21
+- 110
+- 143
+E: SMTP uses **25**. FTP uses 21, POP3 110 and IMAP 143.
+R: 27 Nov (port numbers); 30 Nov · Shift 2 | r
+
+Q: Which protocol is used to monitor and manage devices on a network?
+- SMTP
+* SNMP
+- FTP
+- HTTP
+E: **SNMP** (Simple Network Management Protocol) collects information from routers, switches and other devices and manages them.
+R: 30 Nov · Shift 2 | r
+
+Q: How many bits long is a MAC address?
+- 32
+* 48
+- 64
+- 128
+E: A MAC (physical) address is **48 bits**, written as 6 pairs of hex digits. IPv4 uses 32 bits and IPv6 128.
+R: 30 Nov · Shift 2 | r
+
+Q: Optical fibre carries data in the form of:
+* pulses of light
+- radio waves
+- electric current
+- sound waves
+E: Optical fibre carries **light pulses** by total internal reflection. It is a guided medium with very high bandwidth.
+R: 27 Nov · Shift 1 (guided media) | t
+
+Q: Which HTTP method sends form data as part of the URL?
+* GET
+- POST
+- PUT
+- DELETE
+E: **GET** adds the data to the URL as a query string, so it is visible. POST sends it in the request body.
+R: 27 Nov · Shift 1 (HTTPS, GET and POST) | t
+
+Q: Malware that pretends to be useful software but harms the system once installed is called a:
+- worm
+* Trojan horse
+- firewall
+- cookie
+E: A **Trojan horse** looks legitimate and works only after the user runs it. A worm spreads by itself.
+R: 27 Nov · Shift 1 (malware) | t
+
+@section Discipline 4
+Q: Which data structure is used to implement the 'undo' operation in text editors?
+* Stack
+- Queue
+- Tree
+- Graph
+E: The last change is the first one undone (LIFO), so undo uses a **stack**.
+R: 27 Nov · Shift 3 | r
+
+Q: Which of the following is a linear data structure?
+- Tree
+- Graph
+* Queue
+- Heap
+E: Arrays, stacks, **queues** and linked lists are linear. Trees, graphs and heaps are non-linear.
+R: 27 Nov · Shift 3 (linear and non-linear data structures) | r
+
+Q: In a singly linked list, the next pointer of the last node contains:
+* NULL
+- the address of the first node
+- the address of the previous node
+- the data of the first node
+E: The last node points to **NULL**. In a circular linked list it points back to the first node.
+R: 27 Nov · Shift 3 (linked list) | t
+
+Q: What is the worst-case time complexity of binary search on n sorted elements?
+- O(1)
+* O(log n)
+- O(n)
+- O(n log n)
+E: Each step halves the search range, so it takes **O(log n)**. Linear search is O(n).
+R: 27 Nov · Shift 1 | r
+
+Q: What is the best-case time complexity of insertion sort (when the input is already sorted)?
+* O(n)
+- O(log n)
+- O(n log n)
+- O(n²)
+E: On sorted input each element needs only one comparison: **O(n)**. The worst case is O(n²).
+R: 27 Nov · Shift 1; 28 Nov · Shift 1 (complexity of bubble, insertion and merge sort) | t
+
+Q: Which of the following sorting algorithms has a worst-case time complexity of O(n log n)?
+- Bubble sort
+- Insertion sort
+* Merge sort
+- Selection sort
+E: **Merge sort** is O(n log n) in every case. Bubble, insertion and selection sort are O(n²) in the worst case.
+R: 27 Nov · Shift 1; 28 Nov · Shift 1 (sorting complexity) | t
+
+Q: At most how many swaps does selection sort make to sort n elements?
+* n − 1
+- n
+- n²
+- n log n
+E: Each pass puts one element in its final place with at most one swap, and there are n − 1 passes, so **n − 1** swaps.
+R: 27 Nov · Shift 2 (selection sort) | t
+
+Q: In which order does a preorder traversal of a binary tree visit the nodes?
+* Root, left subtree, right subtree
+- Left subtree, root, right subtree
+- Left subtree, right subtree, root
+- Level by level
+E: Preorder is **Root → Left → Right**. Inorder is Left → Root → Right, and postorder is Left → Right → Root.
+R: 28 Nov · Shift 1 (tree traversal) | t
+
+Q: Linear probing is a technique used to:
+* resolve collisions in hashing
+- traverse a binary tree
+- sort an array
+- schedule CPU processes
+E: In **linear probing**, a key that collides is placed in the next free slot (h + 1, h + 2, ...), which is open addressing.
+R: 27 Nov · Shift 1 (hashing) | t
+
+Q: In a queue, new elements are inserted at the:
+* rear
+- front
+- middle
+- top
+E: A queue is FIFO: insertion (enqueue) at the **rear**, deletion (dequeue) at the front.
+R: 30 Nov · Shift 1 (queue and circular queue) | t
+
+Q: Which statement describes the classical waterfall model?
+* Its phases are carried out one after another, in a fixed sequence
+- Requirements may change at any time
+- It is built in repeated short sprints
+- It has no testing phase
+E: The **waterfall** model is linear and sequential, and each phase is finished before the next starts. It is unsuitable when requirements are likely to change.
+R: 27 Nov · Shift 1 | r
+
+Q: In Agile (Scrum), a short, fixed-length period in which a working increment is produced is called a:
+* sprint
+- milestone
+- prototype
+- baseline
+E: A **sprint** usually lasts 1–4 weeks and ends with a working product increment and a review.
+R: 27 Nov · Shift 1 (Agile model) | r
+
+Q: Which SDLC model is preferred for large, high-risk projects?
+- Waterfall model
+* Spiral model
+- Big-bang model
+- Code-and-fix model
+E: The **spiral** model (Boehm) puts risk analysis into every loop.
+R: 27 Nov (which model suits high-risk projects) | t
+
+Q: In image-editing software, a 'layer' is:
+* a separate level of the image that can be edited without affecting the other parts
+- the resolution of the image
+- a type of image file
+- the colour depth of the image
+E: **Layers** stack transparent sheets, each holding part of the image (text, background and so on), so each part can be changed separately.
+R: 30 Nov (layers and objects in multimedia) | t
+
+Q: The RGB colour model, used in monitors, is a:
+* additive colour model
+- subtractive colour model
+- printing-only colour model
+- black-and-white model
+E: RGB adds **red, green and blue light**, and all three together make white. CMY(K), used in printing, is subtractive.
+R: 30 Nov (multimedia basics) | t
+
+Q: What is the determinant of the matrix [[3, 1], [2, 4]]?
+* 10
+- 14
+- 12
+- 2
+E: det = 3 × 4 − 1 × 2 = 12 − 2 = **10**.
+R: 27 Nov · Shift 1 (determinants) | t
+
+Q: The standard deviation of a set of data is:
+* the square root of the variance
+- the square of the variance
+- the average of the data
+- the difference between the largest and smallest values
+E: **SD = √variance**, and variance is the mean of the squared deviations from the mean. The difference between the largest and smallest values is the range.
+R: 27 Nov · Shift 3 (mean and standard deviation formulas) | t
+
+Q: The direction of an induced current is given by:
+* Lenz's law
+- Ohm's law
+- Coulomb's law
+- Newton's first law
+E: **Lenz's law**: the induced current flows so as to oppose the change in magnetic flux that produces it.
+R: 27 Nov · Shift 2 (Lenz's law) | r
+
+Q: What is the SI unit of the power of a lens?
+* Dioptre
+- Metre
+- Watt
+- Lux
+E: Power = 1/f (f in metres), measured in **dioptres** (D).
+R: 30 Nov · Shift 2 | r
+
+Q: What is the equivalent resistance of two resistors of 4 Ω and 6 Ω connected in series?
+* 10 Ω
+- 2.4 Ω
+- 24 Ω
+- 2 Ω
+E: In series the resistances add: 4 + 6 = **10 Ω**. In parallel it would be 4 × 6/10 = 2.4 Ω.
+R: 27 Nov (resistances in series and parallel) | t
+
+Q: A machine does 600 J of work in 20 seconds. What is its power?
+* 30 W
+- 12,000 W
+- 300 W
+- 3 W
+E: Power = work/time = 600/20 = **30 W**.
+R: 27 Nov · Shift 1 (physics: finding power) | t
+
+Q: The average kinetic energy of the molecules of an ideal gas is directly proportional to its:
+* absolute temperature
+- volume
+- pressure only
+- density
+E: Average KE per molecule = (3/2)kT, which depends only on the **absolute temperature**.
+R: 30 Nov · Shift 2 (kinetic theory: rms speed, degrees of freedom) | t
+
+@section Discipline 5
+Q: Which type of market has only a few large sellers whose decisions affect one another?
+- Perfect competition
+* Oligopoly
+- Monopoly
+- Monopolistic competition
+E: An **oligopoly** has a few interdependent sellers (such as telecom or cement). A monopoly has one seller.
+R: 30 Nov · Shift 2 | r
+
+Q: A Management Information System (MIS) mainly serves which level of management?
+- Top management only
+* Middle management
+- Shop-floor workers only
+- Customers
+E: An **MIS** gives regular summary reports for the tactical decisions of **middle management**. Executive support systems serve top management.
+R: 27 Nov · Shift 1 (MIS, 2 questions) | t
+
+Q: An online marketplace where one company buys raw material from another company is an example of:
+* B2B
+- B2C
+- C2C
+- C2B
+E: **Business-to-business** e-commerce is trade between firms.
+R: 27 Nov · Shift 1 (e-commerce) | t
+
+Q: Which of the following is a nominal account?
+* Salary account
+- Machinery account
+- Cash account
+- Ram's account
+E: **Nominal** accounts are expenses, losses, incomes and gains, such as salary and rent. Machinery and cash are real accounts; Ram's is a personal account.
+R: 27 Nov (business and accounting, about 6–10 questions) | t
+
+Q: Rent paid in advance appears in the balance sheet as a:
+* current asset
+- current liability
+- fixed asset
+- capital
+E: Prepaid rent is a benefit still to be received, so it is a **current asset** (a prepaid expense).
+R: 27–28 Nov (financial accounting) | t
+
+Q: Working capital is equal to:
+* Current assets − Current liabilities
+- Fixed assets − Current liabilities
+- Total assets − Capital
+- Capital + Reserves
+E: **Working capital = current assets − current liabilities**: the funds available for day-to-day operations.
+R: 27–28 Nov (financial accounting) | t
+
+Q: The rule for a real account is:
+* Debit what comes in, credit what goes out
+- Debit the receiver, credit the giver
+- Debit all expenses, credit all incomes
+- Debit what goes out, credit what comes in
+E: Real accounts: **debit what comes in, credit what goes out**. Personal accounts: debit the receiver, credit the giver. Nominal accounts: debit expenses and losses, credit incomes and gains.
+R: 27–28 Nov (business computing and financial accounting) | t
+
+@section Teaching Methodology
+Q: A child starts crying in your class. What should the teacher do?
+- Scold the child so that the class can continue
+- Give the child a toffee so that the crying stops
+- Send the child home
+* Comfort the child, find out the reason and involve the child in an engaging activity
+E: Answers that are **learner-centred and supportive** are right. A toffee rewards the crying, scolding hurts the child and sending the child home avoids the problem.
+R: 27 Nov · Shift 3; 28 Nov · Shift 1 (situation-based) | t
+
+Q: In Pavlov's classical conditioning experiment, which animal was used?
+* Dog
+- Rat
+- Pigeon
+- Cat
+E: Pavlov paired a bell with food until the **dog** salivated at the bell alone. Skinner used rats and pigeons, and Thorndike used cats.
+R: 27 Nov · Shift 2 (Pavlov's experiment) | r
+
+Q: Jean Piaget is best known for his theory of:
+* cognitive development
+- operant conditioning
+- multiple intelligences
+- moral development in six stages
+E: **Piaget**: four stages of cognitive development (sensorimotor, preoperational, concrete operational and formal operational). Moral development in six stages is Kohlberg's theory.
+R: 27 Nov (Piaget and cognitive development) | t
+
+Q: 'Scaffolding', temporary support from a teacher that is gradually withdrawn, is most closely linked with the ideas of:
+* Lev Vygotsky
+- B. F. Skinner
+- Ivan Pavlov
+- Sigmund Freud
+E: Scaffolding helps a learner work within the **zone of proximal development**, a concept from **Vygotsky**'s sociocultural theory.
+R: 30 Nov (Piaget and Vygotsky) | t
+
+Q: A weekly class quiz, used mainly to give students feedback for improvement, is an example of:
+* formative assessment
+- summative assessment
+- placement assessment
+- norm-referenced certification
+E: Ongoing assessment that gives feedback is **formative**. End-of-term exams are summative.
+R: 28 Nov, 30 Nov (formative and summative assessment) | t
+
+Q: Which assessment tool lists the criteria and the levels of performance used to score a task such as a project?
+* Rubric
+- Anecdotal record
+- Cumulative record
+- Questionnaire
+E: A **rubric** sets out the criteria and describes each level of quality, which makes scoring fair and clear.
+R: 27 Nov (assessment tools) | t
+
+Q: The Herbartian approach to teaching stresses:
+* linking new knowledge to what the learner already knows
+- learning only through punishment
+- leaving students completely without guidance
+- memorising without understanding
+E: Herbart's steps (preparation → presentation → association → generalisation → application) build on **apperception**: new ideas are connected to existing knowledge.
+R: 28 Nov, 30 Nov (Herbartian method) | t

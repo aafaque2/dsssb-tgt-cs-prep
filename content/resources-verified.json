@@ -1,0 +1,3821 @@
+{
+ "checked": "2026-11-20",
+ "refs": {
+  "p:PLBlnK6fEyqRgLLlzdgiTUKULKJPYc0A4q": {
+   "ok": true,
+   "title": "Computer Organization & Architecture (COA)",
+   "by": "Neso Academy",
+   "count": 100,
+   "asr": [
+    "en"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLBlnK6fEyqRgMCUAG0XRw78UA8qnv6jEx": {
+   "ok": true,
+   "title": "Computer Networks",
+   "by": "Neso Academy",
+   "count": 135,
+   "asr": [
+    "en"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR": {
+   "ok": true,
+   "title": "C Programming",
+   "by": "Neso Academy",
+   "count": 169,
+   "asr": [],
+   "passed": "2026-11-20"
+  },
+  "p:PLBlnK6fEyqRiVhbXDGLXDk_OQAeuVcp2O": {
+   "ok": true,
+   "title": "Operating System",
+   "by": "Neso Academy",
+   "count": 77,
+   "asr": [
+    "en"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLBlnK6fEyqRjMH3mWf6kwqiTbT798eAOm": {
+   "ok": true,
+   "title": "Digital Electronics",
+   "by": "Neso Academy",
+   "count": 202,
+   "asr": [
+    "en"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O": {
+   "ok": true,
+   "title": "Algorithms",
+   "by": "Abdul Bari",
+   "count": 84,
+   "asr": [
+    "en"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLEUfD9BH69Fo": {
+   "ok": true,
+   "title": "DSSSB",
+   "by": "CS Prep Bytes",
+   "count": 13,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLLyp-iJkSDFc": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026",
+   "by": "codingdidi hindi",
+   "count": 30,
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLM9OY0jASMM10ePBTt_zgNSKYXDY0qHvV": {
+   "ok": true,
+   "title": "60 Important Rules Of Grammar By Rani Ma'am",
+   "by": "English With Rani Mam",
+   "count": 62,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLNzQuZfPHkCi42n6jevravMZv4iD2y8q8": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science Complete Course 2026",
+   "by": "AlgoLayer Classes",
+   "count": 62,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLOIVkOjhZ1iFbqifq3GD3L2OBsvrqSOdZ": {
+   "ok": true,
+   "title": "SSC Maths by Abhinay Sir | Complete Concepts in One Playlist for for All SSC Exams",
+   "by": "SSC - Abhinay Maths",
+   "count": 15,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLUxFaHMKkZGM": {
+   "ok": true,
+   "title": "DSSSB TGT CS PYQ Only",
+   "by": "Abhi EduTech",
+   "count": 28,
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLUxKztgpsBxA": {
+   "ok": true,
+   "title": "📚 🔥 DSSSB TGT Computer Science Course 2026 | Complete Preparation",
+   "by": "Rojgar Ki Talash",
+   "count": 76,
+   "asr": [
+    "bn",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLWFj7JdiY3oFPclfV2ffB9jFwIpuPQGA0": {
+   "ok": true,
+   "title": "C Programming",
+   "by": "Neso Academy - Hindi",
+   "count": 115,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLXTyt_wUBqQ5Yn2X5yWYxvm5OM3umkvCV": {
+   "ok": true,
+   "title": "COMPLETE REASONING WITH BEST CONCEPTS BY VIKRAMJEET SIR",
+   "by": "SelectionWay SSC (RANKERS GURUKUL)",
+   "count": 40,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLY4UFiDsb0fU": {
+   "ok": true,
+   "title": "Operating System Complete Course | DSSSB TGT CS 2026 | One Shot + MCQs + PYQs",
+   "by": "Prep With Pro",
+   "count": 9,
+   "asr": [
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLYsRNJEF42b0": {
+   "ok": true,
+   "title": "Complete C Programming for DSSSB TGT Computer Science 2026 | Full C Language Course | Exam Preparation",
+   "by": "Prep With Pro",
+   "count": 6,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLYwpaL_SFmcAtxMe7ahYC4ZYjQHun_b-T": {
+   "ok": true,
+   "title": "Computer Graphics",
+   "by": "5 Minutes Engineering",
+   "count": 69,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLZd49gbd_phk": {
+   "ok": true,
+   "title": "DSSSB TGT PGT Computer Science Complete Preparation | Marathon Classes | Concepts | MCQs | PYQs | LSN Computer",
+   "by": "LSN Computer ",
+   "count": 16,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLZvdNGtLex6o": {
+   "ok": true,
+   "title": "Computer Networks Complete Course | DSSSB TGT CS 2026 | CN One Shot + PYQs",
+   "by": "Prep With Pro",
+   "count": 8,
+   "asr": [
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLaYWPqgF1OCc": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Complete Part B Free Batch 🔥 Full Course | PYQs, MCQs, Notes & Strategy",
+   "by": "Prep With Pro",
+   "count": 27,
+   "asr": [
+    "bn",
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLdo5W4Nhv31bbKJzrsKfMpo_grxuLl8LU": {
+   "ok": true,
+   "title": "Data Structures and Algorithms",
+   "by": "Jenny's Lectures CS IT",
+   "count": 122,
+   "asr": [
+    "en"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLjkF8dsAOFIPOzE1uYL0eIhWbnu_pKCq0": {
+   "ok": true,
+   "title": "TGT/PGT Computer Science DSSSB/HSSC/KVS/NVS/NET",
+   "by": "Toppers Prime Channel",
+   "count": 187,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLmrfuXtxLLHN5R1JprKmvacY_7RftGxXy": {
+   "ok": true,
+   "title": "Complete Course on English for BANK/SSC/CDS (Basic to Advance)",
+   "by": "Tarun Grover",
+   "count": 39,
+   "asr": [
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLoZP2WsNfBSGhlHCoMz3TQVbD_Vyf1Dkb": {
+   "ok": true,
+   "title": "Hindi Grammar by Ashish Sir (1st Grd. Teacher, SI, REET, Patwar & All Exams)",
+   "by": "Utkarsh Classes",
+   "count": 37,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLrQ2RNQI__dZC9FgIucB1YSwdCLpDkOII": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science Classes | DSSSB Computer PYQ's By Sahana Ma'am",
+   "by": "Adda247 TGT PGT",
+   "count": 32,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLxCzCOWd7aiE2QyOiD3XTC0gWPag2UZmE": {
+   "ok": true,
+   "title": "DSSSB TGT & PGT Computer Science",
+   "by": "Gate Smashers",
+   "count": 11,
+   "asr": [
+    "en"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2": {
+   "ok": true,
+   "title": "Software Engineering",
+   "by": "Gate Smashers",
+   "count": 62,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLxCzCOWd7aiEwaANNt3OqJPVIxwp2ebiT": {
+   "ok": true,
+   "title": "Data Structure",
+   "by": "Gate Smashers",
+   "count": 66,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y": {
+   "ok": true,
+   "title": "DBMS (Database Management system) Complete Playlist",
+   "by": "Gate Smashers",
+   "count": 140,
+   "asr": [],
+   "passed": "2026-11-20"
+  },
+  "p:PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_": {
+   "ok": true,
+   "title": "Computer Networks (Complete Playlist)",
+   "by": "Gate Smashers",
+   "count": 106,
+   "asr": [
+    "en"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLxCzCOWd7aiGPUtEXMqeQcHYH7ACCJvz7": {
+   "ok": true,
+   "title": "CLASS-XI Computer Science (Full Syllabus)",
+   "by": "Gate Smashers",
+   "count": 19,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLxCzCOWd7aiGmXg4NoX6R31AsC5LeCPHe": {
+   "ok": true,
+   "title": "Digital Logic (Complete Playlist)",
+   "by": "Gate Smashers",
+   "count": 60,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLxCzCOWd7aiGz9donHRrE9I3Mwn6XdP8p": {
+   "ok": true,
+   "title": "Operating System (Complete Playlist)",
+   "by": "Gate Smashers",
+   "count": 92,
+   "asr": [],
+   "passed": "2026-11-20"
+  },
+  "p:PLxCzCOWd7aiH2neELedJ9eXc8iR49oNVV": {
+   "ok": true,
+   "title": "Computer Graphics (Complete Playlist)",
+   "by": "Gate Smashers",
+   "count": 20,
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "p:PLxCzCOWd7aiHMonh3G6QNKq53C6oNXGrX": {
+   "ok": true,
+   "title": "Computer Organization and Architecture (Complete Playlist)",
+   "by": "Gate Smashers",
+   "count": 66,
+   "asr": [],
+   "passed": "2026-11-20"
+  },
+  "p:PLydk8qNdwOVS4epvURgNU95TClQtNX-o8": {
+   "ok": true,
+   "title": "Child Development & Pedagogy Full Course by Himanshi Singh",
+   "by": "Let's LEARN",
+   "count": 47,
+   "asr": [],
+   "passed": "2026-11-20"
+  },
+  "v:-I_i3E546Ys": {
+   "ok": true,
+   "title": "DSSSB Hindi 500 Most Important PYQs 🔥 | October & November Exams 2026 | Hindi by Geet Arora",
+   "by": "Hindi by Geet Arora",
+   "sec": 2650,
+   "views": 12474,
+   "date": "2026-10-10",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:-f7LJr8u0xE": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Computer Organization & Architecture (COA) | SET-5",
+   "by": "Rojgar Ki Talash",
+   "sec": 2840,
+   "views": 943,
+   "date": "2026-10-13",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:-hHEUp57DBE": {
+   "ok": true,
+   "title": "Correlation Analysis one shot|Business Statistics|Statistics|BBA|BCA|B.COM|B.TECH|Dream Maths",
+   "by": "Dream Maths",
+   "sec": 5531,
+   "views": 1021913,
+   "date": "2024-05-03",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:-jPW3F-qbzs": {
+   "ok": true,
+   "title": "DSSSB ENGLISH 2025  MARATHON | COMPLETEENGLISH मैराथन  | 2011 TO 2024 ALL PYQS MARATHON  | #dsssb",
+   "by": "Gautam Classes Official",
+   "sec": 28016,
+   "views": 114731,
+   "date": "2025-03-23",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:-jQ_EOxENdg": {
+   "ok": true,
+   "title": "Grammar Marathon | Exam में यहाँ से पूछेगा | Complete Revision | One Shot Grammar | Jaideep Sir",
+   "by": "ENGLISH BY JAIDEEP SINGH",
+   "sec": 33654,
+   "views": 433871,
+   "date": "2026-09-28",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:0EzdI21qsCQ": {
+   "ok": true,
+   "title": "DSSSB Computer Classes | DSSSB computer Science Marathon | DSSSB Computer Science PYQ's Shanha Mam",
+   "by": "Adda247 TGT PGT",
+   "sec": 4141,
+   "views": 20309,
+   "date": "2025-08-30",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:0rh5GapS6Bs": {
+   "ok": true,
+   "title": "DSSSB TGT/PGT Operating System Questions and Imp Topics | Computer Science | Must Watch",
+   "by": "Gate Smashers",
+   "sec": 501,
+   "views": 17655,
+   "date": "2020-03-02",
+   "asr": [
+    "en"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:13Lz5COHtAo": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science | Data Structures, C++, Programming & Java PYQs | 50 MCQs | Part 1",
+   "by": "MCQ Express",
+   "sec": 960,
+   "views": 1580,
+   "date": "2026-10-06",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:18tfdu3BrYQ": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science Top 100 MCQs | Part 2 (2026)",
+   "by": "codingdidi hindi",
+   "sec": 1717,
+   "views": 548,
+   "date": "2026-11-14",
+   "asr": [
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:1SnPKhCdlsU": {
+   "ok": true,
+   "title": "Php Tutorial for Beginners in Hindi with MySQL Project",
+   "by": "CodeWithHarry",
+   "sec": 9224,
+   "views": 3880952,
+   "date": "2020-02-10",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:1TUY9DGOTKQ": {
+   "ok": true,
+   "title": "Networking PYQ in One Shot | DSSSB TGT Computer Science | Previous Year Questions",
+   "by": "Shivani Chaudhary",
+   "sec": 2036,
+   "views": 1592,
+   "date": "2026-11-12",
+   "asr": [
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:1pNwFBuzZX8": {
+   "ok": true,
+   "title": "DSSSB Reasoning के TOP 40 सवाल 🔥 COMPLETE PYQ MARATHON | October, November & Upcoming Exams #dsssb",
+   "by": "Gautam Classes Official",
+   "sec": 3947,
+   "views": 3373,
+   "date": "2026-10-20",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:26qqC-Q3Y3g": {
+   "ok": true,
+   "title": "SSC & Railway Exams | Complete Reasoning one shot | Vidyasagar Series | By Akash Sir",
+   "by": "Vidyagram",
+   "sec": 28887,
+   "views": 202016,
+   "date": "2026-09-24",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:2d13fhhRGRg": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | DBMS Previous Year Questions | Exam Level DBMS MCQ & PYQ | Part 1",
+   "by": "AlgoLayer Classes",
+   "sec": 3652,
+   "views": 11229,
+   "date": "2026-08-21",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:2rdXveAFmLE": {
+   "ok": true,
+   "title": "🔥 BPSC TRE 4.0 & DSSSB TGT CS 🚀 DBMS Top 100 MCQs | Complete Revision | Score Booster #tre4",
+   "by": "Rojgar Ki Talash",
+   "sec": 3613,
+   "views": 237,
+   "date": "2026-06-11",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:2un9FPNwTp4": {
+   "ok": true,
+   "title": "🔥 Digital Electronics Marathon 🔥 | DSSSB TGT/PGT CS +UPPCO 2026| Complete Concepts + MCQs | LSN",
+   "by": "LSN Computer",
+   "sec": 6670,
+   "views": 7264,
+   "date": "2026-10-13",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:2z7ViZHpXO4": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science PYQ Part 2🔥Maths, Statistics & Numerical Methods|100+ MCQs with Solutions",
+   "by": "Abhi EduTech",
+   "sec": 1540,
+   "views": 1052,
+   "date": "2026-11-13",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:3ZRage_j240": {
+   "ok": true,
+   "title": "DSSSB TGT Digital Logic PYQ | DSSSB TGT PGT | BPSC TRE 4.0 Computer Anudeshak | HTET PGT | UPPCO",
+   "by": "LSN Computer",
+   "sec": 4211,
+   "views": 1274,
+   "date": "2026-07-23",
+   "asr": [
+    "bn",
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:3eN1ENKsefU": {
+   "ok": true,
+   "title": "Complete Java in One Shot (Part 2) 🔥 | OOPS, File Handling & Exception Handling | DSSSB TGT CS 2026",
+   "by": "Prep With Pro",
+   "sec": 17352,
+   "views": 8011,
+   "date": "2026-08-06",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:3igqHOg3P-U": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science: DBMS + SQL Previous Year Questions | Must Watch Before Exam 🚨",
+   "by": "Abhi EduTech",
+   "sec": 1487,
+   "views": 481,
+   "date": "2026-10-30",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:3xoNS5xA-WE": {
+   "ok": true,
+   "title": "DSSSB TGT/PGT Computer Networks Imp Topics | Computer Science | Must Watch",
+   "by": "Gate Smashers",
+   "sec": 492,
+   "views": 16670,
+   "date": "2020-03-06",
+   "asr": [
+    "en"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:3xw2_gEQw9E": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Data Structures & Algorithms Previous Year Questions |  Part 1",
+   "by": "AlgoLayer Classes",
+   "sec": 5738,
+   "views": 23190,
+   "date": "2026-10-01",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:4IZ1uV7Slbw": {
+   "ok": true,
+   "title": "Web Programming Concept Revision | HTML, CSS, JavaScript, XML – 50 MCQs | DSSSB TGT CS 2026",
+   "by": "codingdidi hindi",
+   "sec": 2061,
+   "views": 416,
+   "date": "2026-11-06",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:4hbGTOkLkaA": {
+   "ok": true,
+   "title": "🔥 DSSSB TGT CS 2025 Paper LIVE 🔴 | Full Paper Explanation in Hindi | Questions की Detailed Analysis",
+   "by": "LSN Computer",
+   "sec": 6710,
+   "views": 22406,
+   "date": "2026-10-21",
+   "asr": [
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:4kGZGHXspo0": {
+   "ok": true,
+   "title": "C++ OOP Programming | Top 20 Conceptual MCQs | DSSSB TGT CS 2026 | PYQ Pattern",
+   "by": "Rojgar Ki Talash",
+   "sec": 3660,
+   "views": 781,
+   "date": "2026-07-29",
+   "asr": [
+    "bn",
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:4r-0JSfGez4": {
+   "ok": true,
+   "title": "Differential Equations Super One Shot 2024-25 | Class 12 Math Full NCERT Concept by Ushank Sir",
+   "by": "Science and Fun Education",
+   "sec": 8218,
+   "views": 1891279,
+   "date": "2024-10-22",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:4wEqfieLcjs": {
+   "ok": true,
+   "title": "DSSSB GENERAL PAPER 2025 || MATHS TOPICWISE  PREVIOUS YEAR QUESTIONS  महामैराथन सम्पूर्ण REVISION ||",
+   "by": "Gautam Classes Official",
+   "sec": 11020,
+   "views": 76603,
+   "date": "2025-06-25",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:556qrm4Umb8": {
+   "ok": true,
+   "title": "#Operating system || Important Mcq || #Computer Science TGT/PGT || DSSSB/HSSC/KVS/NET",
+   "by": "Toppers Prime Channel",
+   "sec": 1891,
+   "views": 115907,
+   "date": "2020-03-12",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:58Kv2797ff4": {
+   "ok": true,
+   "title": "Wave Optics 08 : Polarisation Of Light II Polaroids  II Malus Law II Brewster's Law JEE/NEET",
+   "by": "Physics Wallah - Alakh Pandey",
+   "sec": 4794,
+   "views": 2364468,
+   "date": "2019-12-07",
+   "asr": [],
+   "passed": "2026-11-20"
+  },
+  "v:5N5MvgqAub4": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Day 2 Complete Revision | BPSC TRE 4.0",
+   "by": "Adda247 TGT PGT",
+   "sec": 1657,
+   "views": 7431,
+   "date": "2026-11-10",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:5e-Mu2qHA6o": {
+   "ok": true,
+   "title": "🚨 DSSSB 2026 Complete General Paper | 10 Hour Mega Marathon | All Subjects One Shot | Latest Pattern",
+   "by": "Gautam Classes Official",
+   "sec": 36077,
+   "views": 47197,
+   "date": "2026-08-30",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:5fk2lHdugIc": {
+   "ok": true,
+   "title": "Tgt (Computer Science) 07/02/2024 Paper Solution | Dsssb Reasoning | Arok Classes | Shivam Shukla |",
+   "by": "Arok Classes",
+   "sec": 1617,
+   "views": 398,
+   "date": "2024-08-19",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:5m-z5ReX9NQ": {
+   "ok": true,
+   "title": "🔥 DSSSB REASONING MAHAMARATHON 2026 | 5 घंटे में पूरा Reasoning |2026 में पूछे गए सभी Questions |",
+   "by": "Gautam Classes Official",
+   "sec": 10485,
+   "views": 13315,
+   "date": "2026-07-08",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:5nMW46kzdfs": {
+   "ok": true,
+   "title": "Complete CDP pdychology revision in one liner by teaching goals for HTET CTET REET exam | HTET CDP |",
+   "by": "Teaching goals",
+   "sec": 14215,
+   "views": 240881,
+   "date": "2025-07-20",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:6Fa6edPxk3s": {
+   "ok": true,
+   "title": "DSSSB Previous Year All Computer Networks Questions | Full Explanation",
+   "by": "Gate Smashers",
+   "sec": 2703,
+   "views": 19381,
+   "date": "2020-06-20",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:6dmgkGOgeFE": {
+   "ok": true,
+   "title": "🎯 **DSSSB TGT Computer Science 2026 | Software Engineering – Software Testing | 25 Important MCQs**",
+   "by": "Rojgar Ki Talash",
+   "sec": 2665,
+   "views": 323,
+   "date": "2026-10-28",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:7av9w-8GyGs": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science Pedagogy 🔥 PYQ all | Pedagogy MCQs | Part 1",
+   "by": "Abhi EduTech",
+   "sec": 2589,
+   "views": 5878,
+   "date": "2026-11-07",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:7psEs3XG4VQ": {
+   "ok": true,
+   "title": "DSSSB 2025 & ALL EXAM COMPLETE REASONING मैराथन 2011 से 2024 तक के सभी PYQS BY HIMANSHU SIR",
+   "by": "Gautam Classes Official",
+   "sec": 35393,
+   "views": 52435,
+   "date": "2025-03-24",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:9Av7nFC1aYA": {
+   "ok": true,
+   "title": "Complete Arithmetic in One Class | SSC Exams 2026 | Maths by Abhinay Sharma",
+   "by": "Abhinay Maths",
+   "sec": 22065,
+   "views": 750660,
+   "date": "2026-09-24",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:9CpU_WuGTqA": {
+   "ok": true,
+   "title": "DSSSB TGT CS Official Paper 2025 | 12 September Shift 2 | Complete Paper Solution | PYQs",
+   "by": "MCQ Express",
+   "sec": 3108,
+   "views": 4199,
+   "date": "2026-10-25",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:9cxHRLD2a7g": {
+   "ok": true,
+   "title": "DSSSB TGT CS C++ & Java PYQ 🔥 | Important Coding Questions | Previous Year Questions",
+   "by": "MCQ Express",
+   "sec": 1634,
+   "views": 1938,
+   "date": "2026-10-09",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:9xyifT4kvl0": {
+   "ok": true,
+   "title": "🔥 Digital Electronics PYQs PART 1 | DSSSB TGT Computer Science | Logic Gates + Concepts",
+   "by": "MCQ Express",
+   "sec": 2009,
+   "views": 6885,
+   "date": "2026-10-15",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:A-CGlImZibw": {
+   "ok": true,
+   "title": "DSSSB TGT COMPUTER SCIENCE 2026🚨🚨 | DIGITAL LOGIC & NUMBER SYSTEM PYQ MARATHON – PART 2",
+   "by": "Abhi EduTech",
+   "sec": 1835,
+   "views": 566,
+   "date": "2026-11-03",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:AHPBger6zSQ": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science | Pedagogy Part - 2 | 10/10 Questions Confirm! Must Watch",
+   "by": "Abhi EduTech",
+   "sec": 2307,
+   "views": 639,
+   "date": "2026-11-07",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:ANmEml-dDn8": {
+   "ok": true,
+   "title": "Operating System One Shot in 6 Hours  | DSSSB TGT 2026, STET & BPSC TRE 4 Computer Science",
+   "by": "AlgoLayer Classes",
+   "sec": 23160,
+   "views": 26420,
+   "date": "2026-10-27",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:B15FX8Pdf8o": {
+   "ok": true,
+   "title": "EMRS EXAM 2025 : Reasoning ONE SHOT Class || EMRS Reasoning Class by Adhyayan Mantra ||",
+   "by": "Adhyayan Mantra (अध्ययन मंत्र )",
+   "sec": 27276,
+   "views": 238821,
+   "date": "2025-12-06",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:B1uUH8zrtNU": {
+   "ok": true,
+   "title": "Current Affairs 2026 | Current Affairs Jan to Nov 2026 | Last 11 Months Current affairs | Raja sir",
+   "by": "SSC Wallah",
+   "sec": 3620,
+   "views": 51600,
+   "date": "2026-11-14",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:BZwKKSbQ3uM": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Day 3 Complete Revision | BPSC TRE 4.0",
+   "by": "Adda247 TGT PGT",
+   "sec": 3255,
+   "views": 7565,
+   "date": "2026-11-11",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:BiGJigrxBGk": {
+   "ok": true,
+   "title": "DSSSB TGT CS 2026 🔥 Operating System & Linux Numericals | All PYQs with Complete Solutions",
+   "by": "Abhi EduTech",
+   "sec": 2723,
+   "views": 573,
+   "date": "2026-11-01",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:BqOOUAiDsWc": {
+   "ok": true,
+   "title": "DSSSB TGT CS 2026 🔥 Computer Architecture & IT PYQs | All Previous Year Questions with Explanation",
+   "by": "Abhi EduTech",
+   "sec": 1684,
+   "views": 1700,
+   "date": "2026-11-01",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:Bw110tpVNJY": {
+   "ok": true,
+   "title": "Full Accountancy | One Shot | Class 11 | Must watch",
+   "by": "Rajat Arora",
+   "sec": 38152,
+   "views": 688578,
+   "date": "2024-02-17",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:Byx4sgLR88E": {
+   "ok": true,
+   "title": "Linux for Beginners in One Video 🔥 100 Commands Explanation [HINDI] | MPrashant",
+   "by": "M Prashant",
+   "sec": 10104,
+   "views": 1018612,
+   "date": "2023-08-07",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:CHmMPyfvo50": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science | C Programming PYQs Ek Hi Video Mein! 🔥 100+ Previous Year Questions",
+   "by": "Abhi EduTech",
+   "sec": 1834,
+   "views": 941,
+   "date": "2026-11-10",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:CqFfdxtB6HM": {
+   "ok": true,
+   "title": "DSSSB TGT CS 2026 🔥 Web Technology & PHP PYQs | All Options Explained | Important MCQs",
+   "by": "Abhi EduTech",
+   "sec": 1445,
+   "views": 578,
+   "date": "2026-11-05",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:CqYa4p8PC9c": {
+   "ok": true,
+   "title": "Complete Static GK | Static GK in ONE SHOT| GK For All Govt Exams | GK by Yash Rawat Sir",
+   "by": "Careerwill Quick Revision",
+   "sec": 31973,
+   "views": 3326707,
+   "date": "2024-06-26",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:D9G0rTYr9ok": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science Part B Previous Year Analysis 🔥 Most Important Topics & Strategy (2026)",
+   "by": "Prep With Pro",
+   "sec": 659,
+   "views": 22858,
+   "date": "2026-07-19",
+   "asr": [
+    "bn",
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:DsK35f8wyUw": {
+   "ok": true,
+   "title": "Complete COA Computer Organization & Architecture in one shot | Semester Exam | Hindi",
+   "by": "KnowledgeGATE by Sanchit Sir",
+   "sec": 21281,
+   "views": 2598586,
+   "date": "2023-10-23",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:DvjOGUg0jZ0": {
+   "ok": true,
+   "title": "How to Prepare for DSSSB TGT CS in Last 7 Days (2026)",
+   "by": "codingdidi hindi",
+   "sec": 1462,
+   "views": 336,
+   "date": "2026-11-19",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:EE1JKIU1Kxw": {
+   "ok": true,
+   "title": "DSSSB 2026 Hindi | DSSSB - MOST IMPORTANT PYQ'S🔥| Hindi Class by Rahul Sir |",
+   "by": "Adhyayan Mantra (अध्ययन मंत्र )",
+   "sec": 6572,
+   "views": 34846,
+   "date": "2026-10-24",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:ELbAPfDs4IU": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science Top 100 MCQs (2026) | Solve it yourself",
+   "by": "codingdidi hindi",
+   "sec": 7226,
+   "views": 295,
+   "date": "2026-11-04",
+   "asr": [],
+   "passed": "2026-11-20"
+  },
+  "v:ESnrn1kAD4E": {
+   "ok": true,
+   "title": "CSS Tutorial for Beginners | Complete CSS with Project, Notes & Code",
+   "by": "Apna College",
+   "sec": 26303,
+   "views": 18829724,
+   "date": "2023-06-04",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:EZ1qI0e6kmo": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science | Pedagogy Part 3 🔥 10/10 Questions Confirm! | Important MCQs",
+   "by": "Abhi EduTech",
+   "sec": 2030,
+   "views": 459,
+   "date": "2026-11-08",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:EaWfmEGPSEU": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Day 1 Complete Revision | BPSC TRE 4.0",
+   "by": "Adda247 TGT PGT",
+   "sec": 2583,
+   "views": 22318,
+   "date": "2026-11-09",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:EhsfplkMaLQ": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science Top 100 MCQs | Part 1 (2026)",
+   "by": "codingdidi hindi",
+   "sec": 3016,
+   "views": 2228,
+   "date": "2026-11-12",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:EiCDNKSvrYs": {
+   "ok": true,
+   "title": "DSSSB 2026 Complete Hindi Crash Course | DASS Grade-II, ASO & Patwari | Anshul Sir",
+   "by": "RBE Revolution By Education",
+   "sec": 20815,
+   "views": 193548,
+   "date": "2026-08-25",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:EjBQQHlS3TY": {
+   "ok": true,
+   "title": "DSSSB TGT CS Previous Year Paper 2023 | 24 June Shift 3 | Complete Paper Solution | PYQs",
+   "by": "MCQ Express",
+   "sec": 3160,
+   "views": 2466,
+   "date": "2026-10-31",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:EpiL9bAPpRQ": {
+   "ok": true,
+   "title": "Operating System PYQs | Part 1 | DSSSB TGT Computer Science |Rapid Revision #dsssb #exam",
+   "by": "MCQ Express",
+   "sec": 821,
+   "views": 1781,
+   "date": "2026-08-30",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:FU4OVw05BCc": {
+   "ok": true,
+   "title": "Differential Equations Class 12 RAPID REVISION | 12th Maths Chapter-9 One Shot | CBSE 2026",
+   "by": "Next Toppers - 12th Science",
+   "sec": 1395,
+   "views": 152302,
+   "date": "2026-02-01",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:G7DSs7wyUdk": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science Class | Computer Network For DSSSB | Computer Science By Lalit Sir #4",
+   "by": "Teaching Wallah",
+   "sec": 6926,
+   "views": 6653,
+   "date": "2026-06-26",
+   "asr": [
+    "bn",
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:GO4LISTbzaQ": {
+   "ok": true,
+   "title": "Important Computer Network Topics for DSSSB TGT Computer Science | Post Code 41/60",
+   "by": "codingdidi hindi",
+   "sec": 1138,
+   "views": 245,
+   "date": "2026-10-26",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:GT-n16Vulh0": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | DBMS Previous Year Questions | Exam Level DBMS MCQ & PYQ | Part 2",
+   "by": "AlgoLayer Classes",
+   "sec": 2160,
+   "views": 5504,
+   "date": "2026-09-05",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:GV8hgIxH1-o": {
+   "ok": true,
+   "title": "Computer Fundamentals & IT Basics PYQs | 55+ Questions in 15 Min | DSSSB TGT Computer Science",
+   "by": "MCQ Express",
+   "sec": 1068,
+   "views": 373,
+   "date": "2026-09-27",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:H8v-7fyOKSk": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science Previous Year Question Paper | Part 1 | By Vivek Kumar Pandey 🔥",
+   "by": "Adda247 TGT PGT",
+   "sec": 4746,
+   "views": 45005,
+   "date": "2026-06-08",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:HGoS7eCBfYM": {
+   "ok": true,
+   "title": "DSSSB TGT CS Computer Graphics PYQs🚨🚨🚨 with Solution | Free Notes & Important Questions",
+   "by": "Abhi EduTech",
+   "sec": 1352,
+   "views": 528,
+   "date": "2026-10-29",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:HcOc7P5BMi4": {
+   "ok": true,
+   "title": "HTML Tutorial for Beginners | Complete HTML with Notes & Code",
+   "by": "Apna College",
+   "sec": 7560,
+   "views": 33744483,
+   "date": "2022-03-22",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:I4Ag9x22-JE": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science Previous Year Question Paper | Part 2 | By Vivek Kumar Pandey 🔥",
+   "by": "Adda247 TGT PGT",
+   "sec": 3924,
+   "views": 15954,
+   "date": "2026-06-09",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:I4WvS7_rk8k": {
+   "ok": true,
+   "title": "Probability One Shot Maths 2024-25 | Class 12th Maths NCERT Concept with PYQs By Ushank Sir",
+   "by": "Science and Fun Education",
+   "sec": 8101,
+   "views": 3009634,
+   "date": "2024-12-16",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:IF0cH_iRYrg": {
+   "ok": true,
+   "title": "C, Java & Python Marathon 🔥 DSSSB TGT PGT Computer Science | Bihar TRE | UPPCO | Computer Teacher",
+   "by": "LSN Computer",
+   "sec": 7575,
+   "views": 15889,
+   "date": "2026-11-10",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:IL34OhPsm7c": {
+   "ok": true,
+   "title": "🔥 DSSSB TGT Computer Science DBMS PYQs | Questions 51–100 | Part 2 | #dsssb #tgt #computerscience",
+   "by": "MCQ Express",
+   "sec": 888,
+   "views": 621,
+   "date": "2026-08-07",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:J0OvDNmAWNw": {
+   "ok": true,
+   "title": "Complete Data Structures One Shot 4 Hours | Semester Exam Hindi",
+   "by": "5 Minutes Engineering",
+   "sec": 13317,
+   "views": 2076083,
+   "date": "2024-01-07",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:JCm1W8ru9K0": {
+   "ok": true,
+   "title": "DSSSB TGT CSE Detailed PYQ Discussion Part 1 | 2024 Shift 2 Paper",
+   "by": "Squirrel IITM",
+   "sec": 1489,
+   "views": 933,
+   "date": "2026-11-05",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:JKnMw3HPk48": {
+   "ok": true,
+   "title": "DBMS Theory & PYQ | Database Management System One Shot for Computer Instructor, KVS, BPSC Tre 4.0",
+   "by": "Sunil yadav sir Computech",
+   "sec": 23696,
+   "views": 121494,
+   "date": "2026-07-30",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:JNvULvDKi0I": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Operating System MCQs | Chapter 1 ke questions karo",
+   "by": "AlgoLayer Classes",
+   "sec": 1703,
+   "views": 6906,
+   "date": "2026-06-24",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:JWFvDpfo-14": {
+   "ok": true,
+   "title": "DSSSB Part A Strategy 2026 | How I scored 80/100 | Reasoning, GK, Maths, English & Hindi",
+   "by": "Target Computer Exams",
+   "sec": 1246,
+   "views": 30641,
+   "date": "2026-06-19",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:JhGwFw3ne10": {
+   "ok": true,
+   "title": "CLASS 1 : 📚 Maths For All  DSSSB 2026 Exams  | 2026 में हुए सभी पेपरों का Solution #mathsbyjaisir",
+   "by": "MATHS BY JAI SIR",
+   "sec": 6175,
+   "views": 12987,
+   "date": "2026-05-25",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:KaHwJ-1Txt8": {
+   "ok": true,
+   "title": "KVS-NVS 2025 Computer Marathon | KVS Tier 1 Computer Literacy Class | KVS Complete Computer Marathon",
+   "by": "Teaching Exams TWA",
+   "sec": 24460,
+   "views": 543824,
+   "date": "2025-12-21",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:KlwNyagHWuk": {
+   "ok": true,
+   "title": "Operating System OS in 100 Minutes | Complete Placement Revision | One-Shot by Sanchit Sir",
+   "by": "KnowledgeGATE by Sanchit Sir",
+   "sec": 5911,
+   "views": 276758,
+   "date": "2025-07-18",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:L0iHWgWLADk": {
+   "ok": true,
+   "title": "Java Programming MCQs with Explanation | DSSSB TGT Computer Science 2026",
+   "by": "Rojgar Ki Talash",
+   "sec": 3477,
+   "views": 857,
+   "date": "2026-07-08",
+   "asr": [
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:L33hYb5adjM": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science PYQ 🔥 Physics & Optics के ऐसे Questions FREE में कहीं नहीं मिलेंगे!",
+   "by": "Abhi EduTech",
+   "sec": 1799,
+   "views": 1559,
+   "date": "2026-11-14",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:LJAISiOgVQ4": {
+   "ok": true,
+   "title": "Journal entry to Balance Sheet  | एक घंटे में  सीखें  Full Accounting from Start to End",
+   "by": "Accounts Funda",
+   "sec": 3876,
+   "views": 2626845,
+   "date": "2023-10-22",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:LQOWZqNCKJo": {
+   "ok": true,
+   "title": "Numerical Methods Complete🔥|BBA|BCA|B.COM|B.TECH|Maths|Dream Maths",
+   "by": "Dream Maths",
+   "sec": 17227,
+   "views": 212874,
+   "date": "2025-11-23",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:LoSAh2WXi7o": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Computer Organization & Architecture MCQs | SET 4",
+   "by": "Rojgar Ki Talash",
+   "sec": 3495,
+   "views": 448,
+   "date": "2026-10-12",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:LuSkTGBIsOs": {
+   "ok": true,
+   "title": "DSSSB 2026 Hindi Marathon 🔥 सम्पूर्ण हिंदी One Shot General Paper PRT TGT PGT | CTET STET All Exams",
+   "by": "Gautam Classes Official",
+   "sec": 9658,
+   "views": 23267,
+   "date": "2026-08-09",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:M2jdZXahwQg": {
+   "ok": true,
+   "title": "✨ DSSSB - Arithmetical & Numerical Ability Revision Class - 3 | DSSSB 2026 | LIVE | ⏰ 04:00 PM",
+   "by": "KnowledgeGATE by Sanchit Sir",
+   "sec": 1869,
+   "views": 3265,
+   "date": "2026-11-10",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:M2kBAPnr51U": {
+   "ok": true,
+   "title": "UGC NET Computer Science One shot - Computer Graphics Revision | UGC NET Puneet Kaur PW",
+   "by": "PW UGC NET",
+   "sec": 4738,
+   "views": 22746,
+   "date": "2024-05-21",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:M9KwNmYq104": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science Day 1 | 10 Days Special Session 🔥 | Complete Revision + PYQ  MCQ |",
+   "by": "LSN Computer",
+   "sec": 7585,
+   "views": 12509,
+   "date": "2026-11-17",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:MSTqBa3rvJM": {
+   "ok": true,
+   "title": "Digital Electronics One Shot | Complete One Shot for DSSSB TGT Computer Science 2026, UGC NET, GATE",
+   "by": "codingdidi hindi",
+   "sec": 3713,
+   "views": 2359,
+   "date": "2026-11-11",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:MWW2Ft5e9Tw": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Complete Revision | Day 6",
+   "by": "Adda247 TGT PGT",
+   "sec": 3019,
+   "views": 5758,
+   "date": "2026-11-16",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:MdG0Vw9f1A4": {
+   "ok": true,
+   "title": "Complete DS Data Structure in one shot | Semester Exam | Hindi",
+   "by": "KnowledgeGATE by Sanchit Sir",
+   "sec": 25769,
+   "views": 3102167,
+   "date": "2023-11-03",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:MpgPJqaSKoo": {
+   "ok": true,
+   "title": "DSSSB 2026 MATHS | DSSSB - MOST IMPORTANT PYQ'S🔥| Maths Class by DurgeshSir |",
+   "by": "Adhyayan Mantra (अध्ययन मंत्र )",
+   "sec": 5001,
+   "views": 19782,
+   "date": "2026-11-02",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:MxjJqq3B6JU": {
+   "ok": true,
+   "title": "Computer Number System | Binary/ Decimal/ Octal/ Hexadecimal | All Conversion in One Shot | CTA",
+   "by": "Computer Tech Academy",
+   "sec": 1873,
+   "views": 1288380,
+   "date": "2023-10-28",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:MyPx7y2LQKA": {
+   "ok": true,
+   "title": "Mean Mode Median One Shot|Statistics|Business Statistics|BBA|BCA|B.COM|B.TECH|DreamMaths",
+   "by": "Dream Maths",
+   "sec": 5707,
+   "views": 2090617,
+   "date": "2024-04-25",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:NUM-RUUDtRw": {
+   "ok": true,
+   "title": "✨ DSSSB - General Awareness Revision Class - 1 | DSSSB 2026 | LIVE | ⏰ 03:15 PM",
+   "by": "KnowledgeGATE by Sanchit Sir",
+   "sec": 3856,
+   "views": 7053,
+   "date": "2026-11-11",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:NYzmtC7ivP8": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science |Computer Network Ke Sare Questions Ek Hi Video Mein Karen | PYQ Marathon",
+   "by": "Abhi EduTech",
+   "sec": 2386,
+   "views": 1044,
+   "date": "2026-10-27",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:Nb_UvwGd5Xg": {
+   "ok": true,
+   "title": "Principles of management | Business Studies | Chapter 2 | Class 12 | All concepts One Shot 🔥🔥",
+   "by": "Rajat Arora",
+   "sec": 4614,
+   "views": 339696,
+   "date": "2026-07-13",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:NlLM3sVF8wY": {
+   "ok": true,
+   "title": "Complete Software Engineering in one shot | Semester Exam | Hindi",
+   "by": "KnowledgeGATE by Sanchit Sir",
+   "sec": 21474,
+   "views": 1965651,
+   "date": "2023-12-17",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:OBGS4We9Ybw": {
+   "ok": true,
+   "title": "120 RULES OF GRAMMAR | पूरी GRAMMAR अब ​मुट्ठी में | सारे RULES एक ही VIDEO में | Nimisha Bansal",
+   "by": "NIMISHA BANSAL",
+   "sec": 41398,
+   "views": 25943012,
+   "date": "2021-07-22",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:OGZkdQXdbaM": {
+   "ok": true,
+   "title": "Current Affairs 2026 | Jan to Sep Current Affairs, Current Affairs Marathon Fo All Competative Exams",
+   "by": "Rojgar with Ankit",
+   "sec": 34310,
+   "views": 1151164,
+   "date": "2026-10-25",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:OaNmgPXsBi8": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Computer Organization & Architecture | 30 MCQs | Set-2",
+   "by": "Rojgar Ki Talash",
+   "sec": 3045,
+   "views": 855,
+   "date": "2026-10-08",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:P2HT9T-XXdI": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | C++ Programming Most Expected MCQs | Advanced Level",
+   "by": "Rojgar Ki Talash",
+   "sec": 4830,
+   "views": 609,
+   "date": "2026-07-31",
+   "asr": [
+    "bn",
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:PEE0rxYKDmw": {
+   "ok": true,
+   "title": "🚨 DSSSB 2026 Complete General Paper english marathon | 6 hours Mega Marathon | All topic One Shot",
+   "by": "Gautam Classes Official",
+   "sec": 16313,
+   "views": 46538,
+   "date": "2026-09-04",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:P_iwMa4P_SI": {
+   "ok": true,
+   "title": "DSSSB 2026 हिंदी मैराथन | फरवरी 2026 में हुए सभी पेपर का solution | #dsssb #dsssbhindi",
+   "by": "Gautam Classes Official",
+   "sec": 5899,
+   "views": 7573,
+   "date": "2026-03-08",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:Psj3KyrYNSs": {
+   "ok": true,
+   "title": "Java Programming MCQs with Explanation | DSSSB TGT Computer Science 2026",
+   "by": "Rojgar Ki Talash",
+   "sec": 2341,
+   "views": 254,
+   "date": "2026-07-09",
+   "asr": [
+    "bn",
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:Px7qBOJT1IY": {
+   "ok": true,
+   "title": "STET 2026 | BPSC TRE-4.0 | DSSSB TGT | Computer Science | Imp 100 MCQs | #stet2026 #bpsctre4 #dsssb",
+   "by": "Manjeet Rai - Computer Science",
+   "sec": 9775,
+   "views": 23052,
+   "date": "2026-10-18",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:Q-BKM8IDH_A": {
+   "ok": true,
+   "title": "Lec-5: DSSSB Previous Year Digital Questions with Imp points | DSSSB TGT & PGT Computer Science",
+   "by": "Gate Smashers",
+   "sec": 788,
+   "views": 8016,
+   "date": "2020-05-20",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:Q34iXPwYDJs": {
+   "ok": true,
+   "title": "✨ DSSSB - General Awareness Revision Class - 2 | DSSSB 2026 | LIVE | ⏰ 05:30 PM",
+   "by": "KnowledgeGATE by Sanchit Sir",
+   "sec": 3915,
+   "views": 4429,
+   "date": "2026-11-12",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:QRblOWCxDdg": {
+   "ok": true,
+   "title": "Class 12th Maths | Matrices Super One Shot with Competency Based Questions by Ushank Sir",
+   "by": "Science and Fun Education",
+   "sec": 9981,
+   "views": 961441,
+   "date": "2025-05-29",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:QaO7UBr5VEE": {
+   "ok": true,
+   "title": "DSSSB EXAM PATTERN DECODED  Complete GK + Current Affairs One Shot | 30+/40 Score Target | All Exams",
+   "by": "KV - Your Mentor",
+   "sec": 8848,
+   "views": 21358,
+   "date": "2026-11-08",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:QrFlM4czYnk": {
+   "ok": true,
+   "title": "Complete HTML, CSS, XML, Java Script in One Shot By Sunil Saini Sir | Computer Instructor 2026",
+   "by": "Sunil yadav sir Computech",
+   "sec": 14870,
+   "views": 35214,
+   "date": "2026-08-12",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:QsA6z4mpmxs": {
+   "ok": true,
+   "title": "CTET 2022 - National Education Policy 2020 (NEP) with Questions by Himanshi Singh | Let's LEARN",
+   "by": "Let's LEARN",
+   "sec": 5106,
+   "views": 2436785,
+   "date": "2022-08-16",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:R8HwWbJYBQ0": {
+   "ok": true,
+   "title": "DSSSB 2026 Teaching Methodology  महा MARATHON New Syllabus by Sachin Choudhary Live 8pm",
+   "by": "SACHIN ACADEMY",
+   "sec": 11685,
+   "views": 193295,
+   "date": "2026-02-13",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:R8k6doL6OcM": {
+   "ok": true,
+   "title": "DSSSB 2025 Maths Marathon | DSSSB PRT TGT PGT Maths Marathon By Gyanendra Sir",
+   "by": "Teaching Exams TWA",
+   "sec": 14700,
+   "views": 84753,
+   "date": "2026-01-17",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:RcRyzix_V98": {
+   "ok": true,
+   "title": "DSSSB TGT/PGT Database (RDBMS) Questions and Imp Topics | Computer Science | Must Watch",
+   "by": "Gate Smashers",
+   "sec": 677,
+   "views": 20392,
+   "date": "2020-02-27",
+   "asr": [
+    "en"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:S-RoBNfiBnQ": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science | MS Office & Basic IT PYQs with Detailed Explanations | Exam 2026",
+   "by": "Abhi EduTech",
+   "sec": 1780,
+   "views": 408,
+   "date": "2026-11-05",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:S4gmYWZFRa8": {
+   "ok": true,
+   "title": "Teaching Methodology for DSSSB TGT CS | Pedagogy Revision 2026",
+   "by": "codingdidi hindi",
+   "sec": 3962,
+   "views": 2194,
+   "date": "2026-11-18",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:SRJ1B8XOP4Y": {
+   "ok": true,
+   "title": "Probability Class 12 RAPID REVISION | 12th Maths Chapter-13 One Shot | Kuldeep Sir | CBSE 2026-27",
+   "by": "Next Toppers - 12th Science",
+   "sec": 1262,
+   "views": 260197,
+   "date": "2026-03-01",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:ShFIeuhjy50": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science | Computer Networks PYQs | 40+ Questions | Part 2 | Rapid Revision#dsssb",
+   "by": "MCQ Express",
+   "sec": 624,
+   "views": 388,
+   "date": "2026-08-11",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:SiWJhTToyFk": {
+   "ok": true,
+   "title": "DSSSB TGT CS Official Paper 2025 🔥 Part 2 | 12 Sept Shift 2 | Real PYQs + Full Paper Solution",
+   "by": "MCQ Express",
+   "sec": 2814,
+   "views": 1632,
+   "date": "2026-10-26",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:SuLiu5AK9Ps": {
+   "ok": true,
+   "title": "C# Tutorial In Hindi",
+   "by": "CodeWithHarry",
+   "sec": 9202,
+   "views": 2881947,
+   "date": "2020-06-05",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:T0iDdBjYFHw": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science Day 3 | 10 Days Special Session 🔥 | Complete Revision + PYQ  MCQ |",
+   "by": "LSN Computer",
+   "sec": 7192,
+   "views": 2127,
+   "date": "2026-11-18",
+   "asr": [],
+   "passed": "2026-11-20"
+  },
+  "v:T3Iwkue-cR8": {
+   "ok": true,
+   "title": "📚 **DSSSB TGT Computer Science 2026 | Software Engineering – Software Planning | 25 Important MCQs**",
+   "by": "Rojgar Ki Talash",
+   "sec": 2440,
+   "views": 410,
+   "date": "2026-10-27",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:TDKQTtD_yZc": {
+   "ok": true,
+   "title": "DSSSB TGT CS 2026 🔥Software Engineering PYQs | All Previous Year Questions with Complete Explanation",
+   "by": "Abhi EduTech",
+   "sec": 1880,
+   "views": 850,
+   "date": "2026-11-05",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:TkY_E0h5qyQ": {
+   "ok": true,
+   "title": "DSSSB 2025 & ALL EXAM COMPLETE GK/GS  मैराथन 2011 से 2024 तक के सभी PYQS",
+   "by": "Gautam Classes Official",
+   "sec": 28247,
+   "views": 105976,
+   "date": "2025-03-26",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:U2PoWVBcOBQ": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science Previous Year Question Paper | Part 3 | By Vivek Kumar Pandey 🔥",
+   "by": "Adda247 TGT PGT",
+   "sec": 1488,
+   "views": 8496,
+   "date": "2026-06-10",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:UjCF97FBu-g": {
+   "ok": true,
+   "title": "BPSC TRE-4.0 | DSSSB TGT | STET-2026 | Computer Science | OOPS Core Concept+MCQs | #bpsctre4 #stet",
+   "by": "Manjeet Rai - Computer Science",
+   "sec": 4763,
+   "views": 7454,
+   "date": "2026-10-14",
+   "asr": [
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:UrsmFxEIp5k": {
+   "ok": true,
+   "title": "Python Tutorial For Beginners in Hindi | Complete Python Course 🔥",
+   "by": "CodeWithHarry",
+   "sec": 39234,
+   "views": 26315230,
+   "date": "2024-06-15",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:V4pihmEGKak": {
+   "ok": true,
+   "title": "🔥 DBMS DSSSB TGT Computer Science  PYQ | 50 Previous Year MCQs in 10 Minutes | Part 1 Rapid Revision",
+   "by": "MCQ Express",
+   "sec": 549,
+   "views": 3610,
+   "date": "2026-08-03",
+   "asr": [],
+   "passed": "2026-11-20"
+  },
+  "v:VlPiVmYuoqw": {
+   "ok": true,
+   "title": "JavaScript Tutorial (2024) for Beginners to Pro (with Notes, Projects & Practice Questions)",
+   "by": "Apna College",
+   "sec": 42433,
+   "views": 7142070,
+   "date": "2023-12-21",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:VmH-qSDsDMA": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science | Database Management For DSSSB | DSSSB Computer Science By Lalit Sir #6",
+   "by": "Teaching Wallah",
+   "sec": 6676,
+   "views": 1389,
+   "date": "2026-07-01",
+   "asr": [
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:WSJ-o_4ZPEE": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science | Software Engineering PYQs 🔥 | Previous Year Questions",
+   "by": "MCQ Express",
+   "sec": 1319,
+   "views": 2139,
+   "date": "2026-10-23",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:WVt8fZ4M73A": {
+   "ok": true,
+   "title": "Full Accountancy Theory  | One Shot | Class 11 | Must watch",
+   "by": "Rajat Arora",
+   "sec": 9755,
+   "views": 621570,
+   "date": "2024-02-17",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:WanFBam_lkU": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Data Structures & Algorithms Previous Year Questions | Part 2",
+   "by": "AlgoLayer Classes",
+   "sec": 4682,
+   "views": 13024,
+   "date": "2026-10-09",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:WeGXjmUTgcA": {
+   "ok": true,
+   "title": "DSSSB Teaching Methodology & Pedagogy PYQ |TGT Computer Science| Previous Year Questions",
+   "by": "Shivani Chaudhary",
+   "sec": 1964,
+   "views": 1259,
+   "date": "2026-10-29",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:WeSgdoaKEBo": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science | Python PYQs | Previous Year Questions & MCQs",
+   "by": "MCQ Express",
+   "sec": 559,
+   "views": 1764,
+   "date": "2026-10-10",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:WhpNSco-Ics": {
+   "ok": true,
+   "title": "DBMS + SQL in 50 Minutes | Complete One Shot for DSSSB TGT Computer Science 2026",
+   "by": "codingdidi hindi",
+   "sec": 3486,
+   "views": 1190,
+   "date": "2026-11-05",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:Wnk_pArBylM": {
+   "ok": true,
+   "title": "Complete Software Engineering in One Shot 4 Hours | Semester Exam | Hindi",
+   "by": "5 Minutes Engineering",
+   "sec": 14170,
+   "views": 640752,
+   "date": "2024-03-09",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:WzVAiLZFlYw": {
+   "ok": true,
+   "title": "UP TGT Computer 2026 | सूचना और संचार प्रौद्योगिकी | TGT Computer Marathon |Content + MCQs| Ravi Sir",
+   "by": "Teaching Exams TWA",
+   "sec": 19455,
+   "views": 128568,
+   "date": "2026-11-05",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:XWP3G76bqGs": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 🔥 Operating System & Linux PYQs | Most Important Questions",
+   "by": "Abhi EduTech",
+   "sec": 2503,
+   "views": 1149,
+   "date": "2026-10-31",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:Xy67j-KZytY": {
+   "ok": true,
+   "title": "LASER | FUNDAMENTALS OF PHOTONICS | ENGINEERING PHYSICS |ONE SHOT|ALL UNIVERSITYPRADEEP GIRI SIR",
+   "by": "Pradeep Giri Academy",
+   "sec": 1856,
+   "views": 876126,
+   "date": "2024-12-01",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:Y8HpPNV7_Lg": {
+   "ok": true,
+   "title": "DSSSB 2026 General Paper Section A Hindi PYQs 2020 to 2026 Part 1",
+   "by": "Adda247 Teaching Exams",
+   "sec": 2227,
+   "views": 7968,
+   "date": "2026-07-06",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:YGWiJ3xcxCA": {
+   "ok": true,
+   "title": "Semiconductor Class 12 One Shot 🔥 | NCERT  + Derivations + PYQ | Physics Chapter 14",
+   "by": "NCERT Wallah",
+   "sec": 4095,
+   "views": 1701560,
+   "date": "2025-12-20",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:YLVcyD7yEgA": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science|Maths, Statistics & Numerical Methods All PYQs Ek Hi Video Mein📌📌📌📌",
+   "by": "Abhi EduTech",
+   "sec": 1958,
+   "views": 6910,
+   "date": "2026-11-12",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:YLd2Kbe2TPs": {
+   "ok": true,
+   "title": "Basic of Accounting Terms | Complete Rapid Revision | Class 11 Accounts",
+   "by": "Next Toppers - 11th Commerce",
+   "sec": 1657,
+   "views": 121079,
+   "date": "2026-09-18",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:YN4kZOnhePE": {
+   "ok": true,
+   "title": "Introduction to Chi-Square Test|Population Variance |Statistics|BBA|BCA|B.COM|B.TECH|Dream Maths",
+   "by": "Dream Maths",
+   "sec": 1678,
+   "views": 194720,
+   "date": "2025-02-26",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:YRTe5VFkPqc": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Computer Networks Previous Year Questions | codingdidi",
+   "by": "codingdidi hindi",
+   "sec": 1832,
+   "views": 724,
+   "date": "2026-10-20",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:YRnjGeQbsHQ": {
+   "ok": true,
+   "title": "Complete DBMS Data Base Management System in one shot | Semester Exam | Hindi",
+   "by": "KnowledgeGATE by Sanchit Sir",
+   "sec": 20010,
+   "views": 4238028,
+   "date": "2023-09-15",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:Yq1wLSIBbzg": {
+   "ok": true,
+   "title": "Lec-4:DSSSB Previous Year Digital & Number System Question Explained | ये Question बहुत  Help करेंगे",
+   "by": "Gate Smashers",
+   "sec": 923,
+   "views": 7405,
+   "date": "2020-05-04",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:ZEOIVgkD28o": {
+   "ok": true,
+   "title": "BPSC TRE-4.0 | DSSSB TGT | STET 2026 | Computer Science | Java Concept + MCQs | #bpsctre4 #stet2026",
+   "by": "Manjeet Rai - Computer Science",
+   "sec": 6516,
+   "views": 6164,
+   "date": "2026-10-15",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:ZRO2XHLVY1I": {
+   "ok": true,
+   "title": "Algorithms One Shot for DSSSB TGT CS | Complete Revision (2026)",
+   "by": "codingdidi hindi",
+   "sec": 2080,
+   "views": 681,
+   "date": "2026-11-17",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:_psnvc2Xx_Y": {
+   "ok": true,
+   "title": "Web Technology Marathon Class | DSSSB TGT & BPSC TRE 4.0 Computer Science | HTML, CSS, JavaScript",
+   "by": "AlgoLayer Classes",
+   "sec": 5737,
+   "views": 15114,
+   "date": "2026-11-09",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:a0LlXlgJAyI": {
+   "ok": true,
+   "title": "Operating System in 50 Minutes | Complete One Shot for DSSSB TGT Computer Science 2026",
+   "by": "codingdidi hindi",
+   "sec": 3167,
+   "views": 1187,
+   "date": "2026-11-07",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:aLI6EjOUYs8": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Operating System Previous Year Questions | Exam Level MCQ | Part 3",
+   "by": "AlgoLayer Classes",
+   "sec": 2707,
+   "views": 7034,
+   "date": "2026-09-13",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:aTf97BXGlH0": {
+   "ok": true,
+   "title": "DSSSB TGT CS 2026 🚨 Business + Economics + Accounting के PYQ",
+   "by": "Abhi EduTech",
+   "sec": 2146,
+   "views": 1066,
+   "date": "2026-11-09",
+   "asr": [
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:aUWvkU9R9uk": {
+   "ok": true,
+   "title": "CTET 2026 - CDP Complete Marathon by Himanshi Singh",
+   "by": "Let's LEARN",
+   "sec": 23095,
+   "views": 10831510,
+   "date": "2024-01-13",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:agaLaSafbwc": {
+   "ok": true,
+   "title": "Computer Fundamental Full Course for Beginners in Just 1 Hour | Basics of Computer in One Shot",
+   "by": "Computer Tech Academy",
+   "sec": 4506,
+   "views": 2726836,
+   "date": "2024-11-15",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:aquOhq-9J-w": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 🔥 | Data Structure & Algorithm | Class 2 | Important MCQs & Concepts",
+   "by": "Toppers Prime Channel",
+   "sec": 9126,
+   "views": 2526,
+   "date": "2026-11-18",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:axrl_IfyfYk": {
+   "ok": true,
+   "title": "DSSSB TGT CS Previous Year Paper 2023 | 24 June Shift 3 | Part 2 | Complete Paper Solution",
+   "by": "MCQ Express",
+   "sec": 2634,
+   "views": 843,
+   "date": "2026-11-02",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:bCmwW7J9UeQ": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Digital Electronics Previous Year Questions |Exam Level MCQ|Part 2",
+   "by": "AlgoLayer Classes",
+   "sec": 3025,
+   "views": 7270,
+   "date": "2026-10-20",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:bSrm9RXwBaI": {
+   "ok": true,
+   "title": "Java OOPs in One Shot | Object Oriented Programming | Java Language | Placement Course",
+   "by": "Apna College",
+   "sec": 3986,
+   "views": 7448351,
+   "date": "2021-11-03",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:bd0ng9zV_gA": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026: 5-Point Checklist | Last 15 Days Strategy",
+   "by": "KnowledgeGATE by Sanchit Sir",
+   "sec": 897,
+   "views": 11184,
+   "date": "2026-11-12",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:bfESq6Vc9U8": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 🔥 Digital Logic के सभी PYQs | Number System Tricks & Solutions",
+   "by": "Abhi EduTech",
+   "sec": 2754,
+   "views": 525,
+   "date": "2026-11-02",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:cFgFZ2rtc50": {
+   "ok": true,
+   "title": "🔥 50 में 45 करके दिखाओ! | DSSSB TGT CS Computer Networking PYQ | 50 Rapid Fire MCQs Challenge🎇🎇🎆",
+   "by": "Abhi EduTech",
+   "sec": 1968,
+   "views": 1364,
+   "date": "2026-11-18",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:cksmNKf5-Zg": {
+   "ok": true,
+   "title": "DSSSB 2026 🔥 6 Months Current Affairs | January to July 2026 | Top 100+ Questions | Marathon Class",
+   "by": "Gautam Classes Official",
+   "sec": 5915,
+   "views": 17500,
+   "date": "2026-09-15",
+   "asr": [
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:do5CSl0jn7g": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Digital Electronics Previous Year Questions |Exam Level MCQ|Part 1",
+   "by": "AlgoLayer Classes",
+   "sec": 3925,
+   "views": 8876,
+   "date": "2026-10-17",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:e-6BpJWGRF8": {
+   "ok": true,
+   "title": "🔥 Data Structure PYQ Marathon 2026 | DSSSB TGT/PGT CS, UPPCO, Bihar TRE, HTET PGT CS | LSN Computer",
+   "by": "LSN Computer",
+   "sec": 4430,
+   "views": 5822,
+   "date": "2026-10-27",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:e1up_VGQU3M": {
+   "ok": true,
+   "title": "🔥 .NET Framework Top MCQs | DSSSB TGT Computer Science 2026",
+   "by": "Rojgar Ki Talash",
+   "sec": 3363,
+   "views": 200,
+   "date": "2026-07-15",
+   "asr": [
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:e3LR0k9U0Zg": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Computer Organization & Architecture | SET 3 | Tricky MCQs",
+   "by": "Rojgar Ki Talash",
+   "sec": 3430,
+   "views": 438,
+   "date": "2026-10-09",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:eHlS5lrYzGo": {
+   "ok": true,
+   "title": "DSSSB TGT CS PYQs 🔥 | C, C++ & Java Coding Questions Part 3 | Previous Year Questions #dsssb",
+   "by": "MCQ Express",
+   "sec": 3336,
+   "views": 11399,
+   "date": "2026-10-13",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:eweb2JrJgXk": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Computer Networks Previous Year Questions | Exam Level MCQ| Part 1",
+   "by": "AlgoLayer Classes",
+   "sec": 4482,
+   "views": 34302,
+   "date": "2026-09-25",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:eyCojd4s3-M": {
+   "ok": true,
+   "title": "Data Structure One Shot for DSSSB TGT CS | 10 Days Left",
+   "by": "codingdidi hindi",
+   "sec": 6133,
+   "views": 970,
+   "date": "2026-11-16",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:f6-YllZOxw4": {
+   "ok": true,
+   "title": "E-Commerce & MIS Previous Year Questions🚨🚨🚨DSSSB TGT Computer Science |",
+   "by": "Abhi EduTech",
+   "sec": 2490,
+   "views": 678,
+   "date": "2026-10-28",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:fM_pnPC1qRY": {
+   "ok": true,
+   "title": "DSSSB Ke Teaching Aptitude & Pedagogy 🚨🚨| 10/10 Score Series (Part 1) | सारे सवाल एक ही Video में!👍👍",
+   "by": "Abhi EduTech",
+   "sec": 849,
+   "views": 541,
+   "date": "2026-10-08",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:feZAUB1yrWE": {
+   "ok": true,
+   "title": "DSSSB TGT CS Digital Electronics PYQs Part 2 | Questions 51–100 | High Scoring Topic 🔥",
+   "by": "MCQ Express",
+   "sec": 1895,
+   "views": 1981,
+   "date": "2026-10-17",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:fhymaOucX2Q": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Day 4 Complete Revision | BPSC TRE 4.0",
+   "by": "Adda247 TGT PGT",
+   "sec": 2897,
+   "views": 7913,
+   "date": "2026-11-12",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:fzqAMRG-jhk": {
+   "ok": true,
+   "title": "Delhi GK For DSSSB MTS & DSSSB Court Attendant & DSSSB IT Assistant Grade A 2026 | DSSSB Delhi GK GS",
+   "by": "Selection Village",
+   "sec": 2854,
+   "views": 11854,
+   "date": "2026-07-08",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:h7NbwF49ZjM": {
+   "ok": true,
+   "title": "DSSSB GK GS Marathon 2026 | DSSSB GK GS Top 100 Questions | GK GS By Somya Mam",
+   "by": "Adda247 SSC Exams",
+   "sec": 5371,
+   "views": 109987,
+   "date": "2026-06-20",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:hc9mP-x-xNc": {
+   "ok": true,
+   "title": "Complete DSA in One Shot | Computer Science Marathon | BPSC TRE 4.0 & DSSSB",
+   "by": "Adda247 TGT PGT",
+   "sec": 8136,
+   "views": 17210,
+   "date": "2026-06-21",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:hcNDHI-bVwM": {
+   "ok": true,
+   "title": "Complete Java in One Shot (Part 1) 🔥 | DSSSB TGT Computer Science 2026",
+   "by": "Prep With Pro",
+   "sec": 9430,
+   "views": 12659,
+   "date": "2026-07-30",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:hk3lNL8qDww": {
+   "ok": true,
+   "title": "DSSSB TGT CS Digital Electronics PYQs Part 3 🔥 | Hard Questions | Previous Year Questions",
+   "by": "MCQ Express",
+   "sec": 4814,
+   "views": 1580,
+   "date": "2026-10-20",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:hlGoQC332VM": {
+   "ok": true,
+   "title": "SQL - Complete Course in 3 Hours | SQL One Shot using MySQL",
+   "by": "Apna College",
+   "sec": 11774,
+   "views": 22660525,
+   "date": "2023-08-18",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:hqLLva-xdg0": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science Day 2 | 10 Days Special Session 🔥 | Complete Revision + PYQ  MCQ |",
+   "by": "LSN Computer",
+   "sec": 5666,
+   "views": 4551,
+   "date": "2026-11-18",
+   "asr": [
+    "bn",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:iN9xnuMsmhs": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science | Emerging Trends For DSSSB | DSSSB Computer Science By Lalit Sir #7",
+   "by": "Teaching Wallah",
+   "sec": 6503,
+   "views": 2451,
+   "date": "2026-07-02",
+   "asr": [
+    "bn",
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:irqbmMNs2Bo": {
+   "ok": true,
+   "title": "C Language Tutorial for Beginners (with Notes & Practice Questions)",
+   "by": "Apna College",
+   "sec": 37926,
+   "views": 59385662,
+   "date": "2022-03-06",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:iuCY4o3v_88": {
+   "ok": true,
+   "title": "DSSSB TGT CS 2026 🔥 TOP 10 Most Important Subjects & Topics | Only 30 Days Left! 🚨",
+   "by": "MCQ Express",
+   "sec": 1613,
+   "views": 4531,
+   "date": "2026-10-27",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:j5vUv9Yr-m0": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Computer Networks Previous Year Questions |Exam Level MCQ | Part 2",
+   "by": "AlgoLayer Classes",
+   "sec": 3818,
+   "views": 9861,
+   "date": "2026-09-28",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:j64ZdHkePD4": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science PYQ Actual Paper | 2021",
+   "by": "BinaryBits by Harshit",
+   "sec": 4366,
+   "views": 7925,
+   "date": "2026-11-03",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:jQh6tfoTVyw": {
+   "ok": true,
+   "title": "DBMS & SQL Unique PYQs |🚨🚨🚨DSSSB TGT Computer Science📌📌 Must Watch Before Exam! 🔥",
+   "by": "Abhi EduTech",
+   "sec": 2076,
+   "views": 990,
+   "date": "2026-10-30",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:jYjfUAbxHvo": {
+   "ok": true,
+   "title": "DSSSB TGT/PGT Digital Electronics and Computer Architecture Imp Topics and Tips | DSSSB Computer Sci",
+   "by": "Gate Smashers",
+   "sec": 564,
+   "views": 13596,
+   "date": "2020-03-11",
+   "asr": [],
+   "passed": "2026-11-20"
+  },
+  "v:kQSIRuaeAiM": {
+   "ok": true,
+   "title": "संपूर्ण हिंदी व्याकरण एक ही वीडियो में | Hindi Grammer | Hindi Vyakaran Full Course | Shinu Singh",
+   "by": "Utkrisht (उत्कृष्ट) Classes",
+   "sec": 6934,
+   "views": 556024,
+   "date": "2024-04-14",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:kQuP3M7rbMk": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science PYQ 2023 | 24th June 2023  | Complete Paper Solution  | Paper 2",
+   "by": "The Career Sarthi",
+   "sec": 1816,
+   "views": 157,
+   "date": "2026-06-27",
+   "asr": [
+    "bn",
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:l32UR9DcjLg": {
+   "ok": true,
+   "title": "50 Linux Commands Every Developer Must Know 🔥",
+   "by": "CodeWithHarry",
+   "sec": 2432,
+   "views": 492367,
+   "date": "2023-06-27",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:lrX2ny1FTcg": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science PYQ 🔥 Business, Economics & Accounting | Part 2 |",
+   "by": "Abhi EduTech",
+   "sec": 1981,
+   "views": 639,
+   "date": "2026-11-09",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:mMbXcNIxX_8": {
+   "ok": true,
+   "title": "DSSSB Computer Science Revision | Operating System Imp concepts | 35 days left 2026",
+   "by": "codingdidi hindi",
+   "sec": 605,
+   "views": 263,
+   "date": "2026-10-21",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:mTX9oEsrz2E": {
+   "ok": true,
+   "title": "Matrices Class 12 Maths RAPID REVISION | 12th Maths Chapter-3 One Shot | Kuldeep Sir🔥",
+   "by": "Next Toppers - 12th Science",
+   "sec": 1197,
+   "views": 668471,
+   "date": "2026-01-17",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:mlIUKyZIUUU": {
+   "ok": true,
+   "title": "OOPs Tutorial in One Shot | Object Oriented Programming | in C++ Language | for Placement Interviews",
+   "by": "Apna College",
+   "sec": 7462,
+   "views": 5307426,
+   "date": "2024-06-14",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:nD3TyfZploU": {
+   "ok": true,
+   "title": "Laser | Optical Fibre | Semiconductor | Applied Physics | ONE SHOT | Pradeep Giri Sir",
+   "by": "Pradeep Giri Academy",
+   "sec": 3593,
+   "views": 79890,
+   "date": "2025-12-22",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:nKB4OMmLxZ4": {
+   "ok": true,
+   "title": "Quick Revision of PHP |  Important Questions of PHP #php",
+   "by": "Knowledge 24",
+   "sec": 1065,
+   "views": 252866,
+   "date": "2020-10-27",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:nrYr7lpwqqs": {
+   "ok": true,
+   "title": "संपूर्ण हिंदी व्याकरण | Complete hindi grammar ncert | एक मात्र वीडियो मे  | By DK Gupta",
+   "by": "DK gupta: Online Video For Govt. Exams",
+   "sec": 13190,
+   "views": 10189872,
+   "date": "2021-07-08",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:nt98qdLoh9Y": {
+   "ok": true,
+   "title": "🔥 .NET Framework Top MCQs | DSSSB TGT Computer Science 2026",
+   "by": "Rojgar Ki Talash",
+   "sec": 3573,
+   "views": 235,
+   "date": "2026-07-11",
+   "asr": [
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:nynSw3NrJP8": {
+   "ok": true,
+   "title": "DSSSB TGT DATA STRUCTURE PYQ | DSSSB TGT PGT | BPSC TRE 4.0 Computer Anudeshak | HTET PGT | UPPCO",
+   "by": "LSN Computer",
+   "sec": 4075,
+   "views": 4788,
+   "date": "2026-07-13",
+   "asr": [
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:oT8FyVjHqmg": {
+   "ok": true,
+   "title": "🔥 .NET Framework Top MCQs | DSSSB TGT Computer Science 2026",
+   "by": "Rojgar Ki Talash",
+   "sec": 3543,
+   "views": 190,
+   "date": "2026-07-14",
+   "asr": [
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:oi1ffu6lBXE": {
+   "ok": true,
+   "title": "Complete C++ in One Shot | Basics of C++ Language | C++ One Shot",
+   "by": "College Wallah",
+   "sec": 16180,
+   "views": 644882,
+   "date": "2023-02-25",
+   "asr": [],
+   "passed": "2026-11-20"
+  },
+  "v:ou5YYKDXk9Y": {
+   "ok": true,
+   "title": "(One Shot) Fundamentals of Multimedia | Text, Graphics, Sound, Video & Animation By Arvind",
+   "by": "Sarkar Study Waves Education",
+   "sec": 12546,
+   "views": 99665,
+   "date": "2022-06-09",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:pHNbm-4reIc": {
+   "ok": true,
+   "title": "Complete DE Digital Electronics in one shot | Semester Exam | Hindi",
+   "by": "KnowledgeGATE by Sanchit Sir",
+   "sec": 21443,
+   "views": 3504058,
+   "date": "2023-10-06",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:pIWGWtlxb88": {
+   "ok": true,
+   "title": "🔥 DSSSB TGT Computer Science COMPILER ALL PYQs | Previous Year Questions Explained in Easy Hindi |",
+   "by": "Abhi EduTech",
+   "sec": 1448,
+   "views": 606,
+   "date": "2026-11-17",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:pm3K2f_HnPM": {
+   "ok": true,
+   "title": "DSSSB TGT CSE Detailed PYQ Discussion Part 2 | 2023 Shift 1 Paper",
+   "by": "Squirrel IITM",
+   "sec": 2286,
+   "views": 2101,
+   "date": "2026-11-02",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:q3Z3Qa1UNBA": {
+   "ok": true,
+   "title": "Complete CN Computer Networks in one shot | Semester Exam | Hindi",
+   "by": "KnowledgeGATE by Sanchit Sir",
+   "sec": 22705,
+   "views": 3466529,
+   "date": "2023-09-29",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:qAFuzOy-rQo": {
+   "ok": true,
+   "title": "🔥 DSSSB TGT COMPUTER SCIENCE 2026 | WEB TECHNOLOGY & PHP(Part 2) PREVIOUS YEAR QUESTIONS (PYQs)",
+   "by": "Abhi EduTech",
+   "sec": 1002,
+   "views": 354,
+   "date": "2026-11-05",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:quE7PiQoesg": {
+   "ok": true,
+   "title": "Software Engineering One Shot marathon | UGC NET Computer Science by Aditi Mam",
+   "by": "Bits & Bytes by Aditi",
+   "sec": 7745,
+   "views": 16323,
+   "date": "2025-10-27",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:rKf4ba_bCOI": {
+   "ok": true,
+   "title": "🔥 DSSSB TGT CS 2025 Paper LIVE 🔴 | Full Paper Explanation in Hindi | Questions की Detailed Analysis",
+   "by": "LSN Computer",
+   "sec": 6440,
+   "views": 13702,
+   "date": "2026-11-02",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:r_WbbHEHdrY": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Recent ASO Paper Analysis | Part-A High Weightage Topics",
+   "by": "Target Computer Exams",
+   "sec": 1097,
+   "views": 19249,
+   "date": "2026-10-31",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:rwLijBAq3HM": {
+   "ok": true,
+   "title": "DSSSB TGT CSE Detailed PYQ Discussion Part 1 | 2023 Shift 1 Paper",
+   "by": "Squirrel IITM",
+   "sec": 1825,
+   "views": 7946,
+   "date": "2026-11-01",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:sZHw5DN1UIw": {
+   "ok": true,
+   "title": "**DSSSB TGT Computer Science 2026 | Software Engineering Introduction | 25 MCQs | Exam Preparation**",
+   "by": "Rojgar Ki Talash",
+   "sec": 3575,
+   "views": 465,
+   "date": "2026-10-26",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:smf1HscHYkU": {
+   "ok": true,
+   "title": "BPSC TRE-4.0 | DSSSB TGT | STET 2026 | Computer Science | Java Concept + MCQs | #bpsctre4 #stet2026",
+   "by": "Manjeet Rai - Computer Science",
+   "sec": 7030,
+   "views": 3664,
+   "date": "2026-10-17",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:t5SN7ulOxs8": {
+   "ok": true,
+   "title": ".NET framework | .NET Architecture | Hindi |  Overview | Common Language Runtime |",
+   "by": "CSE Simplified (Sagu Amit)",
+   "sec": 1426,
+   "views": 217110,
+   "date": "2021-10-07",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:tDwVD2OiBAE": {
+   "ok": true,
+   "title": "DSSSB TGT CS  Business Economics Marathon Class",
+   "by": "S P Sharma Classes - Institute of Teaching & Tech",
+   "sec": 6090,
+   "views": 1797,
+   "date": "2025-09-08",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:tacrm8J4ADI": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science | Internet Technology, Web Design and Web Technology | by Lalit Sir #2",
+   "by": "Teaching Wallah",
+   "sec": 6656,
+   "views": 6950,
+   "date": "2026-08-18",
+   "asr": [
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:tmxJcadkHSg": {
+   "ok": true,
+   "title": "DSSSB General Paper English Previous Year Question Paper | Part 1 | By Nidhi Arora 🔥",
+   "by": "Adda247 Teaching Exams",
+   "sec": 2165,
+   "views": 9941,
+   "date": "2026-06-09",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:toZsEbnHLkw": {
+   "ok": true,
+   "title": "C/C++ Programming Marathon Class | DSSSB TGT & BPSC TRE 4.0 Computer Science",
+   "by": "AlgoLayer Classes",
+   "sec": 4541,
+   "views": 9338,
+   "date": "2026-11-07",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:toeWeQjhMeI": {
+   "ok": true,
+   "title": "DSSSB 2026 | Static GK PYQ 🔥 बार-बार पूछे गए सवाल | Static GK Class by Prabal Sir |",
+   "by": "Adhyayan Mantra (अध्ययन मंत्र )",
+   "sec": 7194,
+   "views": 22163,
+   "date": "2026-10-28",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:uPQS5OViMXQ": {
+   "ok": true,
+   "title": "DSSSB TGT CS 2026 🔥 Data Structures PYQs | All Previous Year Questions with Complete Explanation",
+   "by": "Abhi EduTech",
+   "sec": 2630,
+   "views": 1344,
+   "date": "2026-11-04",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:ucyFvkY4SkA": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Software Engineering MCQs | Basics of Software Engineering",
+   "by": "Rojgar Ki Talash",
+   "sec": 3372,
+   "views": 1185,
+   "date": "2026-10-29",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:ufafNJAXSnA": {
+   "ok": true,
+   "title": "Complete Computer Graphics In One Shot| 4 hrs| In Hindi",
+   "by": "Khushi Sharma",
+   "sec": 14566,
+   "views": 57813,
+   "date": "2026-04-15",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:uwkCdmY2he0": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | Day 5 Complete Revision | BPSC TRE 4.0",
+   "by": "Adda247 TGT PGT",
+   "sec": 2319,
+   "views": 5941,
+   "date": "2026-11-13",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:uzgtK8xWfH0": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 🔥 | Class 1 | Programming in C | Last 10 Days – 10 Classes",
+   "by": "Toppers Prime Channel",
+   "sec": 8980,
+   "views": 5245,
+   "date": "2026-11-17",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:vD1sbCqIl-U": {
+   "ok": true,
+   "title": "Python & C++ MCQ Class | TGT PGT Computer Science | HTET PGT | DSSSB TGT PGT | LSN Computer",
+   "by": "LSN Computer",
+   "sec": 4325,
+   "views": 3171,
+   "date": "2026-11-12",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:vLqTf2b6GZw": {
+   "ok": true,
+   "title": "Python Tutorial for Beginners | Learn Python in 1.5 Hours",
+   "by": "Apna College",
+   "sec": 4632,
+   "views": 12359240,
+   "date": "2021-12-02",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:vRxwILE-roQ": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 | COA Top 30 MCQs | Computer Organization & Architecture | Set 1",
+   "by": "Rojgar Ki Talash",
+   "sec": 3450,
+   "views": 2957,
+   "date": "2026-10-07",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:vY9HNEqDr7s": {
+   "ok": true,
+   "title": "Complete C Programming in One Shot 🔥 | DSSSB TGT Computer Science 2026",
+   "by": "Prep With Pro",
+   "sec": 17198,
+   "views": 49232,
+   "date": "2026-07-22",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:vs_UVrEtE-c": {
+   "ok": true,
+   "title": "🔥 .NET Framework Top MCQs | DSSSB TGT Computer Science 2026",
+   "by": "Rojgar Ki Talash",
+   "sec": 3316,
+   "views": 1080,
+   "date": "2026-07-17",
+   "asr": [
+    "bn",
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:vtDANz6p3HA": {
+   "ok": true,
+   "title": "DSSSB-TGT Computer Science 1 August 2021 (Shift-1) Maths Questions |",
+   "by": "Gyandarshan Knowledge Points",
+   "sec": 1193,
+   "views": 1277,
+   "date": "2023-09-26",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:wTylkGt-hsw": {
+   "ok": true,
+   "title": "Internet & Web Technology PYQs| DSSSB TGT Computer Science| 50+ MCQs | Rapid Revision",
+   "by": "MCQ Express",
+   "sec": 1047,
+   "views": 1566,
+   "date": "2026-10-02",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:wampC0SF8TA": {
+   "ok": true,
+   "title": "✨ DSSSB - Arithmetical & Numerical Ability Revision Class - 2 | DSSSB 2026 | LIVE | ⏰ 01:30 PM",
+   "by": "KnowledgeGATE by Sanchit Sir",
+   "sec": 3394,
+   "views": 3639,
+   "date": "2026-11-06",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:wmLwuiz7HLs": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 01 August 2021 Shift-2 Maths Questions Solutions",
+   "by": "Gyandarshan Knowledge Points",
+   "sec": 1243,
+   "views": 1856,
+   "date": "2023-09-29",
+   "asr": [
+    "bn",
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:xNoUhU9urlg": {
+   "ok": true,
+   "title": "🔥 DSSSB TGT Computer Science Computer Networks PYQs | 50 MCQs | Rapid Revision | Part 1 #dsssb #tgt",
+   "by": "MCQ Express",
+   "sec": 769,
+   "views": 1556,
+   "date": "2026-08-09",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:xOB0-Bm42WY": {
+   "ok": true,
+   "title": "✨ DSSSB - Arithmetical & Numerical Ability Revision Class - 1 | DSSSB 2026 | LIVE | ⏰ 03:00 PM",
+   "by": "KnowledgeGATE by Sanchit Sir",
+   "sec": 3889,
+   "views": 3675,
+   "date": "2026-11-05",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:xw_OuOhjauw": {
+   "ok": true,
+   "title": "Complete Operating System in one shot | Semester Exam | Hindi",
+   "by": "KnowledgeGATE by Sanchit Sir",
+   "sec": 22670,
+   "views": 3773146,
+   "date": "2023-09-08",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:y0-PFh3gyZU": {
+   "ok": true,
+   "title": "DSSSB TGT CS PYQs | Business Computing | Complete Previous Year Questions",
+   "by": "CS Prep Bytes",
+   "sec": 892,
+   "views": 1009,
+   "date": "2026-07-21",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:yvSqTPkZD5o": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science | Digital Electronics Previous Year Questions",
+   "by": "Target Computer Exams",
+   "sec": 2079,
+   "views": 4423,
+   "date": "2026-07-05",
+   "asr": [
+    "bn",
+    "en-US",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:zDV58vBm2K0": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science | C Programming PYQs Part 2 🔥 100+ Previous Year Questions",
+   "by": "Abhi EduTech",
+   "sec": 2169,
+   "views": 316,
+   "date": "2026-11-11",
+   "asr": [
+    "bn",
+    "en",
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:zVbaUI8qoEo": {
+   "ok": true,
+   "title": "DSSSB TGT Computer Science 2026 🔥 | Class 3 | DBMS & SQL | Last 10 Days – 10 Classes",
+   "by": "Toppers Prime Channel",
+   "sec": 8033,
+   "views": 1331,
+   "date": "2026-11-19",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "v:zgrJcxDP2aU": {
+   "ok": true,
+   "title": "DSSSB 2026 | English PYQ 🔥 बार-बार पूछे गए सवाल | English Class by Saurabh Sir |",
+   "by": "Adhyayan Mantra (अध्ययन मंत्र )",
+   "sec": 4746,
+   "views": 17649,
+   "date": "2026-11-03",
+   "asr": [
+    "hi"
+   ],
+   "passed": "2026-11-20"
+  },
+  "w:https://docs.python.org/3/tutorial/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/106391": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/106417": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/106418": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/106424": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/106429": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/106434": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/106436": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/106446": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/1066": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/116579": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/116597": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/116605": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/116624": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/116652": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/116657": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/116693": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/116695": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/116704": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/116710": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/116731": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/116762": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/2318": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/46033": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/46059": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/46388": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/46453": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/46554": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://egyankosh.ac.in/handle/123456789/51889": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://learn.microsoft.com/en-us/dotnet/framework/get-started/overview": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://linuxcommand.org/tlcl.php": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://ncert.nic.in/textbook.php?keac1=0-7": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://ncert.nic.in/textbook.php?kecs1=0-11": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://ncert.nic.in/textbook.php?kemh1=0-14": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://ncert.nic.in/textbook.php?lebs1=0-8": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://ncert.nic.in/textbook.php?lecs1=0-13": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://ncert.nic.in/textbook.php?leec2=0-5": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://ncert.nic.in/textbook.php?lemh1=0-6": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://ncert.nic.in/textbook.php?lemh2=0-7": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://ncert.nic.in/textbook.php?leph2=0-6": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://ncert.nic.in/textbook/pdf/kebs102.pdf": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://ncert.nic.in/textbook/pdf/kebs105.pdf": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://pib.gov.in/PressReleasePage.aspx?PRID=1642049": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.geeksforgeeks.org/computer-networks/last-minute-notes-computer-network/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.geeksforgeeks.org/computer-organization-architecture/last-minute-notes-computer-organization/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.geeksforgeeks.org/dbms/last-minute-notes-dbms/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.geeksforgeeks.org/engineering-mathematics/last-minute-notes-engineering-mathematics/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.geeksforgeeks.org/maths/last-minute-notes-lmns-probability-and-statistics/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.geeksforgeeks.org/operating-systems/last-minute-notes-operating-systems/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.indiabix.com/aptitude/questions-and-answers/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.indiabix.com/logical-reasoning/questions-and-answers/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.indiabix.com/non-verbal-reasoning/questions-and-answers/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.indiabix.com/verbal-ability/questions-and-answers/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.indiabix.com/verbal-reasoning/questions-and-answers/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.w3schools.com/css/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.w3schools.com/html/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.w3schools.com/js/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.w3schools.com/php/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.w3schools.com/sql/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  },
+  "w:https://www.w3schools.com/xml/": {
+   "ok": true,
+   "status": 200,
+   "passed": "2026-11-20"
+  }
+ }
+}

@@ -1,0 +1,48 @@
+name: Wrong answer key
+description: The key or an explanation of a question is wrong.
+title: "[Key] <paper> · Q<number>"
+labels: ["answer key"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Please give enough for someone to check it: the paper, the question number the app shows, and your reasoning or a source.
+  - type: dropdown
+    id: paper
+    attributes:
+      label: Paper
+      options:
+        - 2 Dec 2026 · Shift 3 (DSSSB answer key)
+        - 12 Sep 2025 · Shift 1
+        - 24 Jun 2023 · Shift 3
+        - 25 Jun 2023 · Shift 1
+        - 25 Jun 2023 · Shift 2
+        - 1 Aug 2021 · Shift 2
+        - 7 Aug 2021 · Shift 1
+        - 7 Aug 2021 · Shift 2
+        - 7 Feb 2024 · Shift 2 (NDMC)
+        - 2026 shifts · questions candidates recalled
+        - Sample paper 1 · 2026 pattern
+        - Sample paper 2 · 2026 pattern
+    validations:
+      required: true
+  - type: input
+    id: question
+    attributes:
+      label: Question number
+      description: As shown in the app, e.g. Q110.
+      placeholder: Q110
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong
+      description: Which answer you think is right, and why.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source or working
+      description: A textbook page, an official document or a worked solution, if you have one.

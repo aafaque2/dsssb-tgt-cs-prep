@@ -1,0 +1,8807 @@
+{
+ "paper": "2023-06-25-s2",
+ "questions": [
+  {
+   "n": 1,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 1,
+   "qid": "630680256500",
+   "page": 1,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/1.png",
+    "w": 679,
+    "h": 72
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/1_1.png",
+     "w": 71,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/1_2.png",
+     "w": 55,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/1_3.png",
+     "w": 57,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/1_4.png",
+     "w": 61,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 2,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 2,
+   "qid": "630680256497",
+   "page": 1,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/2.png",
+    "w": 679,
+    "h": 284
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/2_1.png",
+     "w": 336,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/2_2.png",
+     "w": 298,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/2_3.png",
+     "w": 363,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/2_4.png",
+     "w": 345,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 3,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 3,
+   "qid": "630680256514",
+   "page": 3,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/3.png",
+    "w": 677,
+    "h": 69
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/3_1.png",
+     "w": 88,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/3_2.png",
+     "w": 90,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/3_3.png",
+     "w": 89,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/3_4.png",
+     "w": 91,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 4,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 4,
+   "qid": "630680256499",
+   "page": 3,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/4.png",
+    "w": 679,
+    "h": 59
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/4_1.png",
+     "w": 64,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/4_2.png",
+     "w": 60,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/4_3.png",
+     "w": 59,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/4_4.png",
+     "w": 61,
+     "h": 33
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 5,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 5,
+   "qid": "630680256495",
+   "page": 3,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/5.png",
+    "w": 677,
+    "h": 291
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/5_1.png",
+     "w": 26,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/5_2.png",
+     "w": 28,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/5_3.png",
+     "w": 32,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/5_4.png",
+     "w": 30,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 6,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 6,
+   "qid": "630680256507",
+   "page": 4,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/6.png",
+    "w": 681,
+    "h": 188
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/6_1.png",
+     "w": 148,
+     "h": 149
+    },
+    {
+     "src": "img/2023-06-25-s2/6_2.png",
+     "w": 145,
+     "h": 159
+    },
+    {
+     "src": "img/2023-06-25-s2/6_3.png",
+     "w": 145,
+     "h": 150
+    },
+    {
+     "src": "img/2023-06-25-s2/6_4.png",
+     "w": 150,
+     "h": 166
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 7,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 7,
+   "qid": "630680256508",
+   "page": 4,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/7.png",
+    "w": 677,
+    "h": 69
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/7_1.png",
+     "w": 160,
+     "h": 46
+    },
+    {
+     "src": "img/2023-06-25-s2/7_2.png",
+     "w": 158,
+     "h": 45
+    },
+    {
+     "src": "img/2023-06-25-s2/7_3.png",
+     "w": 160,
+     "h": 45
+    },
+    {
+     "src": "img/2023-06-25-s2/7_4.png",
+     "w": 159,
+     "h": 45
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 8,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 8,
+   "qid": "630680256505",
+   "page": 5,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/8.png",
+    "w": 682,
+    "h": 201
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/8_1.png",
+     "w": 290,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/8_2.png",
+     "w": 281,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/8_3.png",
+     "w": 345,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/8_4.png",
+     "w": 344,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 9,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 9,
+   "qid": "630680256506",
+   "page": 5,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/9.png",
+    "w": 681,
+    "h": 183
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/9_1.png",
+     "w": 367,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/9_2.png",
+     "w": 277,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/9_3.png",
+     "w": 286,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/9_4.png",
+     "w": 470,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 10,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 10,
+   "qid": "630680256510",
+   "page": 5,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/10.png",
+    "w": 679,
+    "h": 40
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/10_1.png",
+     "w": 82,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/10_2.png",
+     "w": 85,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/10_3.png",
+     "w": 84,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/10_4.png",
+     "w": 84,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 11,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 11,
+   "qid": "630680256513",
+   "page": 6,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/11.png",
+    "w": 679,
+    "h": 60
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/11_1.png",
+     "w": 49,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/11_2.png",
+     "w": 48,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/11_3.png",
+     "w": 49,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/11_4.png",
+     "w": 50,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 12,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 12,
+   "qid": "630680256502",
+   "page": 6,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/12.png",
+    "w": 681,
+    "h": 67
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/12_1.png",
+     "w": 265,
+     "h": 33
+    },
+    {
+     "src": "img/2023-06-25-s2/12_2.png",
+     "w": 255,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/12_3.png",
+     "w": 295,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/12_4.png",
+     "w": 243,
+     "h": 38
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 13,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 13,
+   "qid": "630680256496",
+   "page": 6,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/13.png",
+    "w": 680,
+    "h": 45
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/13_1.png",
+     "w": 54,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/13_2.png",
+     "w": 54,
+     "h": 38
+    },
+    {
+     "src": "img/2023-06-25-s2/13_3.png",
+     "w": 57,
+     "h": 38
+    },
+    {
+     "src": "img/2023-06-25-s2/13_4.png",
+     "w": 54,
+     "h": 38
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 14,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 14,
+   "qid": "630680256501",
+   "page": 7,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/14.png",
+    "w": 681,
+    "h": 179
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/14_1.png",
+     "w": 677,
+     "h": 33
+    },
+    {
+     "src": "img/2023-06-25-s2/14_2.png",
+     "w": 680,
+     "h": 43
+    },
+    {
+     "src": "img/2023-06-25-s2/14_3.png",
+     "w": 679,
+     "h": 28
+    },
+    {
+     "src": "img/2023-06-25-s2/14_4.png",
+     "w": 680,
+     "h": 43
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 15,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 15,
+   "qid": "630680256503",
+   "page": 7,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/15.png",
+    "w": 680,
+    "h": 40
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/15_1.png",
+     "w": 249,
+     "h": 33
+    },
+    {
+     "src": "img/2023-06-25-s2/15_2.png",
+     "w": 254,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/15_3.png",
+     "w": 295,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/15_4.png",
+     "w": 265,
+     "h": 33
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 16,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 16,
+   "qid": "630680256512",
+   "page": 7,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/16.png",
+    "w": 681,
+    "h": 67
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/16_1.png",
+     "w": 132,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/16_2.png",
+     "w": 135,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/16_3.png",
+     "w": 135,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/16_4.png",
+     "w": 135,
+     "h": 32
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 17,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 17,
+   "qid": "630680256504",
+   "page": 8,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/17.png",
+    "w": 680,
+    "h": 40
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/17_1.png",
+     "w": 223,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/17_2.png",
+     "w": 233,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/17_3.png",
+     "w": 228,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/17_4.png",
+     "w": 245,
+     "h": 33
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 18,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 18,
+   "qid": "630680256509",
+   "page": 8,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/18.png",
+    "w": 517,
+    "h": 183
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/18_1.png",
+     "w": 23,
+     "h": 29
+    },
+    {
+     "src": "img/2023-06-25-s2/18_2.png",
+     "w": 25,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/18_3.png",
+     "w": 24,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/18_4.png",
+     "w": 20,
+     "h": 32
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 19,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 19,
+   "qid": "630680256511",
+   "page": 8,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/19.png",
+    "w": 679,
+    "h": 40
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/19_1.png",
+     "w": 69,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/19_2.png",
+     "w": 68,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/19_3.png",
+     "w": 69,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/19_4.png",
+     "w": 69,
+     "h": 33
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 20,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 20,
+   "qid": "630680256498",
+   "page": 9,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/20.png",
+    "w": 680,
+    "h": 42
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/20_1.png",
+     "w": 27,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/20_2.png",
+     "w": 31,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/20_3.png",
+     "w": 27,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/20_4.png",
+     "w": 30,
+     "h": 35
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 21,
+   "section": "General Awareness",
+   "qno": 1,
+   "qid": "630680256529",
+   "page": 9,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/21.png",
+    "w": 615,
+    "h": 44
+   },
+   "stem_text": "After Kerala, which of the following states or union territories has the highest scheduled caste sex ratio?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/21_1.png",
+     "w": 88,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/21_2.png",
+     "w": 92,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/21_3.png",
+     "w": 100,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/21_4.png",
+     "w": 77,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Puducherry",
+    "Tamil Nadu",
+    "Maharashtra",
+    "New Delhi"
+   ]
+  },
+  {
+   "n": 22,
+   "section": "General Awareness",
+   "qno": 2,
+   "qid": "630680256532",
+   "page": 9,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/22.png",
+    "w": 529,
+    "h": 26
+   },
+   "stem_text": "Who among the following gave the three laws of planetary motion?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/22_1.png",
+     "w": 60,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/22_2.png",
+     "w": 83,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/22_3.png",
+     "w": 49,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/22_4.png",
+     "w": 64,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Newton",
+    "Rutherford",
+    "Kepler",
+    "Faraday"
+   ]
+  },
+  {
+   "n": 23,
+   "section": "General Awareness",
+   "qno": 3,
+   "qid": "630680256531",
+   "page": 10,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/23.png",
+    "w": 637,
+    "h": 46
+   },
+   "stem_text": "In which of the following diseases does a parasite develop in the red blood cells (RBCs) of humans?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/23_1.png",
+     "w": 70,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/23_2.png",
+     "w": 118,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/23_3.png",
+     "w": 61,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/23_4.png",
+     "w": 60,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Covid-19",
+    "Avian influenza",
+    "Dengue",
+    "Malaria"
+   ]
+  },
+  {
+   "n": 24,
+   "section": "General Awareness",
+   "qno": 4,
+   "qid": "630680256523",
+   "page": 10,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/24.png",
+    "w": 661,
+    "h": 46
+   },
+   "stem_text": "The Ajanta caves of Maharashtra are the cave monuments connected with which of the following religions?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/24_1.png",
+     "w": 121,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/24_2.png",
+     "w": 82,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/24_3.png",
+     "w": 76,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/24_4.png",
+     "w": 65,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Zoroastrianism",
+    "Buddhism",
+    "Hinduism",
+    "Jainism"
+   ]
+  },
+  {
+   "n": 25,
+   "section": "General Awareness",
+   "qno": 5,
+   "qid": "630680256520",
+   "page": 10,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/25.png",
+    "w": 588,
+    "h": 46
+   },
+   "stem_text": "Who among the following Pala dynasty rulers was the founder of Vajrayana, Vikramashila and Somapura universities?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/25_1.png",
+     "w": 56,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/25_2.png",
+     "w": 72,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/25_3.png",
+     "w": 96,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/25_4.png",
+     "w": 72,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Gopala",
+    "Devapala",
+    "Dharmapala",
+    "Mahipala"
+   ]
+  },
+  {
+   "n": 26,
+   "section": "General Awareness",
+   "qno": 6,
+   "qid": "630680256534",
+   "page": 10,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/26.png",
+    "w": 682,
+    "h": 64
+   },
+   "stem_text": "The grants in aid by the Union government to certain States, charged to the Consolidated Fund of India, are described in Article ______ of the Constitution of India, 1949.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/26_1.png",
+     "w": 33,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/26_2.png",
+     "w": 33,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/26_3.png",
+     "w": 33,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/26_4.png",
+     "w": 33,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "475",
+    "175",
+    "275",
+    "375"
+   ]
+  },
+  {
+   "n": 27,
+   "section": "General Awareness",
+   "qno": 7,
+   "qid": "630680256524",
+   "page": 11,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/27.png",
+    "w": 668,
+    "h": 27
+   },
+   "stem_text": "Which of the following dance forms was also known as ‘Dasi Attam’ in ancient times?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/27_1.png",
+     "w": 99,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/27_2.png",
+     "w": 112,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/27_3.png",
+     "w": 57,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/27_4.png",
+     "w": 38,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Mohiniattam",
+    "Bharatnatyam",
+    "Kathak",
+    "Bihu"
+   ]
+  },
+  {
+   "n": 28,
+   "section": "General Awareness",
+   "qno": 8,
+   "qid": "630680256516",
+   "page": 11,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/28.png",
+    "w": 672,
+    "h": 46
+   },
+   "stem_text": "Recently India test fired the surface-to-surface ballistic missile, Agni-5. What type of fuel engine does the missile have?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/28_1.png",
+     "w": 135,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/28_2.png",
+     "w": 163,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/28_3.png",
+     "w": 156,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/28_4.png",
+     "w": 127,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Liquid fuel engine",
+    "Semisolid fuel engine",
+    "Gaseous fuel engine",
+    "Solid fuel engine"
+   ]
+  },
+  {
+   "n": 29,
+   "section": "General Awareness",
+   "qno": 9,
+   "qid": "630680256525",
+   "page": 11,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/29.png",
+    "w": 676,
+    "h": 44
+   },
+   "stem_text": "Ustad Zakir Hussain, the Indian music maestro, is known to play which of the following instruments?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/29_1.png",
+     "w": 41,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/29_2.png",
+     "w": 47,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/29_3.png",
+     "w": 63,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/29_4.png",
+     "w": 86,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Flute",
+    "Tabla",
+    "Santoor",
+    "Harmonica"
+   ]
+  },
+  {
+   "n": 30,
+   "section": "General Awareness",
+   "qno": 10,
+   "qid": "630680256526",
+   "page": 11,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/30.png",
+    "w": 593,
+    "h": 46
+   },
+   "stem_text": "The receipts which neither create any liability nor reduce the assets of the government are called ______.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/30_1.png",
+     "w": 170,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/30_2.png",
+     "w": 122,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/30_3.png",
+     "w": 114,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/30_4.png",
+     "w": 133,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "self-assessed receipts",
+    "revenue receipts",
+    "capital receipts",
+    "standard receipts"
+   ]
+  },
+  {
+   "n": 31,
+   "section": "General Awareness",
+   "qno": 11,
+   "qid": "630680256533",
+   "page": 12,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/31.png",
+    "w": 644,
+    "h": 46
+   },
+   "stem_text": "Which state has recently, in November 2022, notified to implement the Panchayat Extension to Scheduled Areas (PESA) Act?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/31_1.png",
+     "w": 100,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/31_2.png",
+     "w": 129,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/31_3.png",
+     "w": 82,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/31_4.png",
+     "w": 59,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Maharashtra",
+    "Madhya Pradesh",
+    "Rajasthan",
+    "Gujarat"
+   ]
+  },
+  {
+   "n": 32,
+   "section": "General Awareness",
+   "qno": 12,
+   "qid": "630680256515",
+   "page": 12,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/32.png",
+    "w": 670,
+    "h": 46
+   },
+   "stem_text": "In December 2022, three women of Indian origin were selected as Australia’s ‘STEM Superstars’. Which of the following is NOT one of them?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/32_1.png",
+     "w": 159,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/32_2.png",
+     "w": 124,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/32_3.png",
+     "w": 153,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/32_4.png",
+     "w": 119,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Dr. Indrani Mukherjee",
+    "Neelima Kadiala",
+    "Dr. Ana Baburamani",
+    "Shruthi Bishnoi"
+   ]
+  },
+  {
+   "n": 33,
+   "section": "General Awareness",
+   "qno": 13,
+   "qid": "630680256530",
+   "page": 12,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/33.png",
+    "w": 674,
+    "h": 46
+   },
+   "stem_text": "Which state has major reserves of low-grade, brown coal called lignite, which is used for power generation?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/33_1.png",
+     "w": 59,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/33_2.png",
+     "w": 98,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/33_3.png",
+     "w": 59,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/33_4.png",
+     "w": 92,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Gujarat",
+    "West Bengal",
+    "Odisha",
+    "Tamil Nadu"
+   ]
+  },
+  {
+   "n": 34,
+   "section": "General Awareness",
+   "qno": 14,
+   "qid": "630680256527",
+   "page": 12,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/34.png",
+    "w": 669,
+    "h": 46
+   },
+   "stem_text": "As per the Handbook of Statistics on the Indian Economy, 2019-20, published by RBI, which Indian state has highest GDP?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/34_1.png",
+     "w": 92,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/34_2.png",
+     "w": 100,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/34_3.png",
+     "w": 80,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/34_4.png",
+     "w": 59,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Tamil Nadu",
+    "Maharashtra",
+    "Karnataka",
+    "Gujarat"
+   ]
+  },
+  {
+   "n": 35,
+   "section": "General Awareness",
+   "qno": 15,
+   "qid": "630680256518",
+   "page": 13,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/35.png",
+    "w": 671,
+    "h": 44
+   },
+   "stem_text": "Where will the 2023 IBA Women's World Boxing Championships take place in India, in March 2023?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/35_1.png",
+     "w": 102,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/35_2.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/35_3.png",
+     "w": 91,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/35_4.png",
+     "w": 77,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Gandhinagar",
+    "Indore",
+    "Chandigarh",
+    "New Delhi"
+   ]
+  },
+  {
+   "n": 36,
+   "section": "General Awareness",
+   "qno": 16,
+   "qid": "630680256522",
+   "page": 13,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/36.png",
+    "w": 472,
+    "h": 27
+   },
+   "stem_text": "Which of the following monuments is NOT located in Delhi?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/36_1.png",
+     "w": 96,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/36_2.png",
+     "w": 84,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/36_3.png",
+     "w": 116,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/36_4.png",
+     "w": 121,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Qutab Minar",
+    "Ala-i-Minar",
+    "Balban’s Tomb",
+    "Bibi ka Makbara"
+   ]
+  },
+  {
+   "n": 37,
+   "section": "General Awareness",
+   "qno": 17,
+   "qid": "630680256521",
+   "page": 13,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/37.png",
+    "w": 642,
+    "h": 44
+   },
+   "stem_text": "Who was the first Asian to be elected for membership in the British Parliament in 1892?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/37_1.png",
+     "w": 171,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/37_2.png",
+     "w": 133,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/37_3.png",
+     "w": 143,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/37_4.png",
+     "w": 93,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Subhas Chandra Bose",
+    "Dadabhai Naoroji",
+    "Jawahar Lal Nehru",
+    "Dinyar Patel"
+   ]
+  },
+  {
+   "n": 38,
+   "section": "General Awareness",
+   "qno": 18,
+   "qid": "630680256528",
+   "page": 13,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/38.png",
+    "w": 559,
+    "h": 27
+   },
+   "stem_text": "‘Bangar’ and ‘Khadar’ are the sub-types of which of the following soils?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/38_1.png",
+     "w": 77,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/38_2.png",
+     "w": 91,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/38_3.png",
+     "w": 65,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/38_4.png",
+     "w": 91,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Black soil",
+    "Alluvial soil",
+    "Red soil",
+    "Laterite soil"
+   ]
+  },
+  {
+   "n": 39,
+   "section": "General Awareness",
+   "qno": 19,
+   "qid": "630680256519",
+   "page": 14,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/39.png",
+    "w": 641,
+    "h": 46
+   },
+   "stem_text": "Who is the first Indian woman to win a bronze medal in the Women’s singles table tennis at the Asian Cup 2022?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/39_1.png",
+     "w": 143,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/39_2.png",
+     "w": 95,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/39_3.png",
+     "w": 104,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/39_4.png",
+     "w": 111,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Sutirtha Mukherjee",
+    "Mouma Das",
+    "Manika Batra",
+    "Naina Jaiswal"
+   ]
+  },
+  {
+   "n": 40,
+   "section": "General Awareness",
+   "qno": 20,
+   "qid": "630680256517",
+   "page": 14,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/40.png",
+    "w": 649,
+    "h": 65
+   },
+   "stem_text": "As per the Sample Registration System (SRS) Statistical Report, 2019, released in February 2022 by the Registrar General of India (RGI), which state had the highest infant mortality rate in 2019?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/40_1.png",
+     "w": 59,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/40_2.png",
+     "w": 129,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/40_3.png",
+     "w": 102,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/40_4.png",
+     "w": 44,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Odisha",
+    "Madhya Pradesh",
+    "Chhattisgarh",
+    "Bihar"
+   ]
+  },
+  {
+   "n": 41,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 1,
+   "qid": "630680256535",
+   "page": 14,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/41.png",
+    "w": 440,
+    "h": 93
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/41_1.png",
+     "w": 55,
+     "h": 54
+    },
+    {
+     "src": "img/2023-06-25-s2/41_2.png",
+     "w": 55,
+     "h": 53
+    },
+    {
+     "src": "img/2023-06-25-s2/41_3.png",
+     "w": 41,
+     "h": 54
+    },
+    {
+     "src": "img/2023-06-25-s2/41_4.png",
+     "w": 43,
+     "h": 53
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 42,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 2,
+   "qid": "630680256549",
+   "page": 15,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/42.png",
+    "w": 681,
+    "h": 38
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/42_1.png",
+     "w": 46,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/42_2.png",
+     "w": 41,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/42_3.png",
+     "w": 43,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/42_4.png",
+     "w": 44,
+     "h": 29
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 43,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 3,
+   "qid": "630680256546",
+   "page": 15,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/43.png",
+    "w": 681,
+    "h": 62
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/43_1.png",
+     "w": 113,
+     "h": 33
+    },
+    {
+     "src": "img/2023-06-25-s2/43_2.png",
+     "w": 113,
+     "h": 33
+    },
+    {
+     "src": "img/2023-06-25-s2/43_3.png",
+     "w": 113,
+     "h": 33
+    },
+    {
+     "src": "img/2023-06-25-s2/43_4.png",
+     "w": 113,
+     "h": 33
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 44,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 4,
+   "qid": "630680256540",
+   "page": 15,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/44.png",
+    "w": 680,
+    "h": 44
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/44_1.png",
+     "w": 62,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/44_2.png",
+     "w": 62,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/44_3.png",
+     "w": 62,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/44_4.png",
+     "w": 63,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 45,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 5,
+   "qid": "630680256536",
+   "page": 16,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/45.png",
+    "w": 676,
+    "h": 43
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/45_1.png",
+     "w": 103,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/45_2.png",
+     "w": 105,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/45_3.png",
+     "w": 105,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/45_4.png",
+     "w": 105,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 46,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 6,
+   "qid": "630680256552",
+   "page": 16,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/46.png",
+    "w": 680,
+    "h": 52
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/46_1.png",
+     "w": 58,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/46_2.png",
+     "w": 60,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/46_3.png",
+     "w": 50,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/46_4.png",
+     "w": 60,
+     "h": 32
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 47,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 7,
+   "qid": "630680256542",
+   "page": 16,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/47.png",
+    "w": 677,
+    "h": 30
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/47_1.png",
+     "w": 61,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/47_2.png",
+     "w": 62,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/47_3.png",
+     "w": 61,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/47_4.png",
+     "w": 61,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 48,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 8,
+   "qid": "630680256543",
+   "page": 17,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/48.png",
+    "w": 680,
+    "h": 56
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/48_1.png",
+     "w": 50,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/48_2.png",
+     "w": 49,
+     "h": 33
+    },
+    {
+     "src": "img/2023-06-25-s2/48_3.png",
+     "w": 50,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/48_4.png",
+     "w": 49,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 49,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 9,
+   "qid": "630680256554",
+   "page": 17,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/49.png",
+    "w": 681,
+    "h": 426
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/49_1.png",
+     "w": 48,
+     "h": 29
+    },
+    {
+     "src": "img/2023-06-25-s2/49_2.png",
+     "w": 47,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/49_3.png",
+     "w": 48,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/49_4.png",
+     "w": 48,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 50,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 10,
+   "qid": "630680256548",
+   "page": 18,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/50.png",
+    "w": 680,
+    "h": 57
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/50_1.png",
+     "w": 80,
+     "h": 33
+    },
+    {
+     "src": "img/2023-06-25-s2/50_2.png",
+     "w": 85,
+     "h": 34
+    },
+    {
+     "src": "img/2023-06-25-s2/50_3.png",
+     "w": 84,
+     "h": 34
+    },
+    {
+     "src": "img/2023-06-25-s2/50_4.png",
+     "w": 85,
+     "h": 34
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 51,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 11,
+   "qid": "630680256544",
+   "page": 18,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/51.png",
+    "w": 679,
+    "h": 29
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/51_1.png",
+     "w": 61,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/51_2.png",
+     "w": 62,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/51_3.png",
+     "w": 62,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/51_4.png",
+     "w": 59,
+     "h": 33
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 52,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 12,
+   "qid": "630680256550",
+   "page": 18,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/52.png",
+    "w": 680,
+    "h": 64
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/52_1.png",
+     "w": 37,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/52_2.png",
+     "w": 37,
+     "h": 29
+    },
+    {
+     "src": "img/2023-06-25-s2/52_3.png",
+     "w": 37,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/52_4.png",
+     "w": 38,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 53,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 13,
+   "qid": "630680256551",
+   "page": 19,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/53.png",
+    "w": 680,
+    "h": 42
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/53_1.png",
+     "w": 75,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/53_2.png",
+     "w": 73,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/53_3.png",
+     "w": 78,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/53_4.png",
+     "w": 75,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 54,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 14,
+   "qid": "630680256541",
+   "page": 19,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/54.png",
+    "w": 681,
+    "h": 55
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/54_1.png",
+     "w": 59,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/54_2.png",
+     "w": 58,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/54_3.png",
+     "w": 59,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/54_4.png",
+     "w": 58,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 55,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 15,
+   "qid": "630680256539",
+   "page": 19,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/55.png",
+    "w": 681,
+    "h": 55
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/55_1.png",
+     "w": 58,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/55_2.png",
+     "w": 58,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/55_3.png",
+     "w": 59,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/55_4.png",
+     "w": 59,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 56,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 16,
+   "qid": "630680256545",
+   "page": 20,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/56.png",
+    "w": 680,
+    "h": 40
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/56_1.png",
+     "w": 34,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/56_2.png",
+     "w": 24,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/56_3.png",
+     "w": 28,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/56_4.png",
+     "w": 34,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 57,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 17,
+   "qid": "630680256553",
+   "page": 20,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/57.png",
+    "w": 681,
+    "h": 46
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/57_1.png",
+     "w": 73,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/57_2.png",
+     "w": 73,
+     "h": 29
+    },
+    {
+     "src": "img/2023-06-25-s2/57_3.png",
+     "w": 76,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/57_4.png",
+     "w": 76,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 58,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 18,
+   "qid": "630680256547",
+   "page": 20,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/58.png",
+    "w": 680,
+    "h": 53
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/58_1.png",
+     "w": 68,
+     "h": 33
+    },
+    {
+     "src": "img/2023-06-25-s2/58_2.png",
+     "w": 68,
+     "h": 33
+    },
+    {
+     "src": "img/2023-06-25-s2/58_3.png",
+     "w": 68,
+     "h": 35
+    },
+    {
+     "src": "img/2023-06-25-s2/58_4.png",
+     "w": 68,
+     "h": 33
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 59,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 19,
+   "qid": "630680256537",
+   "page": 21,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/59.png",
+    "w": 680,
+    "h": 48
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/59_1.png",
+     "w": 34,
+     "h": 33
+    },
+    {
+     "src": "img/2023-06-25-s2/59_2.png",
+     "w": 33,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/59_3.png",
+     "w": 34,
+     "h": 29
+    },
+    {
+     "src": "img/2023-06-25-s2/59_4.png",
+     "w": 32,
+     "h": 33
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 60,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 20,
+   "qid": "630680256538",
+   "page": 21,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/60.png",
+    "w": 678,
+    "h": 60
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/60_1.png",
+     "w": 37,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/60_2.png",
+     "w": 35,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/60_3.png",
+     "w": 36,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/60_4.png",
+     "w": 37,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 61,
+   "section": "Test of English Language and Comprehension",
+   "qno": 1,
+   "qid": "630680256565",
+   "page": 21,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/61.png",
+    "w": 675,
+    "h": 103
+   },
+   "stem_text": "Select the most appropriate option that can substitute the underlined word in the given sentence. If there is no need to substitute it, select ‘No substitution required’. Collins Dictionary picked the word ‘permacrisis’ as its word of 2022 to describe any widespread period of instability and insecurity.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/61_1.png",
+     "w": 86,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/61_2.png",
+     "w": 182,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/61_3.png",
+     "w": 78,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/61_4.png",
+     "w": 72,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "lengthened",
+    "No substitution required",
+    "elongated",
+    "extended"
+   ]
+  },
+  {
+   "n": 62,
+   "section": "Test of English Language and Comprehension",
+   "qno": 2,
+   "qid": "630680256569",
+   "page": 22,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/62.png",
+    "w": 681,
+    "h": 198
+   },
+   "stem_text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A.This is the story of an unhappy telephone booth that woke up one morning with a headache. B.A little later a small boy who was watching all this from a distance came and began singing in his lovely voice. C.A young man came to make a call, but the door wouldn’t open; then an old lady came and she also could not open it. D.And lo and behold! The door opened on its own.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/62_1.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/62_2.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/62_3.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/62_4.png",
+     "w": 48,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "BCAD",
+    "ACBD",
+    "CADB",
+    "ABCD"
+   ]
+  },
+  {
+   "n": 63,
+   "section": "Test of English Language and Comprehension",
+   "qno": 3,
+   "qid": "630680256558",
+   "page": 22,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/63.png",
+    "w": 451,
+    "h": 63
+   },
+   "stem_text": "Select the most appropriate meaning of the given idiom. Break even",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/63_1.png",
+     "w": 171,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/63_2.png",
+     "w": 243,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/63_3.png",
+     "w": 253,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/63_4.png",
+     "w": 162,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "To lose someone dear",
+    "Neither lose nor gain any money",
+    "Divide something into equal parts",
+    "Unrehearsed dancing"
+   ]
+  },
+  {
+   "n": 64,
+   "section": "Test of English Language and Comprehension",
+   "qno": 4,
+   "qid": "630680256563",
+   "page": 22,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/64.png",
+    "w": 444,
+    "h": 65
+   },
+   "stem_text": "Select the most appropriate option to fill in the blank. I am ______ aware of the consequences of my decision.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/64_1.png",
+     "w": 51,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/64_2.png",
+     "w": 75,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/64_3.png",
+     "w": 74,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/64_4.png",
+     "w": 36,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "utterly",
+    "outrightly",
+    "positively",
+    "fully"
+   ]
+  },
+  {
+   "n": 65,
+   "section": "Test of English Language and Comprehension",
+   "qno": 5,
+   "qid": "630680256555",
+   "page": 23,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/65.png",
+    "w": 655,
+    "h": 84
+   },
+   "stem_text": "Parts of the following sentence have been given as options. Select the option that contains an error. Please pour the coffee into the flask into the cups.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/65_1.png",
+     "w": 91,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/65_2.png",
+     "w": 99,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/65_3.png",
+     "w": 100,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/65_4.png",
+     "w": 77,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Please pour",
+    "into the cups",
+    "into the flask",
+    "the coffee"
+   ]
+  },
+  {
+   "n": 66,
+   "section": "Test of English Language and Comprehension",
+   "qno": 6,
+   "qid": "630680256564",
+   "page": 23,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/66.png",
+    "w": 675,
+    "h": 101
+   },
+   "stem_text": "Select the most appropriate option that can substitute the underlined word in the given sentence. If there is no need to substitute it, select ‘No substitution required’. With the coming of rains, people are feeling relieved after the flaming heat of the summer season.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/66_1.png",
+     "w": 182,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/66_2.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/66_3.png",
+     "w": 78,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/66_4.png",
+     "w": 71,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "No substitution required",
+    "ardent",
+    "scorching",
+    "crackling"
+   ]
+  },
+  {
+   "n": 67,
+   "section": "Test of English Language and Comprehension",
+   "qno": 7,
+   "qid": "630680256559",
+   "page": 23,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/67.png",
+    "w": 302,
+    "h": 27
+   },
+   "stem_text": "Select the INCORRECTLY spelt word.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/67_1.png",
+     "w": 57,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/67_2.png",
+     "w": 105,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/67_3.png",
+     "w": 77,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/67_4.png",
+     "w": 74,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Unison",
+    "Unpredictable",
+    "Univercity",
+    "Universal"
+   ]
+  },
+  {
+   "n": 68,
+   "section": "Test of English Language and Comprehension",
+   "qno": 8,
+   "qid": "630680256560",
+   "page": 24,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/68.png",
+    "w": 259,
+    "h": 27
+   },
+   "stem_text": "Select the correctly spelt word.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/68_1.png",
+     "w": 75,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/68_2.png",
+     "w": 60,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/68_3.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/68_4.png",
+     "w": 79,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Permeate",
+    "Pention",
+    "Persuacion",
+    "Permision"
+   ]
+  },
+  {
+   "n": 69,
+   "section": "Test of English Language and Comprehension",
+   "qno": 9,
+   "qid": "630680256566",
+   "page": 24,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/69.png",
+    "w": 645,
+    "h": 65
+   },
+   "stem_text": "Select the option that can be used as a one-word substitute for the given phrase. The arrangement of events or dates in the order of their occurrence",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/69_1.png",
+     "w": 83,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/69_2.png",
+     "w": 90,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/69_3.png",
+     "w": 64,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/69_4.png",
+     "w": 92,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Phonology",
+    "Chronology",
+    "Geology",
+    "Morphology"
+   ]
+  },
+  {
+   "n": 70,
+   "section": "Test of English Language and Comprehension",
+   "qno": 10,
+   "qid": "630680256568",
+   "page": 24,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/70.png",
+    "w": 681,
+    "h": 141
+   },
+   "stem_text": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A.Louis Braille was born on 4th Jan 1809 in France. B.Although the doctors did their best, his eyes could not be saved. C.He had been playing in his father’s workshop when the accident took place. D.When he was 3 years old, Louis lost his eyesight as a result of an accident.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/70_1.png",
+     "w": 48,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/70_2.png",
+     "w": 48,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/70_3.png",
+     "w": 48,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/70_4.png",
+     "w": 48,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "DBAC",
+    "ADCB",
+    "BCDA",
+    "ABCD"
+   ]
+  },
+  {
+   "n": 71,
+   "section": "Test of English Language and Comprehension",
+   "qno": 11,
+   "qid": "630680256561",
+   "page": 25,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/71.png",
+    "w": 465,
+    "h": 63
+   },
+   "stem_text": "Select the most appropriate ANTONYM of the given word. Liberation",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/71_1.png",
+     "w": 93,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/71_2.png",
+     "w": 106,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/71_3.png",
+     "w": 71,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/71_4.png",
+     "w": 68,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Subjugation",
+    "Emancipation",
+    "Acquittal",
+    "Freedom"
+   ]
+  },
+  {
+   "n": 72,
+   "section": "Test of English Language and Comprehension",
+   "qno": 12,
+   "qid": "630680256557",
+   "page": 25,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/72.png",
+    "w": 451,
+    "h": 63
+   },
+   "stem_text": "Select the most appropriate meaning of the given idiom. Face the music",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/72_1.png",
+     "w": 193,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/72_2.png",
+     "w": 147,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/72_3.png",
+     "w": 114,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/72_4.png",
+     "w": 169,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Confront unpleasantness",
+    "Accept appreciation",
+    "Deny mistakes",
+    "Playing a difficult tune"
+   ]
+  },
+  {
+   "n": 73,
+   "section": "Test of English Language and Comprehension",
+   "qno": 13,
+   "qid": "630680256567",
+   "page": 25,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/73.png",
+    "w": 645,
+    "h": 65
+   },
+   "stem_text": "Select the option that can be used as a one-word substitute for the given phrase. A large bedroom for a number of people in a school or institution",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/73_1.png",
+     "w": 56,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/73_2.png",
+     "w": 78,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/73_3.png",
+     "w": 52,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/73_4.png",
+     "w": 86,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Creche",
+    "Dormitory",
+    "Hostel",
+    "Sanitorium"
+   ]
+  },
+  {
+   "n": 74,
+   "section": "Test of English Language and Comprehension",
+   "qno": 14,
+   "qid": "630680256556",
+   "page": 26,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/74.png",
+    "w": 655,
+    "h": 84
+   },
+   "stem_text": "Parts of the following sentence have been given as options. Select the option that contains an error. I appreciate her being honesty about all her mistakes.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/74_1.png",
+     "w": 135,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/74_2.png",
+     "w": 88,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/74_3.png",
+     "w": 69,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/74_4.png",
+     "w": 100,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "her being honesty",
+    "I appreciate",
+    "about all",
+    "her mistakes"
+   ]
+  },
+  {
+   "n": 75,
+   "section": "Test of English Language and Comprehension",
+   "qno": 15,
+   "qid": "630680256562",
+   "page": 26,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/75.png",
+    "w": 433,
+    "h": 65
+   },
+   "stem_text": "Select the most appropriate option to fill in the blanks. Let us ______ at the ______ shop.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/75_1.png",
+     "w": 86,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/75_2.png",
+     "w": 87,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/75_3.png",
+     "w": 85,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/75_4.png",
+     "w": 88,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "meat; meet",
+    "meet; meat",
+    "meet; meet",
+    "meat; meat"
+   ]
+  },
+  {
+   "n": 76,
+   "section": "Test of English Language and Comprehension",
+   "qno": 16,
+   "qid": "630680256571",
+   "page": 27,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/76.png",
+    "w": 690,
+    "h": 669
+   },
+   "stem_text": "Comprehension: Read the given passage and answer the questions that follow. No matter where you work, sometimes subtle and sometimes very obvious competition is a part and parcel of workplaces. In an environment where most workers are seeking good appraisals, awards, promotions and reputation, fairness is not always on the minds of those competing with each other. I recall a story in elementary school about how to make a line smaller without cutting it. T he answer to the challenge is drawing a bigger line beside the first line so that the one already drawn looks smaller automatically. T he moral of the story is that in order to win over others, you don’t necessarily need to cut them down. Instead, you can make yourself bigger by being better at the job or earning credibility fairly. Competition is inevitable, but to outshine others, one way is to do a better job or advance yourself by learning and demonstrating skills. Some people resort to unfair means. T hey throw colleagues, take credit for others’ work, gossip, backbite, go out of their way to please the bosses and do favours outside of work to earn favours at work, etc. When many employees at work take this approach, the culture of the place becomes toxic over time where it is hard for people to trust each other and contribute to a team environment. Some workers either get frustrated and disengaged and ‘quietly quit’, that is, they stop caring about work without actually quitting and do the bare minimum to not get fired. Some others simply leave. But quitting is not an option for everyone, especially when their income supports the family. T here are extreme scenarios where people have ended their lives or suffered chronic mental or other health problems because they are unable to cope. Because job hopping is not easy and not always a solution for everyone, changing the toxic culture is important. A human resources department that truly supports employees and their well-being, a strong leadership and psychological safety at work that allows employees to speak up when they see something wrong without the fear of being reprimanded are some important prerequisites to achieve a work culture that is conducive to equitable growth opportunities for all. Such a work environment would also make the organisation productive. Why does the writer refer to the story from his school days?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/76_1.png",
+     "w": 289,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/76_2.png",
+     "w": 400,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/76_3.png",
+     "w": 277,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/76_4.png",
+     "w": 357,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "To bring out the power of competitions",
+    "To convey that one can win without defeating anyone",
+    "To find a clever solution to a problem",
+    "To establish the importance of creative thinking"
+   ]
+  },
+  {
+   "n": 77,
+   "section": "Test of English Language and Comprehension",
+   "qno": 17,
+   "qid": "630680256572",
+   "page": 28,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/77.png",
+    "w": 690,
+    "h": 669
+   },
+   "stem_text": "Comprehension: Read the given passage and answer the questions that follow. No matter where you work, sometimes subtle and sometimes very obvious competition is a part and parcel of workplaces. In an environment where most workers are seeking good appraisals, awards, promotions and reputation, fairness is not always on the minds of those competing with each other. I recall a story in elementary school about how to make a line smaller without cutting it. T he answer to the challenge is drawing a bigger line beside the first line so that the one already drawn looks smaller automatically. T he moral of the story is that in order to win over others, you don’t necessarily need to cut them down. Instead, you can make yourself bigger by being better at the job or earning credibility fairly. Competition is inevitable, but to outshine others, one way is to do a better job or advance yourself by learning and demonstrating skills. Some people resort to unfair means. T hey throw colleagues, take credit for others’ work, gossip, backbite, go out of their way to please the bosses and do favours outside of work to earn favours at work, etc. When many employees at work take this approach, the culture of the place becomes toxic over time where it is hard for people to trust each other and contribute to a team environment. Some workers either get frustrated and disengaged and ‘quietly quit’, that is, they stop caring about work without actually quitting and do the bare minimum to not get fired. Some others simply leave. But quitting is not an option for everyone, especially when their income supports the family. T here are extreme scenarios where people have ended their lives or suffered chronic mental or other health problems because they are unable to cope. Because job hopping is not easy and not always a solution for everyone, changing the toxic culture is important. A human resources department that truly supports employees and their well-being, a strong leadership and psychological safety at work that allows employees to speak up when they see something wrong without the fear of being reprimanded are some important prerequisites to achieve a work culture that is conducive to equitable growth opportunities for all. Such a work environment would also make the organisation productive. Select the synonym of ‘subtle’ as used in the passage.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/77_1.png",
+     "w": 40,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/77_2.png",
+     "w": 105,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/77_3.png",
+     "w": 64,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/77_4.png",
+     "w": 58,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "T hin",
+    "Sophisticated",
+    "Delicate",
+    "Implied"
+   ]
+  },
+  {
+   "n": 78,
+   "section": "Test of English Language and Comprehension",
+   "qno": 18,
+   "qid": "630680256573",
+   "page": 29,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/78.png",
+    "w": 690,
+    "h": 669
+   },
+   "stem_text": "Comprehension: Read the given passage and answer the questions that follow. No matter where you work, sometimes subtle and sometimes very obvious competition is a part and parcel of workplaces. In an environment where most workers are seeking good appraisals, awards, promotions and reputation, fairness is not always on the minds of those competing with each other. I recall a story in elementary school about how to make a line smaller without cutting it. T he answer to the challenge is drawing a bigger line beside the first line so that the one already drawn looks smaller automatically. T he moral of the story is that in order to win over others, you don’t necessarily need to cut them down. Instead, you can make yourself bigger by being better at the job or earning credibility fairly. Competition is inevitable, but to outshine others, one way is to do a better job or advance yourself by learning and demonstrating skills. Some people resort to unfair means. T hey throw colleagues, take credit for others’ work, gossip, backbite, go out of their way to please the bosses and do favours outside of work to earn favours at work, etc. When many employees at work take this approach, the culture of the place becomes toxic over time where it is hard for people to trust each other and contribute to a team environment. Some workers either get frustrated and disengaged and ‘quietly quit’, that is, they stop caring about work without actually quitting and do the bare minimum to not get fired. Some others simply leave. But quitting is not an option for everyone, especially when their income supports the family. T here are extreme scenarios where people have ended their lives or suffered chronic mental or other health problems because they are unable to cope. Because job hopping is not easy and not always a solution for everyone, changing the toxic culture is important. A human resources department that truly supports employees and their well-being, a strong leadership and psychological safety at work that allows employees to speak up when they see something wrong without the fear of being reprimanded are some important prerequisites to achieve a work culture that is conducive to equitable growth opportunities for all. Such a work environment would also make the organisation productive. Which of these is NOT a consequence of fierce competition at workplace?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/78_1.png",
+     "w": 176,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/78_2.png",
+     "w": 281,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/78_3.png",
+     "w": 66,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/78_4.png",
+     "w": 250,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Mental health problems",
+    "Rising one’s voice against unfairness",
+    "Suicides",
+    "Doing the bare minimum required"
+   ]
+  },
+  {
+   "n": 79,
+   "section": "Test of English Language and Comprehension",
+   "qno": 19,
+   "qid": "630680256574",
+   "page": 30,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/79.png",
+    "w": 690,
+    "h": 669
+   },
+   "stem_text": "Comprehension: Read the given passage and answer the questions that follow. No matter where you work, sometimes subtle and sometimes very obvious competition is a part and parcel of workplaces. In an environment where most workers are seeking good appraisals, awards, promotions and reputation, fairness is not always on the minds of those competing with each other. I recall a story in elementary school about how to make a line smaller without cutting it. T he answer to the challenge is drawing a bigger line beside the first line so that the one already drawn looks smaller automatically. T he moral of the story is that in order to win over others, you don’t necessarily need to cut them down. Instead, you can make yourself bigger by being better at the job or earning credibility fairly. Competition is inevitable, but to outshine others, one way is to do a better job or advance yourself by learning and demonstrating skills. Some people resort to unfair means. T hey throw colleagues, take credit for others’ work, gossip, backbite, go out of their way to please the bosses and do favours outside of work to earn favours at work, etc. When many employees at work take this approach, the culture of the place becomes toxic over time where it is hard for people to trust each other and contribute to a team environment. Some workers either get frustrated and disengaged and ‘quietly quit’, that is, they stop caring about work without actually quitting and do the bare minimum to not get fired. Some others simply leave. But quitting is not an option for everyone, especially when their income supports the family. T here are extreme scenarios where people have ended their lives or suffered chronic mental or other health problems because they are unable to cope. Because job hopping is not easy and not always a solution for everyone, changing the toxic culture is important. A human resources department that truly supports employees and their well-being, a strong leadership and psychological safety at work that allows employees to speak up when they see something wrong without the fear of being reprimanded are some important prerequisites to achieve a work culture that is conducive to equitable growth opportunities for all. Such a work environment would also make the organisation productive. Which of the following would the writer NOT agree with?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/79_1.png",
+     "w": 379,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/79_2.png",
+     "w": 312,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/79_3.png",
+     "w": 404,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/79_4.png",
+     "w": 340,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Equal opportunity for everyone to prove themselves",
+    "Freedom of speech essential at workplace",
+    "Not let personal preferences interfere in official matters",
+    "Allowing bosses to have personal preferences"
+   ]
+  },
+  {
+   "n": 80,
+   "section": "Test of English Language and Comprehension",
+   "qno": 20,
+   "qid": "630680256575",
+   "page": 31,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/80.png",
+    "w": 690,
+    "h": 669
+   },
+   "stem_text": "Comprehension: Read the given passage and answer the questions that follow. No matter where you work, sometimes subtle and sometimes very obvious competition is a part and parcel of workplaces. In an environment where most workers are seeking good appraisals, awards, promotions and reputation, fairness is not always on the minds of those competing with each other. I recall a story in elementary school about how to make a line smaller without cutting it. T he answer to the challenge is drawing a bigger line beside the first line so that the one already drawn looks smaller automatically. T he moral of the story is that in order to win over others, you don’t necessarily need to cut them down. Instead, you can make yourself bigger by being better at the job or earning credibility fairly. Competition is inevitable, but to outshine others, one way is to do a better job or advance yourself by learning and demonstrating skills. Some people resort to unfair means. T hey throw colleagues, take credit for others’ work, gossip, backbite, go out of their way to please the bosses and do favours outside of work to earn favours at work, etc. When many employees at work take this approach, the culture of the place becomes toxic over time where it is hard for people to trust each other and contribute to a team environment. Some workers either get frustrated and disengaged and ‘quietly quit’, that is, they stop caring about work without actually quitting and do the bare minimum to not get fired. Some others simply leave. But quitting is not an option for everyone, especially when their income supports the family. T here are extreme scenarios where people have ended their lives or suffered chronic mental or other health problems because they are unable to cope. Because job hopping is not easy and not always a solution for everyone, changing the toxic culture is important. A human resources department that truly supports employees and their well-being, a strong leadership and psychological safety at work that allows employees to speak up when they see something wrong without the fear of being reprimanded are some important prerequisites to achieve a work culture that is conducive to equitable growth opportunities for all. Such a work environment would also make the organisation productive. Select the option that describes the type of this passage.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/80_1.png",
+     "w": 71,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/80_2.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/80_3.png",
+     "w": 114,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/80_4.png",
+     "w": 82,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Narrative",
+    "Persuasive",
+    "Argumentative",
+    "Expository"
+   ]
+  },
+  {
+   "n": 81,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 1,
+   "qid": "630680256589",
+   "page": 31,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/81.png",
+    "w": 350,
+    "h": 72
+   },
+   "stem_text": "दिदिए गए शब्दोंदों मेंमें सेे उचिचित तद्भव शब्द सेे वाक्य पूूणर्ण करेंरें- मनुुष्य कीकी सर्वोर्वोत्तम ______ उसकेे अच्छेे कमर्म हैंहैं।",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/81_1.png",
+     "w": 41,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/81_2.png",
+     "w": 27,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/81_3.png",
+     "w": 27,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/81_4.png",
+     "w": 33,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "पृृच्छन",
+    "पूँूँजी",
+    "पुंुंज",
+    "पुुच्छ"
+   ]
+  },
+  {
+   "n": 82,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 2,
+   "qid": "630680256578",
+   "page": 32,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/82.png",
+    "w": 562,
+    "h": 32
+   },
+   "stem_text": "दूसरोंरों केे (सुुख केे) लिलिए अपनेे सुुखोंखों का त्याग।’ दिदिए गए वाक्यांयांंश केे लिलिए एक शब्द होगा--",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/82_1.png",
+     "w": 58,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/82_2.png",
+     "w": 58,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/82_3.png",
+     "w": 60,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/82_4.png",
+     "w": 61,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "आत्मग्रााही",
+    "आत्मघात",
+    "आत्मोसगर्ग",
+    "आत्मोकषर्ष"
+   ]
+  },
+  {
+   "n": 83,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 3,
+   "qid": "630680256585",
+   "page": 32,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/83.png",
+    "w": 374,
+    "h": 72
+   },
+   "stem_text": "‘तो पर वारौंरौं उरबसी, सुुनुु राधिधिकेे सुुजान। तूू मोहन केे उर बसी, ह्वैै उरबसी समान॥’ दोहेे मेंमें अलंंकार हैै-",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/83_1.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/83_2.png",
+     "w": 101,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/83_3.png",
+     "w": 82,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/83_4.png",
+     "w": 99,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "यमक अलंंकार",
+    "अनुुप्राास अलंंकार",
+    "श्लेेष अलंंकार",
+    "वक्रोोक्तिक्ति अलंंकार"
+   ]
+  },
+  {
+   "n": 84,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 4,
+   "qid": "630680256588",
+   "page": 32,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/84.png",
+    "w": 297,
+    "h": 31
+   },
+   "stem_text": "निनिम्न मेंमें सेे कौन-सा विविलोम युुग्म असुुमेेलिलित हैै-",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/84_1.png",
+     "w": 89,
+     "h": 26
+    },
+    {
+     "src": "img/2023-06-25-s2/84_2.png",
+     "w": 72,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/84_3.png",
+     "w": 84,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/84_4.png",
+     "w": 78,
+     "h": 26
+    }
+   ],
+   "option_text": [
+    "सुुगतिति – दुगर्गतिति",
+    "सौम्य – उग्र",
+    "सृृजन – रचना",
+    "सृृष्टिष्टि – प्रलय"
+   ]
+  },
+  {
+   "n": 85,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 5,
+   "qid": "630680256576",
+   "page": 32,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/85.png",
+    "w": 362,
+    "h": 32
+   },
+   "stem_text": "वाक्य विविन्यास कीकी दृष्टिष्टि सेे शुद्ध वाक्य का चयन कीकीजिजिए--",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/85_1.png",
+     "w": 299,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/85_2.png",
+     "w": 300,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/85_3.png",
+     "w": 299,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/85_4.png",
+     "w": 299,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "बाल गोपाल केे सिसिर पर घुँुँघरालेे कुंुंतल देे रहेे हैंहैं शोभा।",
+    "बाल गोपाल केे सिसिर पर घुँुँघरालेे कुंुंतल शोभा देे रहेे हैंहैं।",
+    "देे रहेे हैंहैं शोभा घुँुँघरालेे कुंुंतल बाल गोपाल केे सिसिर पर।",
+    "शोभा देे रहेे हैंहैं बाल गोपाल केे सिसिर पर घुँुँघरालेे कुंुंतल।"
+   ]
+  },
+  {
+   "n": 86,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 6,
+   "qid": "630680256586",
+   "page": 33,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/86.png",
+    "w": 266,
+    "h": 32
+   },
+   "stem_text": "निनिम्न मेंमें सेे शुद्ध मुुहावरेे का चयन कीकीजिजिए-",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/86_1.png",
+     "w": 119,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/86_2.png",
+     "w": 120,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/86_3.png",
+     "w": 113,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/86_4.png",
+     "w": 115,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "मुँुँह मेंमें पानी भर आना",
+    "मुँुँह मेंमें स्वाद भर आना",
+    "मुँुँह मेंमें लार भर आना",
+    "मुँुँह मेंमें थूूक भर आना"
+   ]
+  },
+  {
+   "n": 87,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 7,
+   "qid": "630680256584",
+   "page": 33,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/87.png",
+    "w": 466,
+    "h": 31
+   },
+   "stem_text": "‘बाजिजि बली रघुुबंंसिसिन केे मनोंनों सूूरज केे रथ चूूमन चाहैंहैं।’ पंंक्तिक्ति मेंमें अलंंकार हैै-",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/87_1.png",
+     "w": 39,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/87_2.png",
+     "w": 33,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/87_3.png",
+     "w": 45,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/87_4.png",
+     "w": 37,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "रूपक",
+    "संंदेेह",
+    "उत्प्रेेक्षाा",
+    "प्रतीप"
+   ]
+  },
+  {
+   "n": 88,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 8,
+   "qid": "630680256581",
+   "page": 33,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/88.png",
+    "w": 197,
+    "h": 30
+   },
+   "stem_text": "‘उल्लंंघन’ का संंधिधि-विविच्छेेद हैै-",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/88_1.png",
+     "w": 73,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/88_2.png",
+     "w": 71,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/88_3.png",
+     "w": 83,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/88_4.png",
+     "w": 74,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "उत्् + लंंघन",
+    "उद्् + लंंघन",
+    "उल्ल + अंंघन",
+    "उल्् + लंंघन"
+   ]
+  },
+  {
+   "n": 89,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 9,
+   "qid": "630680256583",
+   "page": 33,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/89.png",
+    "w": 222,
+    "h": 30
+   },
+   "stem_text": "‘गिगिरहकट’ का समास-विविग्रह होगा-",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/89_1.png",
+     "w": 117,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/89_2.png",
+     "w": 117,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/89_3.png",
+     "w": 141,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/89_4.png",
+     "w": 111,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "गिगिरह का काटनेेवाला",
+    "गिगिरह को काटनेेवाला",
+    "गिगिरह केे लिलिए काटनेेवाला",
+    "गिगिरह सेे काटनेेवाला"
+   ]
+  },
+  {
+   "n": 90,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 10,
+   "qid": "630680256577",
+   "page": 34,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/90.png",
+    "w": 362,
+    "h": 32
+   },
+   "stem_text": "वाक्य विविन्यास कीकी दृष्टिष्टि सेे शुद्ध वाक्य का चयन कीकीजिजिए--",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/90_1.png",
+     "w": 399,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/90_2.png",
+     "w": 399,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/90_3.png",
+     "w": 399,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/90_4.png",
+     "w": 399,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "तुुम्हारेे पड़ोसी एक मात्र व्यक्तिक्ति हैंहैं इस समय तुुम्हारी सहायता करनेे वालेे।",
+    "एक मात्र व्यक्तिक्ति हैंहैं इस समय तुुम्हारेे पड़ोसी तुुम्हारी सहायता करनेे वालेे।",
+    "तुुम्हारी सहायता करनेे वालेे तुुम्हारेे पड़ोसी एक मात्र व्यक्तिक्ति हैंहैं इस समय।",
+    "इस समय तुुम्हारेे पड़ोसी तुुम्हारी सहायता करनेे वालेे एक मात्र व्यक्तिक्ति हैंहैं।"
+   ]
+  },
+  {
+   "n": 91,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 11,
+   "qid": "630680256580",
+   "page": 34,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/91.png",
+    "w": 680,
+    "h": 92
+   },
+   "stem_text": "दिदिए गए शब्दोंदों मेंमें सेे सर्वोर्वोचिचित शब्द सेे वाक्य का रिरिक्त स्थाान पूूणर्ण करेंरें-- पुुरानी ‘कथा’ कीकी एक ______ विविशेषता श्राावयियिता-श्रोोता अथवा किकिस्सागो और किकिस्सा सुुननेे वालेे कीकी आमनेे- सामनेे विविद्यमानता होती थी।",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/91_1.png",
+     "w": 47,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/91_2.png",
+     "w": 66,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/91_3.png",
+     "w": 69,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/91_4.png",
+     "w": 54,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "सामान्य",
+    "आकस्मिस्मिस्मिक",
+    "अनावश्यक",
+    "अनिनिवायर्य"
+   ]
+  },
+  {
+   "n": 92,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 12,
+   "qid": "630680256587",
+   "page": 34,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/92.png",
+    "w": 281,
+    "h": 31
+   },
+   "stem_text": "निनिम्न मेंमें सेे शुद्ध लोकोक्तिक्ति का चयन कीकीजिजिए-",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/92_1.png",
+     "w": 276,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/92_2.png",
+     "w": 289,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/92_3.png",
+     "w": 281,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/92_4.png",
+     "w": 280,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "अपनी टाँटाँँग कटेे तो कटेे दूसरोंरों का सगुुन तो बिबिगड़ेे",
+    "अपनी ज़बान कटेे तो कटेे दूसरोंरों का सगुुन तो बिबिगड़ेे",
+    "अपनी गदर्दन कटेे तो कटेे दूसरोंरों का सगुुन तो बिबिगड़ेे",
+    "अपनी नाक कटेे तो कटेे दूसरोंरों का सगुुन तो बिबिगड़ेे"
+   ]
+  },
+  {
+   "n": 93,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 13,
+   "qid": "630680256590",
+   "page": 34,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/93.png",
+    "w": 352,
+    "h": 72
+   },
+   "stem_text": "उचिचित विविदेेशी शब्द सेे दिदिया गया वाक्य पूूणर्ण करेंरें— ______ कीकी ज़िंज़िंज़िंदगी मेंमें कठिठिनाईयाँयाँँ बहुत अधिधिक होती हैंहैं।",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/93_1.png",
+     "w": 39,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/93_2.png",
+     "w": 25,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/93_3.png",
+     "w": 42,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/93_4.png",
+     "w": 58,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "स्त्रिस्त्रिस्त्रियोंयों",
+    "नारी",
+    "औरतोंतों",
+    "महिहिलाओं"
+   ]
+  },
+  {
+   "n": 94,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 14,
+   "qid": "630680256582",
+   "page": 35,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/94.png",
+    "w": 157,
+    "h": 30
+   },
+   "stem_text": "‘यथाशीघ्र’ मेंमें समास हैै-",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/94_1.png",
+     "w": 110,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/94_2.png",
+     "w": 88,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/94_3.png",
+     "w": 68,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/94_4.png",
+     "w": 87,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "अव्ययीभाव समास",
+    "बहुव्रीीहिहि समास",
+    "द्विद्विगुु समास",
+    "तत्पुुरुष समास"
+   ]
+  },
+  {
+   "n": 95,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 15,
+   "qid": "630680256579",
+   "page": 35,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/95.png",
+    "w": 272,
+    "h": 70
+   },
+   "stem_text": "जो आँँखोंखों सेे संंबंंधिधित हो।’ दिदिए गए वाक्यांयांंश केे लिलिए एक शब्द होगा--",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/95_1.png",
+     "w": 37,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/95_2.png",
+     "w": 35,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/95_3.png",
+     "w": 44,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/95_4.png",
+     "w": 42,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "नेेत्रांत्रांंत",
+    "आँँखा",
+    "आखत",
+    "चाक्षुुष"
+   ]
+  },
+  {
+   "n": 96,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 16,
+   "qid": "630680256595",
+   "page": 36,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/96.png",
+    "w": 689,
+    "h": 488
+   },
+   "stem_text": "Comprehension: निनिम्नलिलिखिखित गद्यांद्यांंश को ध्यानपूूवर्वक पढ़िढ़िए और प्रश्नोंश्नों केे उत्तर दीदीजिजिए। 1929 कीकी अमरीका कीकी आर्थिर्थिर्थिक मंंदीदी सेे वहाँहाँँ और दूसरेे पूँूँजीवादीदी देेशोंशों मेंमें भी उत्पादन और विविदेेशी व्याापार मेंमें बहुत बड़ी गिगिरावट आयी। जनता कीकी आर्थिर्थिर्थिक स्थिस्थितिति खराब हो गई और बड़ेे पैैमानेे पर बेेरोज़गारी फैैली। दूसरी ओर सोविवियत संंघ मेंमें गिगिरावट ही नहींहीं आई बल्किल्किल्कि 1929 और 1936 केे बीच पहली दो पंंचवर्षीर्षीय योजनाओं सेे सोविवियत संंघ का औद्योोगिगिक उत्पादन चार गुुना सेे भी अधिधिक हो गया। विविश्वव्याापी मंंदीदी केे कारण पूँूँजीवादीदी प्रणाली बदनाम हो गई और लोगोंगों का ध्यान मार्क्ससर्क्सवाद, समाजवाद और आर्थिर्थिर्थिक योजना केे विविचार कीकी ओर गया। जनता खासकर युुवक, मज़दूर और किकिसान समाजवादीदी विविचारोंरों कीकी ओर खिंखिंखिंचनेे लगेे। राष्ट्रीीय आंंदोलन केे आरम्भिम्भिक दिदिनोंनों सेे ही उनका झुुकाव निनिधर्धन जनता कीकी ओर था। 1917 कीकी रुसी क्रांक्रांंतिति केे प्रभाव सेे , राजनीतितिक मंंच पर गाँगाँँधीजी केे उदय सेे, तथा दूसरेे और तीसरेे दशकोंकों मेंमें शक्तिक्तिशाली वामपंंथी गुुटोंटों केे बननेे सेे यह प्रवृृत्तित्ति और मज़बूूत हुई। कांकांंग्रेेस नेे कराची अधिधिवेेशन मेंमें जवाहरलाल नेेहरू केे आग्रह पर एक प्रस्ताव पारिरित किकिया। प्रस्ताव मेंमें जनता को मूूल नागरिरिक अधिधिकारोंरों, जातिति, पंंथ, लिंलिंलिंग केे भेेद केे बिबिना क़ानूून केे आगेे सबकीकी समानता, सावर्वभौमिमिक बालिलिग़ मताधिधिकार केे आधार पर चुुनाव तथा मुुफ्त और अनिनिवायर्य प्रााथमिमिक शिशिक्षाा कीकी ज़मानत दीदी गई थी। लगान व मालगुुज़ारी मेंमें काफीफी कमी, लाभहीन जोतोंतों केे लिलिए लगान माफीफी, खेेतितिहरोंरों केे क़र्ज़ोंर्ज़ों मेंमें तथा सूूदखोरोंरों केे निनियंंत्रण सेे राहत, जीवनयापन योग्य-मज़दूरी समेेत मज़दूरोंरों केे लिलिए बेेहतर दशाओं, महिहिला मज़दूरोंरों केे लिलिए काम केे सीमिमित घंंटोंटों और सुुरक्षाा, मज़दूरोंरों तथा किकिसानोंनों केे लिलिए संंगठिठित होनेे और यूूनिनियन बनानेे केे अधिधिकार तथा प्रमुुख उद्योोगोंगों, खदानोंनों और यातायात केे साधनोंनों पर राज्य का स्वामिमित्त्व या निनियंंत्रण जैैसेे वादेे भी इस प्रस्ताव मेंमें किकिए गए थेे। 1934 मेंमें आचायर्य नरेंरेंद्र देेव तथा जयप्रकाश नारायण केे नेेतृृत्त्व मेंमें ‘कांकांंग्रेेस समाजवादीदी पार्टीर्टी’ कीकी स्थाापना हुई। 1939 मेंमें सुुभाषचंंद्र बोस नेे ‘फॉरवडर्ड ब्लॉक’ कीकी स्थाापना कीकी। कांकांंग्रेेस केे कराची अधिधिवेेशन केे संंदभर्भ मेंमें असत्य हैै-",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/96_1.png",
+     "w": 415,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/96_2.png",
+     "w": 441,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/96_3.png",
+     "w": 365,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/96_4.png",
+     "w": 495,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "जनता को मुुफ्त एवंं अनिनिवायर्य शिशिक्षाा मुुहैैया करानेे का आश्वाासन दिदिया गया।",
+    "महिहिलाओं तथा पुुरुषोंषों केे लिलिए भिभिन्न-भिभिन्न क़ानूून बनायेे जानेे को मान्यता दीदी गई।",
+    "इसमेंमें जनता को मूूल अधिधिकार प्रदान करनेे का प्रस्ताव रखा गया।",
+    "सावर्वभौमिमिक बालिलिग मताधिधिकार केे आधार पर चुुनाव करायेे जानेे का प्रस्ताव पारिरित हुआ।"
+   ]
+  },
+  {
+   "n": 97,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 17,
+   "qid": "630680256593",
+   "page": 37,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/97.png",
+    "w": 689,
+    "h": 485
+   },
+   "stem_text": "Comprehension: निनिम्नलिलिखिखित गद्यांद्यांंश को ध्यानपूूवर्वक पढ़िढ़िए और प्रश्नोंश्नों केे उत्तर दीदीजिजिए। 1929 कीकी अमरीका कीकी आर्थिर्थिर्थिक मंंदीदी सेे वहाँहाँँ और दूसरेे पूँूँजीवादीदी देेशोंशों मेंमें भी उत्पादन और विविदेेशी व्याापार मेंमें बहुत बड़ी गिगिरावट आयी। जनता कीकी आर्थिर्थिर्थिक स्थिस्थितिति खराब हो गई और बड़ेे पैैमानेे पर बेेरोज़गारी फैैली। दूसरी ओर सोविवियत संंघ मेंमें गिगिरावट ही नहींहीं आई बल्किल्किल्कि 1929 और 1936 केे बीच पहली दो पंंचवर्षीर्षीय योजनाओं सेे सोविवियत संंघ का औद्योोगिगिक उत्पादन चार गुुना सेे भी अधिधिक हो गया। विविश्वव्याापी मंंदीदी केे कारण पूँूँजीवादीदी प्रणाली बदनाम हो गई और लोगोंगों का ध्यान मार्क्ससर्क्सवाद, समाजवाद और आर्थिर्थिर्थिक योजना केे विविचार कीकी ओर गया। जनता खासकर युुवक, मज़दूर और किकिसान समाजवादीदी विविचारोंरों कीकी ओर खिंखिंखिंचनेे लगेे। राष्ट्रीीय आंंदोलन केे आरम्भिम्भिक दिदिनोंनों सेे ही उनका झुुकाव निनिधर्धन जनता कीकी ओर था। 1917 कीकी रुसी क्रांक्रांंतिति केे प्रभाव सेे , राजनीतितिक मंंच पर गाँगाँँधीजी केे उदय सेे, तथा दूसरेे और तीसरेे दशकोंकों मेंमें शक्तिक्तिशाली वामपंंथी गुुटोंटों केे बननेे सेे यह प्रवृृत्तित्ति और मज़बूूत हुई। कांकांंग्रेेस नेे कराची अधिधिवेेशन मेंमें जवाहरलाल नेेहरू केे आग्रह पर एक प्रस्ताव पारिरित किकिया। प्रस्ताव मेंमें जनता को मूूल नागरिरिक अधिधिकारोंरों, जातिति, पंंथ, लिंलिंलिंग केे भेेद केे बिबिना क़ानूून केे आगेे सबकीकी समानता, सावर्वभौमिमिक बालिलिग़ मताधिधिकार केे आधार पर चुुनाव तथा मुुफ्त और अनिनिवायर्य प्रााथमिमिक शिशिक्षाा कीकी ज़मानत दीदी गई थी। लगान व मालगुुज़ारी मेंमें काफीफी कमी, लाभहीन जोतोंतों केे लिलिए लगान माफीफी, खेेतितिहरोंरों केे क़र्ज़ोंर्ज़ों मेंमें तथा सूूदखोरोंरों केे निनियंंत्रण सेे राहत, जीवनयापन योग्य-मज़दूरी समेेत मज़दूरोंरों केे लिलिए बेेहतर दशाओं, महिहिला मज़दूरोंरों केे लिलिए काम केे सीमिमित घंंटोंटों और सुुरक्षाा, मज़दूरोंरों तथा किकिसानोंनों केे लिलिए संंगठिठित होनेे और यूूनिनियन बनानेे केे अधिधिकार तथा प्रमुुख उद्योोगोंगों, खदानोंनों और यातायात केे साधनोंनों पर राज्य का स्वामिमित्त्व या निनियंंत्रण जैैसेे वादेे भी इस प्रस्ताव मेंमें किकिए गए थेे। 1934 मेंमें आचायर्य नरेंरेंद्र देेव तथा जयप्रकाश नारायण केे नेेतृृत्त्व मेंमें ‘कांकांंग्रेेस समाजवादीदी पार्टीर्टी’ कीकी स्थाापना हुई। 1939 मेंमें सुुभाषचंंद्र बोस नेे ‘फॉरवडर्ड ब्लॉक’ कीकी स्थाापना कीकी। फॉरवडर्ड ब्लॉक कीकी स्थाापना कब और किकिसनेे कीकी?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/97_1.png",
+     "w": 142,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/97_2.png",
+     "w": 159,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/97_3.png",
+     "w": 152,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/97_4.png",
+     "w": 134,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "1934, आचायर्य नरेंरेंद्र देेव",
+    "1917, जयप्रकाश नारायण",
+    "1931, जवाहरलाल नेेहरू",
+    "1939, सुुभाषचंंद्र बोस"
+   ]
+  },
+  {
+   "n": 98,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 18,
+   "qid": "630680256594",
+   "page": 38,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/98.png",
+    "w": 689,
+    "h": 489
+   },
+   "stem_text": "Comprehension: निनिम्नलिलिखिखित गद्यांद्यांंश को ध्यानपूूवर्वक पढ़िढ़िए और प्रश्नोंश्नों केे उत्तर दीदीजिजिए। 1929 कीकी अमरीका कीकी आर्थिर्थिर्थिक मंंदीदी सेे वहाँहाँँ और दूसरेे पूँूँजीवादीदी देेशोंशों मेंमें भी उत्पादन और विविदेेशी व्याापार मेंमें बहुत बड़ी गिगिरावट आयी। जनता कीकी आर्थिर्थिर्थिक स्थिस्थितिति खराब हो गई और बड़ेे पैैमानेे पर बेेरोज़गारी फैैली। दूसरी ओर सोविवियत संंघ मेंमें गिगिरावट ही नहींहीं आई बल्किल्किल्कि 1929 और 1936 केे बीच पहली दो पंंचवर्षीर्षीय योजनाओं सेे सोविवियत संंघ का औद्योोगिगिक उत्पादन चार गुुना सेे भी अधिधिक हो गया। विविश्वव्याापी मंंदीदी केे कारण पूँूँजीवादीदी प्रणाली बदनाम हो गई और लोगोंगों का ध्यान मार्क्ससर्क्सवाद, समाजवाद और आर्थिर्थिर्थिक योजना केे विविचार कीकी ओर गया। जनता खासकर युुवक, मज़दूर और किकिसान समाजवादीदी विविचारोंरों कीकी ओर खिंखिंखिंचनेे लगेे। राष्ट्रीीय आंंदोलन केे आरम्भिम्भिक दिदिनोंनों सेे ही उनका झुुकाव निनिधर्धन जनता कीकी ओर था। 1917 कीकी रुसी क्रांक्रांंतिति केे प्रभाव सेे , राजनीतितिक मंंच पर गाँगाँँधीजी केे उदय सेे, तथा दूसरेे और तीसरेे दशकोंकों मेंमें शक्तिक्तिशाली वामपंंथी गुुटोंटों केे बननेे सेे यह प्रवृृत्तित्ति और मज़बूूत हुई। कांकांंग्रेेस नेे कराची अधिधिवेेशन मेंमें जवाहरलाल नेेहरू केे आग्रह पर एक प्रस्ताव पारिरित किकिया। प्रस्ताव मेंमें जनता को मूूल नागरिरिक अधिधिकारोंरों, जातिति, पंंथ, लिंलिंलिंग केे भेेद केे बिबिना क़ानूून केे आगेे सबकीकी समानता, सावर्वभौमिमिक बालिलिग़ मताधिधिकार केे आधार पर चुुनाव तथा मुुफ्त और अनिनिवायर्य प्रााथमिमिक शिशिक्षाा कीकी ज़मानत दीदी गई थी। लगान व मालगुुज़ारी मेंमें काफीफी कमी, लाभहीन जोतोंतों केे लिलिए लगान माफीफी, खेेतितिहरोंरों केे क़र्ज़ोंर्ज़ों मेंमें तथा सूूदखोरोंरों केे निनियंंत्रण सेे राहत, जीवनयापन योग्य-मज़दूरी समेेत मज़दूरोंरों केे लिलिए बेेहतर दशाओं, महिहिला मज़दूरोंरों केे लिलिए काम केे सीमिमित घंंटोंटों और सुुरक्षाा, मज़दूरोंरों तथा किकिसानोंनों केे लिलिए संंगठिठित होनेे और यूूनिनियन बनानेे केे अधिधिकार तथा प्रमुुख उद्योोगोंगों, खदानोंनों और यातायात केे साधनोंनों पर राज्य का स्वामिमित्त्व या निनियंंत्रण जैैसेे वादेे भी इस प्रस्ताव मेंमें किकिए गए थेे। 1934 मेंमें आचायर्य नरेंरेंद्र देेव तथा जयप्रकाश नारायण केे नेेतृृत्त्व मेंमें ‘कांकांंग्रेेस समाजवादीदी पार्टीर्टी’ कीकी स्थाापना हुई। 1939 मेंमें सुुभाषचंंद्र बोस नेे ‘फॉरवडर्ड ब्लॉक’ कीकी स्थाापना कीकी। मार्क्ससर्क्सवाद और समाजवाद कीकी ओर लोगोंगों केे उन्मुुख होनेे का कारण निनिम्न मेंमें सेे नहींहीं था--",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/98_1.png",
+     "w": 376,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/98_2.png",
+     "w": 392,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/98_3.png",
+     "w": 344,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/98_4.png",
+     "w": 436,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "1929 और 1936 कीकी रूस कीकी पंंचवर्षीर्षीय योजनाओं कीकी सफलता।",
+    "मंंदीदी केे बावजूूद भी रूस केे औद्योोगिगिक उत्पादन मेंमें चार गुुना तक वृृद्धिद्धि।",
+    "सोविवियत संंघ पर 1929 कीकी अर्थिर्थिर्थिक मंंदीदी का प्रभाव न पड़ना।",
+    "विविश्वव्याापी मंंदीदी केे दौरान पूँूँजीवादीदी व्यवस्थाा कीकी उपलब्धिब्धियोंयों का उजागर होना।"
+   ]
+  },
+  {
+   "n": 99,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 19,
+   "qid": "630680256596",
+   "page": 39,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/99.png",
+    "w": 689,
+    "h": 489
+   },
+   "stem_text": "Comprehension: निनिम्नलिलिखिखित गद्यांद्यांंश को ध्यानपूूवर्वक पढ़िढ़िए और प्रश्नोंश्नों केे उत्तर दीदीजिजिए। 1929 कीकी अमरीका कीकी आर्थिर्थिर्थिक मंंदीदी सेे वहाँहाँँ और दूसरेे पूँूँजीवादीदी देेशोंशों मेंमें भी उत्पादन और विविदेेशी व्याापार मेंमें बहुत बड़ी गिगिरावट आयी। जनता कीकी आर्थिर्थिर्थिक स्थिस्थितिति खराब हो गई और बड़ेे पैैमानेे पर बेेरोज़गारी फैैली। दूसरी ओर सोविवियत संंघ मेंमें गिगिरावट ही नहींहीं आई बल्किल्किल्कि 1929 और 1936 केे बीच पहली दो पंंचवर्षीर्षीय योजनाओं सेे सोविवियत संंघ का औद्योोगिगिक उत्पादन चार गुुना सेे भी अधिधिक हो गया। विविश्वव्याापी मंंदीदी केे कारण पूँूँजीवादीदी प्रणाली बदनाम हो गई और लोगोंगों का ध्यान मार्क्ससर्क्सवाद, समाजवाद और आर्थिर्थिर्थिक योजना केे विविचार कीकी ओर गया। जनता खासकर युुवक, मज़दूर और किकिसान समाजवादीदी विविचारोंरों कीकी ओर खिंखिंखिंचनेे लगेे। राष्ट्रीीय आंंदोलन केे आरम्भिम्भिक दिदिनोंनों सेे ही उनका झुुकाव निनिधर्धन जनता कीकी ओर था। 1917 कीकी रुसी क्रांक्रांंतिति केे प्रभाव सेे , राजनीतितिक मंंच पर गाँगाँँधीजी केे उदय सेे, तथा दूसरेे और तीसरेे दशकोंकों मेंमें शक्तिक्तिशाली वामपंंथी गुुटोंटों केे बननेे सेे यह प्रवृृत्तित्ति और मज़बूूत हुई। कांकांंग्रेेस नेे कराची अधिधिवेेशन मेंमें जवाहरलाल नेेहरू केे आग्रह पर एक प्रस्ताव पारिरित किकिया। प्रस्ताव मेंमें जनता को मूूल नागरिरिक अधिधिकारोंरों, जातिति, पंंथ, लिंलिंलिंग केे भेेद केे बिबिना क़ानूून केे आगेे सबकीकी समानता, सावर्वभौमिमिक बालिलिग़ मताधिधिकार केे आधार पर चुुनाव तथा मुुफ्त और अनिनिवायर्य प्रााथमिमिक शिशिक्षाा कीकी ज़मानत दीदी गई थी। लगान व मालगुुज़ारी मेंमें काफीफी कमी, लाभहीन जोतोंतों केे लिलिए लगान माफीफी, खेेतितिहरोंरों केे क़र्ज़ोंर्ज़ों मेंमें तथा सूूदखोरोंरों केे निनियंंत्रण सेे राहत, जीवनयापन योग्य-मज़दूरी समेेत मज़दूरोंरों केे लिलिए बेेहतर दशाओं, महिहिला मज़दूरोंरों केे लिलिए काम केे सीमिमित घंंटोंटों और सुुरक्षाा, मज़दूरोंरों तथा किकिसानोंनों केे लिलिए संंगठिठित होनेे और यूूनिनियन बनानेे केे अधिधिकार तथा प्रमुुख उद्योोगोंगों, खदानोंनों और यातायात केे साधनोंनों पर राज्य का स्वामिमित्त्व या निनियंंत्रण जैैसेे वादेे भी इस प्रस्ताव मेंमें किकिए गए थेे। 1934 मेंमें आचायर्य नरेंरेंद्र देेव तथा जयप्रकाश नारायण केे नेेतृृत्त्व मेंमें ‘कांकांंग्रेेस समाजवादीदी पार्टीर्टी’ कीकी स्थाापना हुई। 1939 मेंमें सुुभाषचंंद्र बोस नेे ‘फॉरवडर्ड ब्लॉक’ कीकी स्थाापना कीकी। कराची अधिधिवेेशन मेंमें किकिसानोंनों तथा मज़दूरोंरों केे लिलिए पारिरित किकियेे गयेे प्रस्तावोंवों केे संंबंंध मेंमें असत्य हैै-",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/99_1.png",
+     "w": 356,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/99_2.png",
+     "w": 668,
+     "h": 45
+    },
+    {
+     "src": "img/2023-06-25-s2/99_3.png",
+     "w": 525,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/99_4.png",
+     "w": 612,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "लगान व मालगुुज़ारी मेंमें काफीफी कमी करनेे का प्रस्ताव रखा गया।",
+    "2. मज़दूरोंरों केे लिलिए न्यूूनतम मज़दूरी सहिहित कायर्य करनेे कीकी बेेहतर दशा और वातावरण प्रदान किकियेे जानेे का प्रस्ताव रखा गया।",
+    "लाभहीन तथा बंंजर जोतोंतों केे लिलिए भी समान लगान निनिर्धाार्धारिरित किकियेे जानेे का प्रस्ताव रखा गया।",
+    "मज़दूरोंरों तथा किकिसानोंनों केे संंगठनोंनों को उनकेे हिहित मेंमें कायर्य करनेे कीकी स्वतंंत्रता प्रदान करनेे का प्रस्ताव रखा गया।"
+   ]
+  },
+  {
+   "n": 100,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 20,
+   "qid": "630680256592",
+   "page": 40,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/100.png",
+    "w": 689,
+    "h": 489
+   },
+   "stem_text": "Comprehension: निनिम्नलिलिखिखित गद्यांद्यांंश को ध्यानपूूवर्वक पढ़िढ़िए और प्रश्नोंश्नों केे उत्तर दीदीजिजिए। 1929 कीकी अमरीका कीकी आर्थिर्थिर्थिक मंंदीदी सेे वहाँहाँँ और दूसरेे पूँूँजीवादीदी देेशोंशों मेंमें भी उत्पादन और विविदेेशी व्याापार मेंमें बहुत बड़ी गिगिरावट आयी। जनता कीकी आर्थिर्थिर्थिक स्थिस्थितिति खराब हो गई और बड़ेे पैैमानेे पर बेेरोज़गारी फैैली। दूसरी ओर सोविवियत संंघ मेंमें गिगिरावट ही नहींहीं आई बल्किल्किल्कि 1929 और 1936 केे बीच पहली दो पंंचवर्षीर्षीय योजनाओं सेे सोविवियत संंघ का औद्योोगिगिक उत्पादन चार गुुना सेे भी अधिधिक हो गया। विविश्वव्याापी मंंदीदी केे कारण पूँूँजीवादीदी प्रणाली बदनाम हो गई और लोगोंगों का ध्यान मार्क्ससर्क्सवाद, समाजवाद और आर्थिर्थिर्थिक योजना केे विविचार कीकी ओर गया। जनता खासकर युुवक, मज़दूर और किकिसान समाजवादीदी विविचारोंरों कीकी ओर खिंखिंखिंचनेे लगेे। राष्ट्रीीय आंंदोलन केे आरम्भिम्भिक दिदिनोंनों सेे ही उनका झुुकाव निनिधर्धन जनता कीकी ओर था। 1917 कीकी रुसी क्रांक्रांंतिति केे प्रभाव सेे , राजनीतितिक मंंच पर गाँगाँँधीजी केे उदय सेे, तथा दूसरेे और तीसरेे दशकोंकों मेंमें शक्तिक्तिशाली वामपंंथी गुुटोंटों केे बननेे सेे यह प्रवृृत्तित्ति और मज़बूूत हुई। कांकांंग्रेेस नेे कराची अधिधिवेेशन मेंमें जवाहरलाल नेेहरू केे आग्रह पर एक प्रस्ताव पारिरित किकिया। प्रस्ताव मेंमें जनता को मूूल नागरिरिक अधिधिकारोंरों, जातिति, पंंथ, लिंलिंलिंग केे भेेद केे बिबिना क़ानूून केे आगेे सबकीकी समानता, सावर्वभौमिमिक बालिलिग़ मताधिधिकार केे आधार पर चुुनाव तथा मुुफ्त और अनिनिवायर्य प्रााथमिमिक शिशिक्षाा कीकी ज़मानत दीदी गई थी। लगान व मालगुुज़ारी मेंमें काफीफी कमी, लाभहीन जोतोंतों केे लिलिए लगान माफीफी, खेेतितिहरोंरों केे क़र्ज़ोंर्ज़ों मेंमें तथा सूूदखोरोंरों केे निनियंंत्रण सेे राहत, जीवनयापन योग्य-मज़दूरी समेेत मज़दूरोंरों केे लिलिए बेेहतर दशाओं, महिहिला मज़दूरोंरों केे लिलिए काम केे सीमिमित घंंटोंटों और सुुरक्षाा, मज़दूरोंरों तथा किकिसानोंनों केे लिलिए संंगठिठित होनेे और यूूनिनियन बनानेे केे अधिधिकार तथा प्रमुुख उद्योोगोंगों, खदानोंनों और यातायात केे साधनोंनों पर राज्य का स्वामिमित्त्व या निनियंंत्रण जैैसेे वादेे भी इस प्रस्ताव मेंमें किकिए गए थेे। 1934 मेंमें आचायर्य नरेंरेंद्र देेव तथा जयप्रकाश नारायण केे नेेतृृत्त्व मेंमें ‘कांकांंग्रेेस समाजवादीदी पार्टीर्टी’ कीकी स्थाापना हुई। 1939 मेंमें सुुभाषचंंद्र बोस नेे ‘फॉरवडर्ड ब्लॉक’ कीकी स्थाापना कीकी। 1929 कीकी अमरीका कीकी आर्थिर्थिर्थिक मंंदीदी का क्या प्रभाव नहींहीं पड़ा?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/100_1.png",
+     "w": 271,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/100_2.png",
+     "w": 206,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/100_3.png",
+     "w": 358,
+     "h": 25
+    },
+    {
+     "src": "img/2023-06-25-s2/100_4.png",
+     "w": 205,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "बड़ेे पैैमानेे पर बेेरोज़गारी कीकी समस्या उत्पन्न हुई।",
+    "विविदेेशी व्याापार मेंमें भी कमी देेखी गई।",
+    "अमरीका तथा दूसरेे पूँूँजीवादीदी देेशोंशों मेंमें उत्पादन मेंमें गिगिरावट आयी।",
+    "जनता कीकी आर्थिर्थिर्थिक स्थिस्थितिति सुुदृढ़ हुई।"
+   ]
+  },
+  {
+   "n": 101,
+   "section": "Discipline1",
+   "qno": 1,
+   "qid": "630680256670",
+   "page": 40,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/101.png",
+    "w": 680,
+    "h": 26
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/101_1.png",
+     "w": 358,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/101_2.png",
+     "w": 310,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/101_3.png",
+     "w": 260,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/101_4.png",
+     "w": 276,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 102,
+   "section": "Discipline1",
+   "qno": 2,
+   "qid": "630680256637",
+   "page": 41,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/102.png",
+    "w": 679,
+    "h": 28
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/102_1.png",
+     "w": 73,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/102_2.png",
+     "w": 83,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/102_3.png",
+     "w": 56,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/102_4.png",
+     "w": 75,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 103,
+   "section": "Discipline1",
+   "qno": 3,
+   "qid": "630680256672",
+   "page": 41,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/103.png",
+    "w": 680,
+    "h": 42
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/103_1.png",
+     "w": 316,
+     "h": 40
+    },
+    {
+     "src": "img/2023-06-25-s2/103_2.png",
+     "w": 317,
+     "h": 39
+    },
+    {
+     "src": "img/2023-06-25-s2/103_3.png",
+     "w": 316,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/103_4.png",
+     "w": 313,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 104,
+   "section": "Discipline1",
+   "qno": 4,
+   "qid": "630680256642",
+   "page": 41,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/104.png",
+    "w": 679,
+    "h": 45
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/104_1.png",
+     "w": 159,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/104_2.png",
+     "w": 224,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/104_3.png",
+     "w": 148,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/104_4.png",
+     "w": 213,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 105,
+   "section": "Discipline1",
+   "qno": 5,
+   "qid": "630680256619",
+   "page": 42,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/105.png",
+    "w": 338,
+    "h": 37
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/105_1.png",
+     "w": 124,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/105_2.png",
+     "w": 120,
+     "h": 33
+    },
+    {
+     "src": "img/2023-06-25-s2/105_3.png",
+     "w": 122,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/105_4.png",
+     "w": 124,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 106,
+   "section": "Discipline1",
+   "qno": 6,
+   "qid": "630680256612",
+   "page": 42,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/106.png",
+    "w": 677,
+    "h": 30
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/106_1.png",
+     "w": 217,
+     "h": 35
+    },
+    {
+     "src": "img/2023-06-25-s2/106_2.png",
+     "w": 120,
+     "h": 35
+    },
+    {
+     "src": "img/2023-06-25-s2/106_3.png",
+     "w": 109,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/106_4.png",
+     "w": 122,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 107,
+   "section": "Discipline1",
+   "qno": 7,
+   "qid": "630680256660",
+   "page": 42,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/107.png",
+    "w": 681,
+    "h": 39
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/107_1.png",
+     "w": 103,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/107_2.png",
+     "w": 90,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/107_3.png",
+     "w": 116,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/107_4.png",
+     "w": 135,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 108,
+   "section": "Discipline1",
+   "qno": 8,
+   "qid": "630680256626",
+   "page": 43,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/108.png",
+    "w": 500,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/108_1.png",
+     "w": 69,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/108_2.png",
+     "w": 76,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/108_3.png",
+     "w": 53,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/108_4.png",
+     "w": 68,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 109,
+   "section": "Discipline1",
+   "qno": 9,
+   "qid": "630680256615",
+   "page": 43,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/109.png",
+    "w": 675,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/109_1.png",
+     "w": 147,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/109_2.png",
+     "w": 197,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/109_3.png",
+     "w": 163,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/109_4.png",
+     "w": 193,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 110,
+   "section": "Discipline1",
+   "qno": 10,
+   "qid": "630680256661",
+   "page": 43,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/110.png",
+    "w": 675,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/110_1.png",
+     "w": 104,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/110_2.png",
+     "w": 60,
+     "h": 34
+    },
+    {
+     "src": "img/2023-06-25-s2/110_3.png",
+     "w": 82,
+     "h": 38
+    },
+    {
+     "src": "img/2023-06-25-s2/110_4.png",
+     "w": 92,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 111,
+   "section": "Discipline1",
+   "qno": 11,
+   "qid": "630680256668",
+   "page": 44,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/111.png",
+    "w": 677,
+    "h": 32
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/111_1.png",
+     "w": 205,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/111_2.png",
+     "w": 246,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/111_3.png",
+     "w": 239,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/111_4.png",
+     "w": 246,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 112,
+   "section": "Discipline1",
+   "qno": 12,
+   "qid": "630680256597",
+   "page": 44,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/112.png",
+    "w": 224,
+    "h": 57
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/112_1.png",
+     "w": 277,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/112_2.png",
+     "w": 108,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/112_3.png",
+     "w": 239,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/112_4.png",
+     "w": 124,
+     "h": 34
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 113,
+   "section": "Discipline1",
+   "qno": 13,
+   "qid": "630680256685",
+   "page": 44,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/113.png",
+    "w": 523,
+    "h": 37
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/113_1.png",
+     "w": 377,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/113_2.png",
+     "w": 341,
+     "h": 38
+    },
+    {
+     "src": "img/2023-06-25-s2/113_3.png",
+     "w": 266,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/113_4.png",
+     "w": 461,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 114,
+   "section": "Discipline1",
+   "qno": 14,
+   "qid": "630680256632",
+   "page": 45,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/114.png",
+    "w": 674,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/114_1.png",
+     "w": 154,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/114_2.png",
+     "w": 186,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/114_3.png",
+     "w": 228,
+     "h": 34
+    },
+    {
+     "src": "img/2023-06-25-s2/114_4.png",
+     "w": 177,
+     "h": 34
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 115,
+   "section": "Discipline1",
+   "qno": 15,
+   "qid": "630680256617",
+   "page": 45,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/115.png",
+    "w": 600,
+    "h": 37
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/115_1.png",
+     "w": 189,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/115_2.png",
+     "w": 151,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/115_3.png",
+     "w": 180,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/115_4.png",
+     "w": 148,
+     "h": 35
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 116,
+   "section": "Discipline1",
+   "qno": 16,
+   "qid": "630680256643",
+   "page": 45,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/116.png",
+    "w": 680,
+    "h": 25
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/116_1.png",
+     "w": 254,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/116_2.png",
+     "w": 232,
+     "h": 34
+    },
+    {
+     "src": "img/2023-06-25-s2/116_3.png",
+     "w": 283,
+     "h": 34
+    },
+    {
+     "src": "img/2023-06-25-s2/116_4.png",
+     "w": 284,
+     "h": 34
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 117,
+   "section": "Discipline1",
+   "qno": 17,
+   "qid": "630680256610",
+   "page": 46,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/117.png",
+    "w": 678,
+    "h": 29
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/117_1.png",
+     "w": 122,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/117_2.png",
+     "w": 103,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/117_3.png",
+     "w": 153,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/117_4.png",
+     "w": 111,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 118,
+   "section": "Discipline1",
+   "qno": 18,
+   "qid": "630680256602",
+   "page": 46,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/118.png",
+    "w": 533,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/118_1.png",
+     "w": 126,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/118_2.png",
+     "w": 202,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/118_3.png",
+     "w": 69,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/118_4.png",
+     "w": 131,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 119,
+   "section": "Discipline1",
+   "qno": 19,
+   "qid": "630680256647",
+   "page": 46,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/119.png",
+    "w": 680,
+    "h": 43
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/119_1.png",
+     "w": 189,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/119_2.png",
+     "w": 189,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/119_3.png",
+     "w": 240,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/119_4.png",
+     "w": 218,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 120,
+   "section": "Discipline1",
+   "qno": 20,
+   "qid": "630680256622",
+   "page": 47,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/120.png",
+    "w": 680,
+    "h": 26
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/120_1.png",
+     "w": 206,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/120_2.png",
+     "w": 67,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/120_3.png",
+     "w": 389,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/120_4.png",
+     "w": 352,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 121,
+   "section": "Discipline2",
+   "qno": 1,
+   "qid": "630680256665",
+   "page": 47,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/121.png",
+    "w": 613,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/121_1.png",
+     "w": 249,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/121_2.png",
+     "w": 215,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/121_3.png",
+     "w": 263,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/121_4.png",
+     "w": 144,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 122,
+   "section": "Discipline2",
+   "qno": 2,
+   "qid": "630680256676",
+   "page": 47,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/122.png",
+    "w": 677,
+    "h": 32
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/122_1.png",
+     "w": 150,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/122_2.png",
+     "w": 214,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/122_3.png",
+     "w": 173,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/122_4.png",
+     "w": 132,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 123,
+   "section": "Discipline2",
+   "qno": 3,
+   "qid": "630680256677",
+   "page": 48,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/123.png",
+    "w": 580,
+    "h": 37
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/123_1.png",
+     "w": 236,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/123_2.png",
+     "w": 194,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/123_3.png",
+     "w": 175,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/123_4.png",
+     "w": 645,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 124,
+   "section": "Discipline2",
+   "qno": 4,
+   "qid": "630680256609",
+   "page": 48,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/124.png",
+    "w": 576,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/124_1.png",
+     "w": 126,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/124_2.png",
+     "w": 86,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/124_3.png",
+     "w": 162,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/124_4.png",
+     "w": 72,
+     "h": 35
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 125,
+   "section": "Discipline2",
+   "qno": 5,
+   "qid": "630680256666",
+   "page": 48,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/125.png",
+    "w": 615,
+    "h": 37
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/125_1.png",
+     "w": 79,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/125_2.png",
+     "w": 150,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/125_3.png",
+     "w": 70,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/125_4.png",
+     "w": 186,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 126,
+   "section": "Discipline2",
+   "qno": 6,
+   "qid": "630680256667",
+   "page": 49,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/126.png",
+    "w": 265,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/126_1.png",
+     "w": 232,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/126_2.png",
+     "w": 265,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/126_3.png",
+     "w": 242,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/126_4.png",
+     "w": 272,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 127,
+   "section": "Discipline2",
+   "qno": 7,
+   "qid": "630680256646",
+   "page": 49,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/127.png",
+    "w": 481,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/127_1.png",
+     "w": 351,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/127_2.png",
+     "w": 650,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/127_3.png",
+     "w": 408,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/127_4.png",
+     "w": 454,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 128,
+   "section": "Discipline2",
+   "qno": 8,
+   "qid": "630680256616",
+   "page": 49,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/128.png",
+    "w": 676,
+    "h": 33
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/128_1.png",
+     "w": 111,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/128_2.png",
+     "w": 97,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/128_3.png",
+     "w": 110,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/128_4.png",
+     "w": 89,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 129,
+   "section": "Discipline2",
+   "qno": 9,
+   "qid": "630680256657",
+   "page": 50,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/129.png",
+    "w": 418,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/129_1.png",
+     "w": 58,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/129_2.png",
+     "w": 58,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/129_3.png",
+     "w": 60,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/129_4.png",
+     "w": 59,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 130,
+   "section": "Discipline2",
+   "qno": 10,
+   "qid": "630680256620",
+   "page": 50,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/130.png",
+    "w": 676,
+    "h": 33
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/130_1.png",
+     "w": 35,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/130_2.png",
+     "w": 36,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/130_3.png",
+     "w": 48,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/130_4.png",
+     "w": 50,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 131,
+   "section": "Discipline2",
+   "qno": 11,
+   "qid": "630680256623",
+   "page": 50,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/131.png",
+    "w": 675,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/131_1.png",
+     "w": 105,
+     "h": 34
+    },
+    {
+     "src": "img/2023-06-25-s2/131_2.png",
+     "w": 81,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/131_3.png",
+     "w": 65,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/131_4.png",
+     "w": 90,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 132,
+   "section": "Discipline2",
+   "qno": 12,
+   "qid": "630680256675",
+   "page": 51,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/132.png",
+    "w": 568,
+    "h": 198
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/132_1.png",
+     "w": 69,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/132_2.png",
+     "w": 121,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/132_3.png",
+     "w": 64,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/132_4.png",
+     "w": 127,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 133,
+   "section": "Discipline2",
+   "qno": 13,
+   "qid": "630680256606",
+   "page": 51,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/133.png",
+    "w": 610,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/133_1.png",
+     "w": 82,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/133_2.png",
+     "w": 111,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/133_3.png",
+     "w": 113,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/133_4.png",
+     "w": 214,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 134,
+   "section": "Discipline2",
+   "qno": 14,
+   "qid": "630680256621",
+   "page": 51,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/134.png",
+    "w": 475,
+    "h": 31
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/134_1.png",
+     "w": 77,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/134_2.png",
+     "w": 64,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/134_3.png",
+     "w": 95,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/134_4.png",
+     "w": 70,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 135,
+   "section": "Discipline2",
+   "qno": 15,
+   "qid": "630680256607",
+   "page": 52,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/135.png",
+    "w": 679,
+    "h": 28
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/135_1.png",
+     "w": 269,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/135_2.png",
+     "w": 130,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/135_3.png",
+     "w": 190,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/135_4.png",
+     "w": 82,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 136,
+   "section": "Discipline2",
+   "qno": 16,
+   "qid": "630680256651",
+   "page": 52,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/136.png",
+    "w": 679,
+    "h": 29
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/136_1.png",
+     "w": 300,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/136_2.png",
+     "w": 212,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/136_3.png",
+     "w": 245,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/136_4.png",
+     "w": 170,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 137,
+   "section": "Discipline2",
+   "qno": 17,
+   "qid": "630680256686",
+   "page": 52,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/137.png",
+    "w": 677,
+    "h": 30
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/137_1.png",
+     "w": 173,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/137_2.png",
+     "w": 248,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/137_3.png",
+     "w": 175,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/137_4.png",
+     "w": 219,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 138,
+   "section": "Discipline2",
+   "qno": 18,
+   "qid": "630680256664",
+   "page": 53,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/138.png",
+    "w": 681,
+    "h": 25
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/138_1.png",
+     "w": 438,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/138_2.png",
+     "w": 144,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/138_3.png",
+     "w": 145,
+     "h": 35
+    },
+    {
+     "src": "img/2023-06-25-s2/138_4.png",
+     "w": 118,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 139,
+   "section": "Discipline2",
+   "qno": 19,
+   "qid": "630680256649",
+   "page": 53,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/139.png",
+    "w": 263,
+    "h": 31
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/139_1.png",
+     "w": 97,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/139_2.png",
+     "w": 150,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/139_3.png",
+     "w": 100,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/139_4.png",
+     "w": 79,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 140,
+   "section": "Discipline2",
+   "qno": 20,
+   "qid": "630680256673",
+   "page": 53,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/140.png",
+    "w": 680,
+    "h": 27
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/140_1.png",
+     "w": 223,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/140_2.png",
+     "w": 312,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/140_3.png",
+     "w": 321,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/140_4.png",
+     "w": 224,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 141,
+   "section": "Discipline3",
+   "qno": 1,
+   "qid": "630680256658",
+   "page": 54,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/141.png",
+    "w": 678,
+    "h": 33
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/141_1.png",
+     "w": 124,
+     "h": 29
+    },
+    {
+     "src": "img/2023-06-25-s2/141_2.png",
+     "w": 92,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/141_3.png",
+     "w": 145,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/141_4.png",
+     "w": 136,
+     "h": 32
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 142,
+   "section": "Discipline3",
+   "qno": 2,
+   "qid": "630680256611",
+   "page": 54,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/142.png",
+    "w": 678,
+    "h": 32
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/142_1.png",
+     "w": 191,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/142_2.png",
+     "w": 155,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/142_3.png",
+     "w": 156,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/142_4.png",
+     "w": 208,
+     "h": 34
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 143,
+   "section": "Discipline3",
+   "qno": 3,
+   "qid": "630680256682",
+   "page": 54,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/143.png",
+    "w": 483,
+    "h": 277
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/143_1.png",
+     "w": 150,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/143_2.png",
+     "w": 196,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/143_3.png",
+     "w": 75,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/143_4.png",
+     "w": 69,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 144,
+   "section": "Discipline3",
+   "qno": 4,
+   "qid": "630680256656",
+   "page": 55,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/144.png",
+    "w": 677,
+    "h": 34
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/144_1.png",
+     "w": 56,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/144_2.png",
+     "w": 61,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/144_3.png",
+     "w": 56,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/144_4.png",
+     "w": 53,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 145,
+   "section": "Discipline3",
+   "qno": 5,
+   "qid": "630680256601",
+   "page": 55,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/145.png",
+    "w": 617,
+    "h": 37
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/145_1.png",
+     "w": 203,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/145_2.png",
+     "w": 102,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/145_3.png",
+     "w": 224,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/145_4.png",
+     "w": 238,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 146,
+   "section": "Discipline3",
+   "qno": 6,
+   "qid": "630680256659",
+   "page": 55,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/146.png",
+    "w": 668,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/146_1.png",
+     "w": 213,
+     "h": 34
+    },
+    {
+     "src": "img/2023-06-25-s2/146_2.png",
+     "w": 58,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/146_3.png",
+     "w": 59,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/146_4.png",
+     "w": 58,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 147,
+   "section": "Discipline3",
+   "qno": 7,
+   "qid": "630680256669",
+   "page": 56,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/147.png",
+    "w": 679,
+    "h": 30
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/147_1.png",
+     "w": 44,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/147_2.png",
+     "w": 67,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/147_3.png",
+     "w": 50,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/147_4.png",
+     "w": 49,
+     "h": 32
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 148,
+   "section": "Discipline3",
+   "qno": 8,
+   "qid": "630680256683",
+   "page": 56,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/148.png",
+    "w": 454,
+    "h": 37
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/148_1.png",
+     "w": 205,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/148_2.png",
+     "w": 378,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/148_3.png",
+     "w": 206,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/148_4.png",
+     "w": 333,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 149,
+   "section": "Discipline3",
+   "qno": 9,
+   "qid": "630680256674",
+   "page": 56,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/149.png",
+    "w": 680,
+    "h": 25
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/149_1.png",
+     "w": 258,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/149_2.png",
+     "w": 239,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/149_3.png",
+     "w": 182,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/149_4.png",
+     "w": 262,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 150,
+   "section": "Discipline3",
+   "qno": 10,
+   "qid": "630680256599",
+   "page": 57,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/150.png",
+    "w": 427,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/150_1.png",
+     "w": 164,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/150_2.png",
+     "w": 78,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/150_3.png",
+     "w": 275,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/150_4.png",
+     "w": 97,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 151,
+   "section": "Discipline3",
+   "qno": 11,
+   "qid": "630680256678",
+   "page": 57,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/151.png",
+    "w": 680,
+    "h": 26
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/151_1.png",
+     "w": 239,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/151_2.png",
+     "w": 260,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/151_3.png",
+     "w": 245,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/151_4.png",
+     "w": 150,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 152,
+   "section": "Discipline3",
+   "qno": 12,
+   "qid": "630680256639",
+   "page": 57,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/152.png",
+    "w": 649,
+    "h": 37
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/152_1.png",
+     "w": 245,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/152_2.png",
+     "w": 605,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/152_3.png",
+     "w": 177,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/152_4.png",
+     "w": 152,
+     "h": 33
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 153,
+   "section": "Discipline3",
+   "qno": 13,
+   "qid": "630680256671",
+   "page": 58,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/153.png",
+    "w": 679,
+    "h": 29
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/153_1.png",
+     "w": 409,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/153_2.png",
+     "w": 307,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/153_3.png",
+     "w": 218,
+     "h": 34
+    },
+    {
+     "src": "img/2023-06-25-s2/153_4.png",
+     "w": 437,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 154,
+   "section": "Discipline3",
+   "qno": 14,
+   "qid": "630680256636",
+   "page": 58,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/154.png",
+    "w": 677,
+    "h": 33
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/154_1.png",
+     "w": 193,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/154_2.png",
+     "w": 53,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/154_3.png",
+     "w": 124,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/154_4.png",
+     "w": 75,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 155,
+   "section": "Discipline3",
+   "qno": 15,
+   "qid": "630680256680",
+   "page": 58,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/155.png",
+    "w": 665,
+    "h": 37
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/155_1.png",
+     "w": 122,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/155_2.png",
+     "w": 118,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/155_3.png",
+     "w": 116,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/155_4.png",
+     "w": 121,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 156,
+   "section": "Discipline3",
+   "qno": 16,
+   "qid": "630680256662",
+   "page": 59,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/156.png",
+    "w": 679,
+    "h": 28
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/156_1.png",
+     "w": 194,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/156_2.png",
+     "w": 148,
+     "h": 39
+    },
+    {
+     "src": "img/2023-06-25-s2/156_3.png",
+     "w": 213,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/156_4.png",
+     "w": 579,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 157,
+   "section": "Discipline3",
+   "qno": 17,
+   "qid": "630680256655",
+   "page": 59,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/157.png",
+    "w": 599,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/157_1.png",
+     "w": 45,
+     "h": 29
+    },
+    {
+     "src": "img/2023-06-25-s2/157_2.png",
+     "w": 79,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/157_3.png",
+     "w": 78,
+     "h": 34
+    },
+    {
+     "src": "img/2023-06-25-s2/157_4.png",
+     "w": 57,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 158,
+   "section": "Discipline3",
+   "qno": 18,
+   "qid": "630680256600",
+   "page": 59,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/158.png",
+    "w": 679,
+    "h": 29
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/158_1.png",
+     "w": 254,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/158_2.png",
+     "w": 230,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/158_3.png",
+     "w": 216,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/158_4.png",
+     "w": 228,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 159,
+   "section": "Discipline3",
+   "qno": 19,
+   "qid": "630680256684",
+   "page": 60,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/159.png",
+    "w": 681,
+    "h": 25
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/159_1.png",
+     "w": 70,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/159_2.png",
+     "w": 128,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/159_3.png",
+     "w": 71,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/159_4.png",
+     "w": 109,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 160,
+   "section": "Discipline3",
+   "qno": 20,
+   "qid": "630680256648",
+   "page": 60,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/160.png",
+    "w": 678,
+    "h": 30
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/160_1.png",
+     "w": 140,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/160_2.png",
+     "w": 153,
+     "h": 40
+    },
+    {
+     "src": "img/2023-06-25-s2/160_3.png",
+     "w": 149,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/160_4.png",
+     "w": 142,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 161,
+   "section": "Discipline4",
+   "qno": 1,
+   "qid": "630680256598",
+   "page": 60,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/161.png",
+    "w": 676,
+    "h": 51
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/161_1.png",
+     "w": 178,
+     "h": 54
+    },
+    {
+     "src": "img/2023-06-25-s2/161_2.png",
+     "w": 189,
+     "h": 54
+    },
+    {
+     "src": "img/2023-06-25-s2/161_3.png",
+     "w": 208,
+     "h": 54
+    },
+    {
+     "src": "img/2023-06-25-s2/161_4.png",
+     "w": 150,
+     "h": 46
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 162,
+   "section": "Discipline4",
+   "qno": 2,
+   "qid": "630680256625",
+   "page": 61,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/162.png",
+    "w": 599,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/162_1.png",
+     "w": 318,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/162_2.png",
+     "w": 142,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/162_3.png",
+     "w": 95,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/162_4.png",
+     "w": 205,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 163,
+   "section": "Discipline4",
+   "qno": 3,
+   "qid": "630680256681",
+   "page": 61,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/163.png",
+    "w": 675,
+    "h": 35
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/163_1.png",
+     "w": 92,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/163_2.png",
+     "w": 87,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/163_3.png",
+     "w": 95,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/163_4.png",
+     "w": 88,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 164,
+   "section": "Discipline4",
+   "qno": 4,
+   "qid": "630680256604",
+   "page": 61,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/164.png",
+    "w": 573,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/164_1.png",
+     "w": 34,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/164_2.png",
+     "w": 23,
+     "h": 29
+    },
+    {
+     "src": "img/2023-06-25-s2/164_3.png",
+     "w": 24,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/164_4.png",
+     "w": 23,
+     "h": 29
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 165,
+   "section": "Discipline4",
+   "qno": 5,
+   "qid": "630680256605",
+   "page": 62,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/165.png",
+    "w": 675,
+    "h": 34
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/165_1.png",
+     "w": 200,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/165_2.png",
+     "w": 202,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/165_3.png",
+     "w": 151,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/165_4.png",
+     "w": 235,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 166,
+   "section": "Discipline4",
+   "qno": 6,
+   "qid": "630680256624",
+   "page": 62,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/166.png",
+    "w": 677,
+    "h": 33
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/166_1.png",
+     "w": 357,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/166_2.png",
+     "w": 375,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/166_3.png",
+     "w": 359,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/166_4.png",
+     "w": 316,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 167,
+   "section": "Discipline4",
+   "qno": 7,
+   "qid": "630680256631",
+   "page": 62,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/167.png",
+    "w": 679,
+    "h": 28
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/167_1.png",
+     "w": 116,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/167_2.png",
+     "w": 128,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/167_3.png",
+     "w": 126,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/167_4.png",
+     "w": 119,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 168,
+   "section": "Discipline4",
+   "qno": 8,
+   "qid": "630680256628",
+   "page": 63,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/168.png",
+    "w": 675,
+    "h": 34
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/168_1.png",
+     "w": 107,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/168_2.png",
+     "w": 208,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/168_3.png",
+     "w": 155,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/168_4.png",
+     "w": 177,
+     "h": 34
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 169,
+   "section": "Discipline4",
+   "qno": 9,
+   "qid": "630680256614",
+   "page": 63,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/169.png",
+    "w": 402,
+    "h": 37
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/169_1.png",
+     "w": 162,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/169_2.png",
+     "w": 182,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/169_3.png",
+     "w": 182,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/169_4.png",
+     "w": 105,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 170,
+   "section": "Discipline4",
+   "qno": 10,
+   "qid": "630680256603",
+   "page": 63,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/170.png",
+    "w": 677,
+    "h": 33
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/170_1.png",
+     "w": 128,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/170_2.png",
+     "w": 215,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/170_3.png",
+     "w": 111,
+     "h": 35
+    },
+    {
+     "src": "img/2023-06-25-s2/170_4.png",
+     "w": 207,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 171,
+   "section": "Discipline4",
+   "qno": 11,
+   "qid": "630680256652",
+   "page": 64,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/171.png",
+    "w": 680,
+    "h": 46
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/171_1.png",
+     "w": 247,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/171_2.png",
+     "w": 205,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/171_3.png",
+     "w": 208,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/171_4.png",
+     "w": 269,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 172,
+   "section": "Discipline4",
+   "qno": 12,
+   "qid": "630680256645",
+   "page": 64,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/172.png",
+    "w": 581,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/172_1.png",
+     "w": 363,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/172_2.png",
+     "w": 363,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/172_3.png",
+     "w": 363,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/172_4.png",
+     "w": 363,
+     "h": 39
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 173,
+   "section": "Discipline4",
+   "qno": 13,
+   "qid": "630680256629",
+   "page": 64,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/173.png",
+    "w": 522,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/173_1.png",
+     "w": 98,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/173_2.png",
+     "w": 157,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/173_3.png",
+     "w": 115,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/173_4.png",
+     "w": 162,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 174,
+   "section": "Discipline4",
+   "qno": 14,
+   "qid": "630680256650",
+   "page": 65,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/174.png",
+    "w": 662,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/174_1.png",
+     "w": 675,
+     "h": 34
+    },
+    {
+     "src": "img/2023-06-25-s2/174_2.png",
+     "w": 273,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/174_3.png",
+     "w": 245,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/174_4.png",
+     "w": 209,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 175,
+   "section": "Discipline4",
+   "qno": 15,
+   "qid": "630680256635",
+   "page": 65,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/175.png",
+    "w": 679,
+    "h": 29
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/175_1.png",
+     "w": 156,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/175_2.png",
+     "w": 127,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/175_3.png",
+     "w": 205,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/175_4.png",
+     "w": 178,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 176,
+   "section": "Discipline4",
+   "qno": 16,
+   "qid": "630680256654",
+   "page": 65,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/176.png",
+    "w": 592,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/176_1.png",
+     "w": 50,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/176_2.png",
+     "w": 78,
+     "h": 34
+    },
+    {
+     "src": "img/2023-06-25-s2/176_3.png",
+     "w": 69,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/176_4.png",
+     "w": 234,
+     "h": 34
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 177,
+   "section": "Discipline4",
+   "qno": 17,
+   "qid": "630680256633",
+   "page": 66,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/177.png",
+    "w": 616,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/177_1.png",
+     "w": 196,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/177_2.png",
+     "w": 160,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/177_3.png",
+     "w": 156,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/177_4.png",
+     "w": 164,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 178,
+   "section": "Discipline4",
+   "qno": 18,
+   "qid": "630680256663",
+   "page": 66,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/178.png",
+    "w": 588,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/178_1.png",
+     "w": 118,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/178_2.png",
+     "w": 60,
+     "h": 34
+    },
+    {
+     "src": "img/2023-06-25-s2/178_3.png",
+     "w": 59,
+     "h": 34
+    },
+    {
+     "src": "img/2023-06-25-s2/178_4.png",
+     "w": 140,
+     "h": 39
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 179,
+   "section": "Discipline4",
+   "qno": 19,
+   "qid": "630680256630",
+   "page": 66,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/179.png",
+    "w": 644,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/179_1.png",
+     "w": 205,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/179_2.png",
+     "w": 166,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/179_3.png",
+     "w": 121,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/179_4.png",
+     "w": 108,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 180,
+   "section": "Discipline4",
+   "qno": 20,
+   "qid": "630680256679",
+   "page": 67,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/180.png",
+    "w": 681,
+    "h": 41
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/180_1.png",
+     "w": 237,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/180_2.png",
+     "w": 166,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/180_3.png",
+     "w": 201,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/180_4.png",
+     "w": 238,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 181,
+   "section": "Discipline5",
+   "qno": 1,
+   "qid": "630680256644",
+   "page": 67,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/181.png",
+    "w": 681,
+    "h": 28
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/181_1.png",
+     "w": 618,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/181_2.png",
+     "w": 653,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/181_3.png",
+     "w": 268,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/181_4.png",
+     "w": 655,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 182,
+   "section": "Discipline5",
+   "qno": 2,
+   "qid": "630680256638",
+   "page": 67,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/182.png",
+    "w": 425,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/182_1.png",
+     "w": 181,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/182_2.png",
+     "w": 190,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/182_3.png",
+     "w": 171,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/182_4.png",
+     "w": 136,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 183,
+   "section": "Discipline5",
+   "qno": 3,
+   "qid": "630680256608",
+   "page": 68,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/183.png",
+    "w": 564,
+    "h": 36
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/183_1.png",
+     "w": 113,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/183_2.png",
+     "w": 47,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/183_3.png",
+     "w": 156,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/183_4.png",
+     "w": 68,
+     "h": 32
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 184,
+   "section": "Discipline5",
+   "qno": 4,
+   "qid": "630680256641",
+   "page": 68,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/184.png",
+    "w": 675,
+    "h": 33
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/184_1.png",
+     "w": 215,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/184_2.png",
+     "w": 219,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/184_3.png",
+     "w": 140,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/184_4.png",
+     "w": 231,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 185,
+   "section": "Discipline5",
+   "qno": 5,
+   "qid": "630680256618",
+   "page": 68,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/185.png",
+    "w": 679,
+    "h": 28
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/185_1.png",
+     "w": 74,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/185_2.png",
+     "w": 75,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/185_3.png",
+     "w": 76,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/185_4.png",
+     "w": 72,
+     "h": 30
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 186,
+   "section": "Discipline5",
+   "qno": 6,
+   "qid": "630680256634",
+   "page": 69,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/186.png",
+    "w": 587,
+    "h": 37
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/186_1.png",
+     "w": 84,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/186_2.png",
+     "w": 54,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/186_3.png",
+     "w": 80,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/186_4.png",
+     "w": 57,
+     "h": 37
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 187,
+   "section": "Discipline5",
+   "qno": 7,
+   "qid": "630680256640",
+   "page": 69,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/187.png",
+    "w": 676,
+    "h": 33
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/187_1.png",
+     "w": 59,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/187_2.png",
+     "w": 108,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/187_3.png",
+     "w": 85,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/187_4.png",
+     "w": 76,
+     "h": 31
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 188,
+   "section": "Discipline5",
+   "qno": 8,
+   "qid": "630680256627",
+   "page": 69,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/188.png",
+    "w": 566,
+    "h": 37
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/188_1.png",
+     "w": 84,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/188_2.png",
+     "w": 95,
+     "h": 39
+    },
+    {
+     "src": "img/2023-06-25-s2/188_3.png",
+     "w": 65,
+     "h": 30
+    },
+    {
+     "src": "img/2023-06-25-s2/188_4.png",
+     "w": 85,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 189,
+   "section": "Discipline5",
+   "qno": 9,
+   "qid": "630680256653",
+   "page": 70,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/189.png",
+    "w": 679,
+    "h": 28
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/189_1.png",
+     "w": 122,
+     "h": 32
+    },
+    {
+     "src": "img/2023-06-25-s2/189_2.png",
+     "w": 113,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/189_3.png",
+     "w": 194,
+     "h": 31
+    },
+    {
+     "src": "img/2023-06-25-s2/189_4.png",
+     "w": 109,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 190,
+   "section": "Discipline5",
+   "qno": 10,
+   "qid": "630680256613",
+   "page": 70,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/190.png",
+    "w": 677,
+    "h": 30
+   },
+   "stem_text": "",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/190_1.png",
+     "w": 180,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/190_2.png",
+     "w": 154,
+     "h": 37
+    },
+    {
+     "src": "img/2023-06-25-s2/190_3.png",
+     "w": 157,
+     "h": 36
+    },
+    {
+     "src": "img/2023-06-25-s2/190_4.png",
+     "w": 205,
+     "h": 36
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 191,
+   "section": "Teaching Methodology",
+   "qno": 1,
+   "qid": "630680256688",
+   "page": 70,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/191.png",
+    "w": 465,
+    "h": 27
+   },
+   "stem_text": "Which of the following ailments is NOT caused by obesity?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/191_1.png",
+     "w": 152,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/191_2.png",
+     "w": 41,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/191_3.png",
+     "w": 147,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/191_4.png",
+     "w": 68,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "High blood pressure",
+    "AIDS",
+    "Orthopedic problem",
+    "Diabetes"
+   ]
+  },
+  {
+   "n": 192,
+   "section": "Teaching Methodology",
+   "qno": 2,
+   "qid": "630680256691",
+   "page": 71,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/192.png",
+    "w": 621,
+    "h": 46
+   },
+   "stem_text": "When learning is meaning making, then students are the meaning makers. The learning process in this context is ________.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/192_1.png",
+     "w": 120,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/192_2.png",
+     "w": 117,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/192_3.png",
+     "w": 116,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/192_4.png",
+     "w": 116,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "student-centred",
+    "teacher-centred",
+    "society-centred",
+    "subject-centred"
+   ]
+  },
+  {
+   "n": 193,
+   "section": "Teaching Methodology",
+   "qno": 3,
+   "qid": "630680256694",
+   "page": 71,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/193.png",
+    "w": 481,
+    "h": 27
+   },
+   "stem_text": "Which of the following statement is NOT correctly matched?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/193_1.png",
+     "w": 422,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/193_2.png",
+     "w": 437,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/193_3.png",
+     "w": 480,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/193_4.png",
+     "w": 502,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Child with special need - should be seated near the board",
+    "Performing art - every child should have clear view of board",
+    "Group work - sitting arrangement should be in clump or clustered",
+    "Group discussion - teacher should have eye contact with every child"
+   ]
+  },
+  {
+   "n": 194,
+   "section": "Teaching Methodology",
+   "qno": 4,
+   "qid": "630680256695",
+   "page": 71,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/194.png",
+    "w": 663,
+    "h": 45
+   },
+   "stem_text": "Integrated child development service provides nutritious food for children who are ______.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/194_1.png",
+     "w": 101,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/194_2.png",
+     "w": 116,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/194_3.png",
+     "w": 397,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/194_4.png",
+     "w": 204,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "School going",
+    "Schooldrop-out",
+    "Below age of six years and too young to go to school",
+    "Girls below 12 years of age"
+   ]
+  },
+  {
+   "n": 195,
+   "section": "Teaching Methodology",
+   "qno": 5,
+   "qid": "630680256696",
+   "page": 71,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/195.png",
+    "w": 544,
+    "h": 27
+   },
+   "stem_text": "Which of the following is the activity related to community services?",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/195_1.png",
+     "w": 459,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/195_2.png",
+     "w": 409,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/195_3.png",
+     "w": 352,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/195_4.png",
+     "w": 476,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Collect picture about different musical instrument and dances",
+    "Collect information about handicrafts of different place",
+    "Participating in decoration at the time of events",
+    "Explore food habit and living style of the people of different state"
+   ]
+  },
+  {
+   "n": 196,
+   "section": "Teaching Methodology",
+   "qno": 6,
+   "qid": "630680256687",
+   "page": 72,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/196.png",
+    "w": 572,
+    "h": 27
+   },
+   "stem_text": "Auditory and visual co-ordination system is present in child from ______.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/196_1.png",
+     "w": 40,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/196_2.png",
+     "w": 120,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/196_3.png",
+     "w": 111,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/196_4.png",
+     "w": 133,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Birth",
+    "3 weeks of birth",
+    "6 days of birth",
+    "6 months of birth"
+   ]
+  },
+  {
+   "n": 197,
+   "section": "Teaching Methodology",
+   "qno": 7,
+   "qid": "630680256690",
+   "page": 72,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/197.png",
+    "w": 646,
+    "h": 46
+   },
+   "stem_text": "All of the given are the methods of Information and Communication Technology - based assessment except ______.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/197_1.png",
+     "w": 199,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/197_2.png",
+     "w": 251,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/197_3.png",
+     "w": 252,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/197_4.png",
+     "w": 181,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Concept map construction",
+    "Writing reflection journal on paper",
+    "Multimedia program development",
+    "Computer-based testing"
+   ]
+  },
+  {
+   "n": 198,
+   "section": "Teaching Methodology",
+   "qno": 8,
+   "qid": "630680256692",
+   "page": 72,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/198.png",
+    "w": 552,
+    "h": 65
+   },
+   "stem_text": "Which of the following is correctly matched? I. A child calling all four legged animals doggie – under-generalization II. A child using word ‘duck’ for only his toy duck – over-generalizing",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/198_1.png",
+     "w": 94,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/198_2.png",
+     "w": 106,
+     "h": 23
+    },
+    {
+     "src": "img/2023-06-25-s2/198_3.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/198_4.png",
+     "w": 47,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Both I and II",
+    "Neither I nor II",
+    "Only II",
+    "Only I"
+   ]
+  },
+  {
+   "n": 199,
+   "section": "Teaching Methodology",
+   "qno": 9,
+   "qid": "630680256689",
+   "page": 72,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/199.png",
+    "w": 616,
+    "h": 46
+   },
+   "stem_text": "The philosophy of inclusive education was added in District Primary Education Programme (DPEP) in ________ year.",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/199_1.png",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/199_2.png",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/199_3.png",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/199_4.png",
+     "w": 43,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "1966",
+    "1997",
+    "2012",
+    "1950"
+   ]
+  },
+  {
+   "n": 200,
+   "section": "Teaching Methodology",
+   "qno": 10,
+   "qid": "630680256693",
+   "page": 74,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2023-06-25-s2/200.png",
+    "w": 652,
+    "h": 65
+   },
+   "stem_text": "The given statement is referring to which type of identity status in adolescents? ‘Experimenting and actively searching for alternatives in their struggle to establish their identity.’",
+   "options": [
+    {
+     "src": "img/2023-06-25-s2/200_1.png",
+     "w": 151,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/200_2.png",
+     "w": 130,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/200_3.png",
+     "w": 147,
+     "h": 24
+    },
+    {
+     "src": "img/2023-06-25-s2/200_4.png",
+     "w": 157,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Identity moratorium",
+    "Identity diffusion",
+    "Identity foreclosure",
+    "Identity achievement"
+   ]
+  }
+ ],
+ "orphan_boxes": 0,
+ "watermarks_hidden": 73
+}

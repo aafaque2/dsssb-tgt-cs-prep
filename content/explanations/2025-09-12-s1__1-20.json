@@ -1,0 +1,22 @@
+{
+"1": "Each position moves **+4** letters, and the number grows by **+9**.\nFirst letters D → H → L → P → T → **X**; second letters W → A → E → I → M → **Q**; third letters P → T → X → B → F → **J**; numbers 6, 15, 24, 33, 42 → **51**.\nAnswer: **XQJ 51**.",
+"2": "Total = rank from top + rank from bottom − 1 = 7 + 28 − 1 = **34**.",
+"3": "Each step moves the **last letter to the front**: EACH → H·EAC → C·HEA, and HACK → K·HAC → C·KHA.\nOnly LACE → E·LAC → C·ELA follows this. Answer: **LACE – ELAC – CELA**.",
+"4": "The differences alternate **−7, −10**: 231 −7 = 224, −10 = 214, −7 = 207, −10 = 197, −7 = 190, **−10 = 180**.",
+"5": "Stones ⊂ rocks ⊂ pebbles, and only *some* stones are hills. That says nothing about *all* rocks or *all* pebbles being hills, so **neither conclusion follows**.",
+"6": "206 − 135 = 71 and 178 − 107 = 71, so the rule is **subtract 71**: 194 − 71 = **123**.",
+"7": "Take A = (0, 0), with east as +x and north as +y.\nN 12 → (0, 12); right (E) 6 → (6, 12); right (S) 9 → (6, 3); left (E) 12 → (18, 3); right (S) 6 → (18, −3); right (W) 21 → (−3, −3); right (N) 3 → P = (−3, 0).\nA is **3 km to the east** of P.",
+"8": "The pattern is **×9, +10, −5**: 3 → 27 → 37 → 32 and 8 → 72 → 82 → 77.\nOnly 12 → 108 → 118 → 113 fits.",
+"9": "The statement only says the roads are congested by heavy traffic.\nI: a metro runs on its own track, so road congestion need not delay it.\nII: the statement makes no comparison with other cities.\n**Neither assumption is implicit.**",
+"10": "Letter positions: RVY = 18, 22, 25 (+4, +3); MQT = 13, 17, 20 (+4, +3); CGJ = 3, 7, 10 (+4, +3).\nINR = 9, 14, 18 (+5, +4) breaks the pattern, so **INR** is the odd one.",
+"11": "TYRE = 5127 and TREK = 7253. The common letters T, R, E take the common digits 5, 2, 7.\nThat leaves Y = 1 in TYRE and **K = 3** in TREK.",
+"12": "The pattern is **−4, +7, +3** (counting round the alphabet): A → W → D → G, K → G → N → Q, V → R → Y → B.\nSOWY = S → O (−4) → W (+8) → Y (+2) breaks it, so **SOWY** is the odd one.",
+"13": "Seat Himani anywhere. Firoz is second to her left. Evan and Charu flank her, and Gauri is to Evan's immediate right.\nThis works only with Evan on Himani's right, which gives the order **Himani → Evan → Gauri → Danish → Firoz → Charu**, going round to the right. Danish sits between Gauri and Firoz.\nCounting from Himani's right: Evan and Gauri sit between her and Danish, so the answer is **two**.",
+"14": "After the swaps: 34 + 20 × 8 ÷ 2 − 16 = 34 + 80 − 16 = **98**.",
+"15": "REAL → QFBK (no vowel). FAIR → EBJQ (E). LIKE → KJJF (no vowel). PITY → OJSX (O).\nThe clusters with no vowel are REAL and LIKE: **two**.",
+"16": "9 − 35 + 48 × 30 ÷ 12 = 9 − 35 + 120 = **94**.",
+"17": "Letters: first −1 (Q, P, **O**, N, M), second +3 (I, L, **O**, R, U), third −2 (M, K, **I**, G, E). The numbers ×3: 1, 3, **9**, 27, 81.\nAnswer: **OOI 9**.",
+"18": "From the top: T = 2. Three boxes between P and T gives P = 6, and Y below P gives Y = 7.\nOnly Q between T and R gives Q = 3, R = 4. S above T gives S = 1, which leaves Z = 5.\nOrder: S, T, Q, R, Z, P, Y. Between R and Y are Z and P: **two**.",
+"19": "RAT → QBS, ANT → BMS, FAN → EBM (E), TON → SPM.\nThree clusters have no vowel: **three**.",
+"20": "E is H's mother and G is H's parent, so G is H's father and E's husband. G is F's son, which makes E F's son's wife.\nD is E's sister, so D is F's **son's wife's sister**."
+}

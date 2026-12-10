@@ -1,0 +1,44 @@
+name: Broken question
+description: A question, option or image is missing, cut off or unreadable.
+title: "[Question] <paper> · Q<number>"
+labels: ["broken question"]
+body:
+  - type: dropdown
+    id: paper
+    attributes:
+      label: Paper
+      options:
+        - 2 Dec 2026 · Shift 3 (DSSSB answer key)
+        - 12 Sep 2025 · Shift 1
+        - 24 Jun 2023 · Shift 3
+        - 25 Jun 2023 · Shift 1
+        - 25 Jun 2023 · Shift 2
+        - 1 Aug 2021 · Shift 2
+        - 7 Aug 2021 · Shift 1
+        - 7 Aug 2021 · Shift 2
+        - 7 Feb 2024 · Shift 2 (NDMC)
+        - 2026 shifts · questions candidates recalled
+        - Sample paper 1 · 2026 pattern
+        - Sample paper 2 · 2026 pattern
+        - A cheat sheet or resource page
+    validations:
+      required: true
+  - type: input
+    id: question
+    attributes:
+      label: Question number or page
+      placeholder: Q43
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's broken
+      description: What you see, and what you expected. A screenshot helps.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: Android phone, Chrome

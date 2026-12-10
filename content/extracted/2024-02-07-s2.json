@@ -1,0 +1,8807 @@
+{
+ "paper": "2024-02-07-s2",
+ "questions": [
+  {
+   "n": 1,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 1,
+   "qid": "630680600062",
+   "page": 3,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/1.png",
+    "w": 677,
+    "h": 141
+   },
+   "stem_text": "A statement is followed by two arguments in the given question. Choose the correct option after deciding which of the arguments is a 'strong' argument and which is a 'weak' argument. Statement: Should we repeat our clothes? Argument: I. Yes. It helps in developing a sustainable environment. II. No. New clothes means new beginnings.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/1_1.png",
+     "w": 198,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/1_2.png",
+     "w": 258,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/1_3.png",
+     "w": 252,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/1_4.png",
+     "w": 194,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Only argument II is strong",
+    "Both I and II are strong arguments",
+    "Neither I nor II argument is strong",
+    "Only argument I is strong"
+   ]
+  },
+  {
+   "n": 2,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 2,
+   "qid": "630680600049",
+   "page": 3,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/2.png",
+    "w": 687,
+    "h": 46
+   },
+   "stem_text": "In a certain code language, ‘LOMQG’ is written as ‘16’, ‘WTQMC’ is written as ‘19’. What is the code for ‘LSOMI’ in that code language?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/2_1.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/2_2.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/2_3.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/2_4.png",
+     "w": 24,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "18",
+    "16",
+    "17",
+    "20"
+   ]
+  },
+  {
+   "n": 3,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 3,
+   "qid": "630680600059",
+   "page": 4,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/3.png",
+    "w": 684,
+    "h": 65
+   },
+   "stem_text": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. NRCH, IYNJ, FJUE, AQFB, ?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/3_1.png",
+     "w": 55,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/3_2.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/3_3.png",
+     "w": 50,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/3_4.png",
+     "w": 52,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "XBMW",
+    "QRST",
+    "XTQR",
+    "XMNO"
+   ]
+  },
+  {
+   "n": 4,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 4,
+   "qid": "630680600057",
+   "page": 4,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/4.png",
+    "w": 583,
+    "h": 26
+   },
+   "stem_text": "In the following , select the odd letter/letters from the given alternatives.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/4_1.png",
+     "w": 40,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/4_2.png",
+     "w": 39,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/4_3.png",
+     "w": 41,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/4_4.png",
+     "w": 28,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "MKH",
+    "MPR",
+    "WUR",
+    "KIF"
+   ]
+  },
+  {
+   "n": 5,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 5,
+   "qid": "630680600048",
+   "page": 4,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/5.png",
+    "w": 647,
+    "h": 46
+   },
+   "stem_text": "In a certain code language, ‘STOPWARS’ is written as ‘POTSSRAW’, ‘LOGIPERT’ is written as ‘IGOLTREP’. What is the code for ‘LAPTOPST’ in that code language?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/5_1.png",
+     "w": 92,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/5_2.png",
+     "w": 92,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/5_3.png",
+     "w": 90,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/5_4.png",
+     "w": 85,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "TAT POTSP",
+    "TAT PPOTS",
+    "TAPTSOPS",
+    "T PALTSPO"
+   ]
+  },
+  {
+   "n": 6,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 6,
+   "qid": "630680600061",
+   "page": 5,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/6.png",
+    "w": 669,
+    "h": 141
+   },
+   "stem_text": "A statement is followed by a set of conclusions in the given question. Identify which conclusion follows logically from the following statement. Statement: Raveena goes to the gym daily, as her father has advised her to exercise. Conclusion: I. Raveena’s father cares for her daughter health. II. Raveena is suffering from some chronic disease.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/6_1.png",
+     "w": 143,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/6_2.png",
+     "w": 97,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/6_3.png",
+     "w": 155,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/6_4.png",
+     "w": 100,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Both I and II follow",
+    "Only I follow",
+    "Neither I nor II follow",
+    "Only II follow"
+   ]
+  },
+  {
+   "n": 7,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 7,
+   "qid": "630680600064",
+   "page": 5,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/7.png",
+    "w": 684,
+    "h": 44
+   },
+   "stem_text": "If ‘÷’ means ‘×’, ‘–’ means ‘+’, ‘×’ means ‘÷’ and ‘+’ means ‘–’, then 38 × 57 ÷ 9 – 18 + 12 = ?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/7_1.png",
+     "w": 24,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/7_2.png",
+     "w": 24,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/7_3.png",
+     "w": 14,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/7_4.png",
+     "w": 14,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "10",
+    "12",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "n": 8,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 8,
+   "qid": "630680600067",
+   "page": 5,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/8.png",
+    "w": 687,
+    "h": 139
+   },
+   "stem_text": "Select that missing pair (Third number : Fourth number) which is related in the same way as the first number is related to the second number and fifth number is related to sixth number. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g.13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) 442 : 633 :: ? :: 186 : 377",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/8_1.png",
+     "w": 74,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/8_2.png",
+     "w": 74,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/8_3.png",
+     "w": 74,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/8_4.png",
+     "w": 74,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "313 : 504",
+    "518 : 719",
+    "111 : 292",
+    "277 : 467"
+   ]
+  },
+  {
+   "n": 9,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 9,
+   "qid": "630680600045",
+   "page": 6,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/9.png",
+    "w": 662,
+    "h": 82
+   },
+   "stem_text": "P, Q, R, S, T, U and V are seven friends sitting in a single row facing North. S is to the immediate right of R. T and P are neighbours of U.Q is to the immediate left of R and on second place from left most end. P is at the right most end.Who is sitting on the immediate left of P?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/9_1.png",
+     "w": 16,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/9_2.png",
+     "w": 15,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/9_3.png",
+     "w": 15,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/9_4.png",
+     "w": 15,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "U",
+    "R",
+    "T",
+    "S"
+   ]
+  },
+  {
+   "n": 10,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 10,
+   "qid": "630680600052",
+   "page": 6,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/10.png",
+    "w": 685,
+    "h": 234
+   },
+   "stem_text": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. Some C are D. II. Some D are E. III. No E is G. Conclusion: I. Some E are C. II. No D is G. III. Some G are C.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/10_1.png",
+     "w": 200,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/10_2.png",
+     "w": 195,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/10_3.png",
+     "w": 191,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/10_4.png",
+     "w": 199,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "Neither conclusion follows",
+    "Only conclusion II follows",
+    "Only conclusion I follows",
+    "Only conclusion III follows"
+   ]
+  },
+  {
+   "n": 11,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 11,
+   "qid": "630680600046",
+   "page": 6,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/11.png",
+    "w": 664,
+    "h": 44
+   },
+   "stem_text": "Mona is 13th from the right end in a row of 40 girls. What is his position from the left end?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/11_1.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/11_2.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/11_3.png",
+     "w": 24,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/11_4.png",
+     "w": 24,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "29",
+    "27",
+    "28",
+    "26"
+   ]
+  },
+  {
+   "n": 12,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 12,
+   "qid": "630680600066",
+   "page": 7,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/12.png",
+    "w": 603,
+    "h": 46
+   },
+   "stem_text": "In the following question, select the missing number from the given series. 200, 197, 206, 179, 260, ?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/12_1.png",
+     "w": 35,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/12_2.png",
+     "w": 35,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/12_3.png",
+     "w": 44,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/12_4.png",
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "–83",
+    "–80",
+    "–100",
+    "17"
+   ]
+  },
+  {
+   "n": 13,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 13,
+   "qid": "630680600058",
+   "page": 7,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/13.png",
+    "w": 579,
+    "h": 27
+   },
+   "stem_text": "In the following, select the odd letter/letters from the given alternatives.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/13_1.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/13_2.png",
+     "w": 45,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/13_3.png",
+     "w": 47,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/13_4.png",
+     "w": 38,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "WXUZ",
+    "EFCG",
+    "NOLQ",
+    "IJGL"
+   ]
+  },
+  {
+   "n": 14,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 14,
+   "qid": "630680600055",
+   "page": 7,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/14.png",
+    "w": 629,
+    "h": 45
+   },
+   "stem_text": "In the following question, select the related letters from the given alternatives. NQT : ORU :: ADH : ?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/14_1.png",
+     "w": 37,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/14_2.png",
+     "w": 37,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/14_3.png",
+     "w": 30,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/14_4.png",
+     "w": 35,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "ACZ",
+    "UVZ",
+    "BEI",
+    "SPQ"
+   ]
+  },
+  {
+   "n": 15,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 15,
+   "qid": "630680600050",
+   "page": 7,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/15.png",
+    "w": 681,
+    "h": 63
+   },
+   "stem_text": "If A + B means ‘A’ is the husband of ‘B’, A – B means ‘A’ is the wife of ‘B’, A × B means ‘A’ is the mother of ‘B’, A ÷ B means ‘A’ is the son of ‘B’. If J ÷ P + K × M – R, then How is P related to R?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/15_1.png",
+     "w": 72,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/15_2.png",
+     "w": 104,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/15_3.png",
+     "w": 51,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/15_4.png",
+     "w": 96,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Husband",
+    "Wife’s brother",
+    "Father",
+    "Wife’s father"
+   ]
+  },
+  {
+   "n": 16,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 16,
+   "qid": "630680600065",
+   "page": 8,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/16.png",
+    "w": 657,
+    "h": 63
+   },
+   "stem_text": "By Interchanging the given two numbers which of the following equation will be not correct? 7 and 9",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/16_1.png",
+     "w": 99,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/16_2.png",
+     "w": 122,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/16_3.png",
+     "w": 142,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/16_4.png",
+     "w": 134,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "9 – 7 + 3 = 1",
+    "9 × 4 – 7 × 3 = 4",
+    "9 × 1 – 7 × 2 = –11",
+    "7 × 2 + 9 – 4 = 21"
+   ]
+  },
+  {
+   "n": 17,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 17,
+   "qid": "630680600068",
+   "page": 8,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/17.png",
+    "w": 644,
+    "h": 82
+   },
+   "stem_text": "Select the option that is related to the fifth number cluster in the same way as the second number cluster is related to the first number cluster and fourth number cluster is related to third number cluster. 6 : 180 :: 8 : 448 :: 10 : ?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/17_1.png",
+     "w": 34,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/17_2.png",
+     "w": 33,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/17_3.png",
+     "w": 33,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/17_4.png",
+     "w": 33,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "900",
+    "990",
+    "800",
+    "999"
+   ]
+  },
+  {
+   "n": 18,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 18,
+   "qid": "630680600060",
+   "page": 8,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/18.png",
+    "w": 677,
+    "h": 160
+   },
+   "stem_text": "In the given question, a statement is followed by two courses of action. Based on the information given in the statement, you have to assume everything in the statement to be true. Identify which course(s) of action logically follows. Statement: A bridge collapsed in town Y due to poor construction. Course of Action: I. Search-and-rescue operations should be conducted immediately. II. People should leave town Y and move to town X.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/18_1.png",
+     "w": 97,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/18_2.png",
+     "w": 100,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/18_3.png",
+     "w": 155,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/18_4.png",
+     "w": 143,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Only I follow",
+    "Only II follow",
+    "Neither I nor II follow",
+    "Both I and II follow"
+   ]
+  },
+  {
+   "n": 19,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 19,
+   "qid": "630680600063",
+   "page": 9,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/19.png",
+    "w": 669,
+    "h": 160
+   },
+   "stem_text": "A statement is followed by a set of conclusions in the given question. Identify which conclusion follows logically from the following statement. Statement: For the past three years the ABC Corporation has been planning to expand its operations in order to reach out to the world market. Conclusion: I. The ABC corporation is not competitive. II. The ABC corporation wants to capture the global market.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/19_1.png",
+     "w": 155,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/19_2.png",
+     "w": 96,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/19_3.png",
+     "w": 143,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/19_4.png",
+     "w": 101,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Neither I nor II follow",
+    "Only I follow",
+    "Both I and II follow",
+    "Only II follow"
+   ]
+  },
+  {
+   "n": 20,
+   "section": "General intelligence and Reasoning Ability",
+   "qno": 20,
+   "qid": "630680600053",
+   "page": 9,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/20.png",
+    "w": 375,
+    "h": 351
+   },
+   "stem_text": "How many workers are uneducated?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/20_1.png",
+     "w": 24,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/20_2.png",
+     "w": 24,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/20_3.png",
+     "w": 14,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/20_4.png",
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "17",
+    "12",
+    "8",
+    "10"
+   ]
+  },
+  {
+   "n": 21,
+   "section": "General Awareness",
+   "qno": 1,
+   "qid": "630680599869",
+   "page": 10,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/21.png",
+    "w": 648,
+    "h": 46
+   },
+   "stem_text": "Which Indian badminton player secured a bronze medal in the men’s singles at the BWF World Badminton Championships 2023?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/21_1.png",
+     "w": 130,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/21_2.png",
+     "w": 90,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/21_3.png",
+     "w": 98,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/21_4.png",
+     "w": 97,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Srikanth Kidambi",
+    "HS Prannoy",
+    "Lakshya Sen",
+    "Sai Praneeth"
+   ]
+  },
+  {
+   "n": 22,
+   "section": "General Awareness",
+   "qno": 2,
+   "qid": "630680599871",
+   "page": 10,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/22.png",
+    "w": 660,
+    "h": 46
+   },
+   "stem_text": "ISRO signed MoU with which of the following companies in January 2023 to support space-tech startups in India?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/22_1.png",
+     "w": 83,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/22_2.png",
+     "w": 76,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/22_3.png",
+     "w": 53,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/22_4.png",
+     "w": 84,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Cognizant",
+    "Microsoft",
+    "Oracle",
+    "Capgemini"
+   ]
+  },
+  {
+   "n": 23,
+   "section": "General Awareness",
+   "qno": 3,
+   "qid": "630680599879",
+   "page": 10,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/23.png",
+    "w": 647,
+    "h": 46
+   },
+   "stem_text": "Which of the following articles of the Indian Constitution mentions that the official language of the Union shall be Hindi in the Devanagari script?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/23_1.png",
+     "w": 84,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/23_2.png",
+     "w": 84,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/23_3.png",
+     "w": 84,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/23_4.png",
+     "w": 84,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Article 343",
+    "Article 280",
+    "Article 324",
+    "Article 226"
+   ]
+  },
+  {
+   "n": 24,
+   "section": "General Awareness",
+   "qno": 4,
+   "qid": "630680599881",
+   "page": 10,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/24.png",
+    "w": 442,
+    "h": 27
+   },
+   "stem_text": "Narmada originates from which of the following places?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/24_1.png",
+     "w": 155,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/24_2.png",
+     "w": 124,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/24_3.png",
+     "w": 122,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/24_4.png",
+     "w": 161,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Amarkantak plateau",
+    "Mahabaleshwar",
+    "Brahmagiri hills",
+    "Chotanagpur Plateau"
+   ]
+  },
+  {
+   "n": 25,
+   "section": "General Awareness",
+   "qno": 5,
+   "qid": "630680599877",
+   "page": 11,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/25.png",
+    "w": 656,
+    "h": 46
+   },
+   "stem_text": "In which year did the Battle of Seringapatam, a war between Mysore and the British, take place?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/25_1.png",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/25_2.png",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/25_3.png",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/25_4.png",
+     "w": 43,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "1799",
+    "1764",
+    "1767",
+    "1805"
+   ]
+  },
+  {
+   "n": 26,
+   "section": "General Awareness",
+   "qno": 6,
+   "qid": "630680599885",
+   "page": 11,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/26.png",
+    "w": 580,
+    "h": 27
+   },
+   "stem_text": "Article 315 of the Indian Constitution is related to which of the following?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/26_1.png",
+     "w": 163,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/26_2.png",
+     "w": 450,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/26_3.png",
+     "w": 182,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/26_4.png",
+     "w": 164,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Finance Commission",
+    "Public Service Commissions for the Union and for the States",
+    "Administrative tribunals",
+    "Election Commission"
+   ]
+  },
+  {
+   "n": 27,
+   "section": "General Awareness",
+   "qno": 7,
+   "qid": "630680599880",
+   "page": 11,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/27.png",
+    "w": 548,
+    "h": 26
+   },
+   "stem_text": "Nalwari Fair is a cattle fair celebrated in which of the following states?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/27_1.png",
+     "w": 92,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/27_2.png",
+     "w": 141,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/27_3.png",
+     "w": 59,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/27_4.png",
+     "w": 59,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Tamil Nadu",
+    "Himachal Pradesh",
+    "Assam",
+    "Gujarat"
+   ]
+  },
+  {
+   "n": 28,
+   "section": "General Awareness",
+   "qno": 8,
+   "qid": "630680599884",
+   "page": 11,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/28.png",
+    "w": 658,
+    "h": 46
+   },
+   "stem_text": "Which of the following articles of the Indian Constitution provides protection of life and personal liberty?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/28_1.png",
+     "w": 75,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/28_2.png",
+     "w": 75,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/28_3.png",
+     "w": 75,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/28_4.png",
+     "w": 75,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Article 29",
+    "Article 25",
+    "Article 21",
+    "Article 19"
+   ]
+  },
+  {
+   "n": 29,
+   "section": "General Awareness",
+   "qno": 9,
+   "qid": "630680599878",
+   "page": 12,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/29.png",
+    "w": 602,
+    "h": 27
+   },
+   "stem_text": "Who among the following composed the famous Tamil epic Silappadikaram?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/29_1.png",
+     "w": 64,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/29_2.png",
+     "w": 104,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/29_3.png",
+     "w": 69,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/29_4.png",
+     "w": 51,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Kovalan",
+    "T hiruvalluvar",
+    "Sattanar",
+    "Ilango"
+   ]
+  },
+  {
+   "n": 30,
+   "section": "General Awareness",
+   "qno": 10,
+   "qid": "630680599873",
+   "page": 12,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/30.png",
+    "w": 491,
+    "h": 27
+   },
+   "stem_text": "What was the repo rate of RBI announced in December 2023?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/30_1.png",
+     "w": 85,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/30_2.png",
+     "w": 85,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/30_3.png",
+     "w": 85,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/30_4.png",
+     "w": 85,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "3.5 percent",
+    "8.5 percent",
+    "6.5 percent",
+    "2.5 percent"
+   ]
+  },
+  {
+   "n": 31,
+   "section": "General Awareness",
+   "qno": 11,
+   "qid": "630680599875",
+   "page": 12,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/31.png",
+    "w": 615,
+    "h": 26
+   },
+   "stem_text": "In which of the following years was the Indian National Congress established?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/31_1.png",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/31_2.png",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/31_3.png",
+     "w": 43,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/31_4.png",
+     "w": 43,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "1906",
+    "1893",
+    "1885",
+    "1875"
+   ]
+  },
+  {
+   "n": 32,
+   "section": "General Awareness",
+   "qno": 12,
+   "qid": "630680599883",
+   "page": 12,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/32.png",
+    "w": 547,
+    "h": 27
+   },
+   "stem_text": "Which is the most populous state in India according to 2011 census?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/32_1.png",
+     "w": 129,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/32_2.png",
+     "w": 99,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/32_3.png",
+     "w": 45,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/32_4.png",
+     "w": 107,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Madhya Pradesh",
+    "West Bengal",
+    "Bihar",
+    "Uttar Pradesh"
+   ]
+  },
+  {
+   "n": 33,
+   "section": "General Awareness",
+   "qno": 13,
+   "qid": "630680599872",
+   "page": 13,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/33.png",
+    "w": 667,
+    "h": 65
+   },
+   "stem_text": "Which of the following ministries had signed a MoU with the International Society of Krishna Consciousness (ISKCON) in New Delhi on 23 November 2023 to spread the message of Nasha Mukt Bharat Abhiyan among youth, women, students etc.?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/33_1.png",
+     "w": 185,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/33_2.png",
+     "w": 335,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/33_3.png",
+     "w": 282,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/33_4.png",
+     "w": 290,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "Ministry of Home Affairs",
+    "Ministry of Social Justice and Empowerment",
+    "Ministry of Health and Family Welfare",
+    "Ministry of Food Processing Industries"
+   ]
+  },
+  {
+   "n": 34,
+   "section": "General Awareness",
+   "qno": 14,
+   "qid": "630680599870",
+   "page": 13,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/34.png",
+    "w": 649,
+    "h": 45
+   },
+   "stem_text": "What is the name of the artificial intelligence project that Jio is working on with IIT Bombay, announced by Akash Ambani in December 2023?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/34_1.png",
+     "w": 90,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/34_2.png",
+     "w": 75,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/34_3.png",
+     "w": 70,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/34_4.png",
+     "w": 76,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Bharat GPT",
+    "Chat GPT",
+    "Chat Bot",
+    "India GPT"
+   ]
+  },
+  {
+   "n": 35,
+   "section": "General Awareness",
+   "qno": 15,
+   "qid": "630680599887",
+   "page": 13,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/35.png",
+    "w": 454,
+    "h": 27
+   },
+   "stem_text": "Which of the following is NOT a rich source of Vitamin A?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/35_1.png",
+     "w": 51,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/35_2.png",
+     "w": 57,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/35_3.png",
+     "w": 44,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/35_4.png",
+     "w": 59,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Carrot",
+    "Mango",
+    "Amla",
+    "Papaya"
+   ]
+  },
+  {
+   "n": 36,
+   "section": "General Awareness",
+   "qno": 16,
+   "qid": "630680599876",
+   "page": 13,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/36.png",
+    "w": 594,
+    "h": 27
+   },
+   "stem_text": "Who among the following started the Young Bengal Movement in Calcutta?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/36_1.png",
+     "w": 133,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/36_2.png",
+     "w": 103,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/36_3.png",
+     "w": 109,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/36_4.png",
+     "w": 84,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Dadabhai Naoroji",
+    "W.C. Bonnerji",
+    "Henry Derozio",
+    "A.O. Hume"
+   ]
+  },
+  {
+   "n": 37,
+   "section": "General Awareness",
+   "qno": 17,
+   "qid": "630680599888",
+   "page": 14,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/37.png",
+    "w": 382,
+    "h": 27
+   },
+   "stem_text": "Which of the following acids is found in orange?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/37_1.png",
+     "w": 79,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/37_2.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/37_3.png",
+     "w": 118,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/37_4.png",
+     "w": 84,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Citric acid",
+    "Oxalic acid",
+    "Methanoic acid",
+    "Lactic acid"
+   ]
+  },
+  {
+   "n": 38,
+   "section": "General Awareness",
+   "qno": 18,
+   "qid": "630680599886",
+   "page": 14,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/38.png",
+    "w": 683,
+    "h": 65
+   },
+   "stem_text": "Which of the following Articles of the Indian Constitution empowers the Vice President to act as President or discharge his functions during casual vacancies in the office or during the absence of the President?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/38_1.png",
+     "w": 75,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/38_2.png",
+     "w": 75,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/38_3.png",
+     "w": 75,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/38_4.png",
+     "w": 75,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Article 72",
+    "Article 61",
+    "Article 65",
+    "Article 52"
+   ]
+  },
+  {
+   "n": 39,
+   "section": "General Awareness",
+   "qno": 19,
+   "qid": "630680599882",
+   "page": 14,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/39.png",
+    "w": 530,
+    "h": 25
+   },
+   "stem_text": "Which of these hills is NOT included in Purvanchal or Eastern hills?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/39_1.png",
+     "w": 99,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/39_2.png",
+     "w": 99,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/39_3.png",
+     "w": 86,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/39_4.png",
+     "w": 79,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Manipur hills",
+    "Shevroy Hills",
+    "Patkai hills",
+    "Naga hills"
+   ]
+  },
+  {
+   "n": 40,
+   "section": "General Awareness",
+   "qno": 20,
+   "qid": "630680599874",
+   "page": 14,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/40.png",
+    "w": 651,
+    "h": 46
+   },
+   "stem_text": "In which of the following years was ICICI formed at the initiative of World Bank, the Government of India and representative of Indian Industry?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/40_1.png",
+     "w": 43,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/40_2.png",
+     "w": 43,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/40_3.png",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/40_4.png",
+     "w": 43,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "1982",
+    "1975",
+    "1955",
+    "1966"
+   ]
+  },
+  {
+   "n": 41,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 1,
+   "qid": "630680600116",
+   "page": 15,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/41.png",
+    "w": 655,
+    "h": 46
+   },
+   "stem_text": "The ratio of Amit’s and Ankit’s present age is 10 : 13. Amit is 18 years younger than Ankit. What will be the ratio of Amit’s age to Ankit’s age after 12 years?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/41_1.png",
+     "w": 36,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/41_2.png",
+     "w": 36,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/41_3.png",
+     "w": 36,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/41_4.png",
+     "w": 36,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "4 : 5",
+    "3 : 5",
+    "4 : 9",
+    "4 : 7"
+   ]
+  },
+  {
+   "n": 42,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 2,
+   "qid": "630680600110",
+   "page": 15,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/42.png",
+    "w": 558,
+    "h": 27
+   },
+   "stem_text": "If E1 is 8 times more than E2, then E2 is what percentage less than E1?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/42_1.png",
+     "w": 104,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/42_2.png",
+     "w": 105,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/42_3.png",
+     "w": 104,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/42_4.png",
+     "w": 104,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "96.96 percent",
+    "88.88 percent",
+    "80.88 percent",
+    "84.88 percent"
+   ]
+  },
+  {
+   "n": 43,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 3,
+   "qid": "630680600104",
+   "page": 16,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/43.png",
+    "w": 665,
+    "h": 500
+   },
+   "stem_text": "The line chart given below shows the production of 6 companies in 2 years P and Q. J1 = The total production of all companies in year P. J2 = The total production of all companies in year Q. What is the value of (J2 – J1)?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/43_1.png",
+     "w": 34,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/43_2.png",
+     "w": 33,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/43_3.png",
+     "w": 33,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/43_4.png",
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "125",
+    "110",
+    "150",
+    "85"
+   ]
+  },
+  {
+   "n": 44,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 4,
+   "qid": "630680600098",
+   "page": 16,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/44.png",
+    "w": 676,
+    "h": 65
+   },
+   "stem_text": "The average age of 40 students is 21 years. It was observed that while calculating the average age, the age of a student was taken as 20 years instead of 30 years. What will be the correct average age?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/44_1.png",
+     "w": 91,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/44_2.png",
+     "w": 91,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/44_3.png",
+     "w": 91,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/44_4.png",
+     "w": 91,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "21.25 years",
+    "21.22 years",
+    "12.12 years",
+    "23.84 years"
+   ]
+  },
+  {
+   "n": 45,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 5,
+   "qid": "630680600114",
+   "page": 17,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/45.png",
+    "w": 661,
+    "h": 46
+   },
+   "stem_text": "Three numbers P, Q and R are in the ratio of 6 : 5 : 3 respectively. If R is 32 less than the sum of P and Q, then what is the value of Q?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/45_1.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/45_2.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/45_3.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/45_4.png",
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "24",
+    "48",
+    "20",
+    "32"
+   ]
+  },
+  {
+   "n": 46,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 6,
+   "qid": "630680600102",
+   "page": 17,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/46.png",
+    "w": 674,
+    "h": 46
+   },
+   "stem_text": "What is the compound interest on (compounding annually) Rs. 14400 at the rate of 10 percent for 3 years?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/46_1.png",
+     "w": 85,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/46_2.png",
+     "w": 85,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/46_3.png",
+     "w": 85,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/46_4.png",
+     "w": 85,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Rs. 4214.8",
+    "Rs. 4712.6",
+    "Rs. 4812.6",
+    "Rs. 4766.4"
+   ]
+  },
+  {
+   "n": 47,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 7,
+   "qid": "630680600120",
+   "page": 17,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/47.png",
+    "w": 677,
+    "h": 46
+   },
+   "stem_text": "Each of the length, breadth and height of a cuboid is decreased by 12 percent. What is the percentage decrease in the total surface area of the cuboid?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/47_1.png",
+     "w": 104,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/47_2.png",
+     "w": 104,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/47_3.png",
+     "w": 104,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/47_4.png",
+     "w": 105,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "20.24 percent",
+    "24.78 percent",
+    "18.92 percent",
+    "22.56 percent"
+   ]
+  },
+  {
+   "n": 48,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 8,
+   "qid": "630680600108",
+   "page": 17,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/48.png",
+    "w": 345,
+    "h": 27
+   },
+   "stem_text": "For what value of M, 859M is divisible by 9?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/48_1.png",
+     "w": 15,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/48_2.png",
+     "w": 14,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/48_3.png",
+     "w": 14,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/48_4.png",
+     "w": 14,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "5",
+    "3",
+    "7",
+    "2"
+   ]
+  },
+  {
+   "n": 49,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 9,
+   "qid": "630680600112",
+   "page": 18,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/49.png",
+    "w": 670,
+    "h": 46
+   },
+   "stem_text": "Cost price of an article is Rs. 230. If the profit percentage is 12 percent, then what is the value of profit?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/49_1.png",
+     "w": 66,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/49_2.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/49_3.png",
+     "w": 66,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/49_4.png",
+     "w": 52,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Rs. 27.6",
+    "Rs. 30",
+    "Rs. 32.8",
+    "Rs. 35"
+   ]
+  },
+  {
+   "n": 50,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 10,
+   "qid": "630680600113",
+   "page": 18,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/50.png",
+    "w": 670,
+    "h": 46
+   },
+   "stem_text": "After giving a discount of 25 percent a cycle is sold for Rs. 7200. What is the marked price of the cycle?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/50_1.png",
+     "w": 72,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/50_2.png",
+     "w": 81,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/50_3.png",
+     "w": 72,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/50_4.png",
+     "w": 72,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Rs. 9500",
+    "Rs. 10000",
+    "Rs. 9000",
+    "Rs. 9600"
+   ]
+  },
+  {
+   "n": 51,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 11,
+   "qid": "630680600100",
+   "page": 18,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/51.png",
+    "w": 684,
+    "h": 65
+   },
+   "stem_text": "Simple interest and compound interest (compounding annually) on a principal at a certain rate of interest for 2 years is Rs. 28800 and Rs. 36000 respectively. What is the principal?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/51_1.png",
+     "w": 81,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/51_2.png",
+     "w": 81,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/51_3.png",
+     "w": 81,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/51_4.png",
+     "w": 81,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Rs. 30000",
+    "Rs. 28800",
+    "Rs. 29750",
+    "Rs. 28850"
+   ]
+  },
+  {
+   "n": 52,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 12,
+   "qid": "630680600119",
+   "page": 18,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/52.png",
+    "w": 678,
+    "h": 46
+   },
+   "stem_text": "A train of length 210 metres is running at a speed of 54 km/hr. In how much time it will completely cross a platform of 390 metres?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/52_1.png",
+     "w": 91,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/52_2.png",
+     "w": 91,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/52_3.png",
+     "w": 91,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/52_4.png",
+     "w": 91,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "50 seconds",
+    "60 seconds",
+    "40 seconds",
+    "30 seconds"
+   ]
+  },
+  {
+   "n": 53,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 13,
+   "qid": "630680600109",
+   "page": 19,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/53.png",
+    "w": 427,
+    "h": 25
+   },
+   "stem_text": "What is the value of 33 ÷ 11 + 75 ÷ 5 × 2 – 6 ÷ 12 × 30?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/53_1.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/53_2.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/53_3.png",
+     "w": 14,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/53_4.png",
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "15",
+    "18",
+    "9",
+    "42"
+   ]
+  },
+  {
+   "n": 54,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 14,
+   "qid": "630680600111",
+   "page": 19,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/54.png",
+    "w": 625,
+    "h": 46
+   },
+   "stem_text": "The population of a town is 30000. If every year the population increases by 20 percent, then what will be the population of the town after 3 years?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/54_1.png",
+     "w": 53,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/54_2.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/54_3.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/54_4.png",
+     "w": 52,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "51840",
+    "51720",
+    "50820",
+    "48000"
+   ]
+  },
+  {
+   "n": 55,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 15,
+   "qid": "630680600107",
+   "page": 19,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/55.png",
+    "w": 429,
+    "h": 26
+   },
+   "stem_text": "What is the Highest Common Factor of 12, 36 and 240",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/55_1.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/55_2.png",
+     "w": 24,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/55_3.png",
+     "w": 24,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/55_4.png",
+     "w": 33,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "12",
+    "30",
+    "18",
+    "480"
+   ]
+  },
+  {
+   "n": 56,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 16,
+   "qid": "630680600122",
+   "page": 19,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/56.png",
+    "w": 636,
+    "h": 50
+   },
+   "stem_text": "The breadth of a rectangular hall is 5/8 of its length. If the area of the floor is 160 metre 2, then what is the difference between the length and breadth of the hall?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/56_1.png",
+     "w": 61,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/56_2.png",
+     "w": 62,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/56_3.png",
+     "w": 71,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/56_4.png",
+     "w": 61,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "8 metre",
+    "6 metre",
+    "10 metre",
+    "4 metre"
+   ]
+  },
+  {
+   "n": 57,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 17,
+   "qid": "630680600117",
+   "page": 20,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/57.png",
+    "w": 684,
+    "h": 82
+   },
+   "stem_text": "X and Y together can complete a work in 60 days. Y and Z together can complete the same work in 90 days. If X, Y and Z all work together, then the same work gets completed in 45 days. How many days will X and Z together take to complete the same work?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/57_1.png",
+     "w": 73,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/57_2.png",
+     "w": 64,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/57_3.png",
+     "w": 64,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/57_4.png",
+     "w": 73,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "120 days",
+    "90 days",
+    "60 days",
+    "150 days"
+   ]
+  },
+  {
+   "n": 58,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 18,
+   "qid": "630680600105",
+   "page": 20,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/58.png",
+    "w": 680,
+    "h": 563
+   },
+   "stem_text": "The pie chart given below shows the number of employees in 6 different companies. The total number of employees in all these 6 companies 18000. The number of employees in a particular company is shown in terms of degree with respect to the total number of employee in all these 6 companies. Which of the following statement is correct? I. The difference between average number of employee in company C1 and C2 and the average number of employee in company C3 and C5 are 150. II. The number of employee in company C6 is 50 percent of the number of employee in company C4. III. The ratio of number of employee in company C2 to the number of employee in C6 are 2 : 15.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/58_1.png",
+     "w": 75,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/58_2.png",
+     "w": 55,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/58_3.png",
+     "w": 63,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/58_4.png",
+     "w": 59,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "I, II and III",
+    "I and II",
+    "II and III",
+    "I and III"
+   ]
+  },
+  {
+   "n": 59,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 19,
+   "qid": "630680600118",
+   "page": 21,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/59.png",
+    "w": 680,
+    "h": 65
+   },
+   "stem_text": "A truck left 8 hours early than the scheduled time and in order to reach its destination 600 km away on time, it had to decrease its usual speed by 20 km/hr. What is the usual speed of the truck?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/59_1.png",
+     "w": 73,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/59_2.png",
+     "w": 74,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/59_3.png",
+     "w": 73,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/59_4.png",
+     "w": 73,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "30 km/hr",
+    "50 km/hr",
+    "40 km/hr",
+    "60 km/hr"
+   ]
+  },
+  {
+   "n": 60,
+   "section": "Arithmetical and Numerical Ability",
+   "qno": 20,
+   "qid": "630680600099",
+   "page": 21,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/60.png",
+    "w": 666,
+    "h": 63
+   },
+   "stem_text": "The simple interest on a sum for 11 years is Rs. 42000. The rate of interest for the first 4 years is 3 percent per annum and for the next 7 years is 9 percent per annum. What is the sum?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/60_1.png",
+     "w": 81,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/60_2.png",
+     "w": 81,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/60_3.png",
+     "w": 81,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/60_4.png",
+     "w": 81,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Rs. 70000",
+    "Rs. 56000",
+    "Rs. 60000",
+    "Rs. 58000"
+   ]
+  },
+  {
+   "n": 61,
+   "section": "Test of English Language and Comprehension",
+   "qno": 1,
+   "qid": "630680599693",
+   "page": 21,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/61.png",
+    "w": 464,
+    "h": 44
+   },
+   "stem_text": "Choose the most appropriate synonym of the given word. Obstinate",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/61_1.png",
+     "w": 92,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/61_2.png",
+     "w": 63,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/61_3.png",
+     "w": 51,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/61_4.png",
+     "w": 78,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Headstrong",
+    "Devilish",
+    "Joyful",
+    "Agreeable"
+   ]
+  },
+  {
+   "n": 62,
+   "section": "Test of English Language and Comprehension",
+   "qno": 2,
+   "qid": "630680599694",
+   "page": 22,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/62.png",
+    "w": 459,
+    "h": 46
+   },
+   "stem_text": "Choose the most appropriate antonym of the given word. Quarantine",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/62_1.png",
+     "w": 59,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/62_2.png",
+     "w": 86,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/62_3.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/62_4.png",
+     "w": 109,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Quarrel",
+    "Assimilate",
+    "Mourn",
+    "Circumstance"
+   ]
+  },
+  {
+   "n": 63,
+   "section": "Test of English Language and Comprehension",
+   "qno": 3,
+   "qid": "630680599675",
+   "page": 22,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/63.png",
+    "w": 484,
+    "h": 46
+   },
+   "stem_text": "Choose the most appropriate option for the given blank. You can’t hear the chirping of the birds from outside, ______?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/63_1.png",
+     "w": 74,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/63_2.png",
+     "w": 51,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/63_3.png",
+     "w": 63,
+     "h": 22
+    },
+    {
+     "src": "img/2024-02-07-s2/63_4.png",
+     "w": 71,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "were they",
+    "is she",
+    "can you",
+    "was they"
+   ]
+  },
+  {
+   "n": 64,
+   "section": "Test of English Language and Comprehension",
+   "qno": 4,
+   "qid": "630680599687",
+   "page": 22,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/64.png",
+    "w": 352,
+    "h": 26
+   },
+   "stem_text": "Select the sentence with no spelling errors",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/64_1.png",
+     "w": 457,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/64_2.png",
+     "w": 453,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/64_3.png",
+     "w": 457,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/64_4.png",
+     "w": 459,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Compliance with the traffic laws is neccesary for safe driving.",
+    "Compliance with the trafic laws is necessary for safe driving.",
+    "Complience with the traffic laws is necessary for safe driving.",
+    "Compliance with the traffic laws is necessary for safe driving."
+   ]
+  },
+  {
+   "n": 65,
+   "section": "Test of English Language and Comprehension",
+   "qno": 5,
+   "qid": "630680599691",
+   "page": 22,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/65.png",
+    "w": 677,
+    "h": 46
+   },
+   "stem_text": "Choose the most appropriate antonym of the underlined word in the given sentence. We should always be friendly to others and help them in need.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/65_1.png",
+     "w": 58,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/65_2.png",
+     "w": 64,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/65_3.png",
+     "w": 78,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/65_4.png",
+     "w": 82,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Hostile",
+    "Igneous",
+    "Scorching",
+    "Mammoth"
+   ]
+  },
+  {
+   "n": 66,
+   "section": "Test of English Language and Comprehension",
+   "qno": 6,
+   "qid": "630680599682",
+   "page": 23,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/66.png",
+    "w": 430,
+    "h": 121
+   },
+   "stem_text": "Rearrange the parts of the sentence in correct order. Developing basic P. is the only way to face an Q. infrastructure and the production sector R. responsibility to help states in this respect S. economic crisis and the Centre has the",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/66_1.png",
+     "w": 47,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/66_2.png",
+     "w": 46,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/66_3.png",
+     "w": 46,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/66_4.png",
+     "w": 46,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "QPSR",
+    "RSPQ",
+    "SRPQ",
+    "PRSQ"
+   ]
+  },
+  {
+   "n": 67,
+   "section": "Test of English Language and Comprehension",
+   "qno": 7,
+   "qid": "630680599690",
+   "page": 23,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/67.png",
+    "w": 650,
+    "h": 46
+   },
+   "stem_text": "Choose the most appropriate idiom for the given situation. The team stopped working since they had been working for 6 hours continuously.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/67_1.png",
+     "w": 128,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/67_2.png",
+     "w": 161,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/67_3.png",
+     "w": 88,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/67_4.png",
+     "w": 92,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Down to the wire",
+    "Cracked someone up",
+    "Flip the bird",
+    "Call it a day"
+   ]
+  },
+  {
+   "n": 68,
+   "section": "Test of English Language and Comprehension",
+   "qno": 8,
+   "qid": "630680599685",
+   "page": 23,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/68.png",
+    "w": 352,
+    "h": 27
+   },
+   "stem_text": "Select the sentence with no spelling errors",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/68_1.png",
+     "w": 503,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/68_2.png",
+     "w": 530,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/68_3.png",
+     "w": 535,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/68_4.png",
+     "w": 526,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "I'd like to rich a consensus on the isue before we take a formal vote.",
+    "I'd like to reach a consensus on the essue before we take a formal vote.",
+    "I'd like to reach a conssensus on the issue before we take a formal vote.",
+    "I'd like to reach a consensus on the issue before we take a formal vote."
+   ]
+  },
+  {
+   "n": 69,
+   "section": "Test of English Language and Comprehension",
+   "qno": 9,
+   "qid": "630680599684",
+   "page": 24,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/69.png",
+    "w": 680,
+    "h": 216
+   },
+   "stem_text": "The question below consists of a set of labelled sentences. Out of the four options given, select the most logical order of the sentences to form a coherent paragraph. P. As the Plains was settled and grassland converted for crops and grazing, fires were seen as a threat and extinguished. Q. Historically, fires set by lightning burned naturally at regular intervals across the Great Plains. R. Native Americans, who saw the benefits, periodically burned the prairie to improve grazing conditions for buffalo. S. In the last 50 years, as woody plants began increasing and transforming the grassland into a shrub ecosystem, fire has returned to the Plains in the form of controlled burns.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/69_1.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/69_2.png",
+     "w": 47,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/69_3.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/69_4.png",
+     "w": 48,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "SRQP",
+    "PSQR",
+    "RSQP",
+    "QRPS"
+   ]
+  },
+  {
+   "n": 70,
+   "section": "Test of English Language and Comprehension",
+   "qno": 10,
+   "qid": "630680599679",
+   "page": 24,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/70.png",
+    "w": 685,
+    "h": 65
+   },
+   "stem_text": "A sentence has been given with a blank to be filled with an appropriate option. Choose the correct alternative. He took another bite and chewed ______.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/70_1.png",
+     "w": 41,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/70_2.png",
+     "w": 54,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/70_3.png",
+     "w": 53,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/70_4.png",
+     "w": 64,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "slow",
+    "slower",
+    "slowly",
+    "slowest"
+   ]
+  },
+  {
+   "n": 71,
+   "section": "Test of English Language and Comprehension",
+   "qno": 11,
+   "qid": "630680599678",
+   "page": 24,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/71.png",
+    "w": 685,
+    "h": 65
+   },
+   "stem_text": "A sentence has been given with a blank to be filled with an appropriate option. Choose the correct alternative. Nina felt her eyes brim ______ tears and blinked hard.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/71_1.png",
+     "w": 36,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/71_2.png",
+     "w": 21,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/71_3.png",
+     "w": 20,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/71_4.png",
+     "w": 26,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "with",
+    "by",
+    "of",
+    "off"
+   ]
+  },
+  {
+   "n": 72,
+   "section": "Test of English Language and Comprehension",
+   "qno": 12,
+   "qid": "630680599681",
+   "page": 25,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/72.png",
+    "w": 685,
+    "h": 84
+   },
+   "stem_text": "A sentence has been given with a blank to be filled with an appropriate option. Choose the correct alternative. The sea provides humanity with a bounty of nutrient-rich food, which we have benefited ______ thousands of years.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/72_1.png",
+     "w": 70,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/72_2.png",
+     "w": 26,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/72_3.png",
+     "w": 59,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/72_4.png",
+     "w": 60,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "for since",
+    "for",
+    "of from",
+    "from of"
+   ]
+  },
+  {
+   "n": 73,
+   "section": "Test of English Language and Comprehension",
+   "qno": 13,
+   "qid": "630680599680",
+   "page": 25,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/73.png",
+    "w": 685,
+    "h": 65
+   },
+   "stem_text": "A sentence has been given with a blank to be filled with an appropriate option. Choose the correct alternative. Melitopol residents ______ the streets following the alleged kidnapping of mayor.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/73_1.png",
+     "w": 60,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/73_2.png",
+     "w": 57,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/73_3.png",
+     "w": 71,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/73_4.png",
+     "w": 65,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "took on",
+    "took to",
+    "taken off",
+    "taken at"
+   ]
+  },
+  {
+   "n": 74,
+   "section": "Test of English Language and Comprehension",
+   "qno": 14,
+   "qid": "630680599677",
+   "page": 25,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/74.png",
+    "w": 452,
+    "h": 46
+   },
+   "stem_text": "Choose the most appropriate option for the given blank. She was wearing a ball gown in the party, ______?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/74_1.png",
+     "w": 95,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/74_2.png",
+     "w": 86,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/74_3.png",
+     "w": 91,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/74_4.png",
+     "w": 68,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "wasn’t them",
+    "wasn’t she",
+    "weren’t they",
+    "isn’t she"
+   ]
+  },
+  {
+   "n": 75,
+   "section": "Test of English Language and Comprehension",
+   "qno": 15,
+   "qid": "630680599688",
+   "page": 26,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/75.png",
+    "w": 484,
+    "h": 46
+   },
+   "stem_text": "Choose the most appropriate idiom for the given situation. She prepared herself for hard work as her exams were near.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/75_1.png",
+     "w": 115,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/75_2.png",
+     "w": 159,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/75_3.png",
+     "w": 148,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/75_4.png",
+     "w": 101,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Drag one's feet",
+    "Roll up one's sleeves",
+    "Back to square one",
+    "Hit the books"
+   ]
+  },
+  {
+   "n": 76,
+   "section": "Test of English Language and Comprehension",
+   "qno": 16,
+   "qid": "630680599696",
+   "page": 26,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/76.png",
+    "w": 687,
+    "h": 327
+   },
+   "stem_text": "Comprehension: Read the following passage and answer the questions given below. T he two main reasons of this chronic and unmanageable problem is rapidly ever increasing population and defective education system. Such a huge population, India finds it difficult to make any significant success in the areas of employment, alleviation of poverty and backwardness. Every sixth person in the world is an Indian. In other words, we are adding an Australia to our population every year or to Japan every ten years. T here are about 31 new babies every minute or 45,000 new people daily. T hus, every year there are about 16 million more people to feed, cloth, educate and give employment. T his prevailing trend of population growth is quite disturbing. Unemployment rate in India is showing an increasing trend since 2011 when it was 3.5 percent. T he same rose to 3.6 percent in 2012 and climbed to 3.7 percent last year. Through this passage, the author’s main idea is to bring to your notice the ____________.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/76_1.png",
+     "w": 312,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/76_2.png",
+     "w": 284,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/76_3.png",
+     "w": 274,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/76_4.png",
+     "w": 417,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "population growth of Japan and Australia",
+    "low population growth and its benefits",
+    "rate of poverty in India and its cause",
+    "population explosion in India and the resulting problems"
+   ]
+  },
+  {
+   "n": 77,
+   "section": "Test of English Language and Comprehension",
+   "qno": 17,
+   "qid": "630680599699",
+   "page": 27,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/77.png",
+    "w": 687,
+    "h": 382
+   },
+   "stem_text": "Comprehension: Read the following passage and answer the questions given below. T he two main reasons of this chronic and unmanageable problem is rapidly ever increasing population and defective education system. Such a huge population, India finds it difficult to make any significant success in the areas of employment, alleviation of poverty and backwardness. Every sixth person in the world is an Indian. In other words, we are adding an Australia to our population every year or to Japan every ten years. T here are about 31 new babies every minute or 45,000 new people daily. T hus, every year there are about 16 million more people to feed, cloth, educate and give employment. T his prevailing trend of population growth is quite disturbing. Unemployment rate in India is showing an increasing trend since 2011 when it was 3.5 percent. T he same rose to 3.6 percent in 2012 and climbed to 3.7 percent last year. According to the passage, which of these problems cannot be successfully tackled due to a large population? I. Unemployment II. Poverty III. Backwardness",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/77_1.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/77_2.png",
+     "w": 56,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/77_3.png",
+     "w": 101,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/77_4.png",
+     "w": 75,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Only I",
+    "Only III",
+    "Only II and III",
+    "I, II and III"
+   ]
+  },
+  {
+   "n": 78,
+   "section": "Test of English Language and Comprehension",
+   "qno": 18,
+   "qid": "630680599697",
+   "page": 27,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/78.png",
+    "w": 687,
+    "h": 327
+   },
+   "stem_text": "Comprehension: Read the following passage and answer the questions given below. T he two main reasons of this chronic and unmanageable problem is rapidly ever increasing population and defective education system. Such a huge population, India finds it difficult to make any significant success in the areas of employment, alleviation of poverty and backwardness. Every sixth person in the world is an Indian. In other words, we are adding an Australia to our population every year or to Japan every ten years. T here are about 31 new babies every minute or 45,000 new people daily. T hus, every year there are about 16 million more people to feed, cloth, educate and give employment. T his prevailing trend of population growth is quite disturbing. Unemployment rate in India is showing an increasing trend since 2011 when it was 3.5 percent. T he same rose to 3.6 percent in 2012 and climbed to 3.7 percent last year. Through the given statement 'we are adding an Australia to our population every year', the author implies that ____________.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/78_1.png",
+     "w": 408,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/78_2.png",
+     "w": 425,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/78_3.png",
+     "w": 625,
+     "h": 46
+    },
+    {
+     "src": "img/2024-02-07-s2/78_4.png",
+     "w": 659,
+     "h": 46
+    }
+   ],
+   "option_text": [
+    "our population growth is equivalent to that of Australia",
+    "population composition of India and Australia, is similar.",
+    "3. the number of people added to Australia’s population is equal to India’s entire population",
+    "4. the number of people added to India’s population every year is equal to Australia’s entire population"
+   ]
+  },
+  {
+   "n": 79,
+   "section": "Test of English Language and Comprehension",
+   "qno": 19,
+   "qid": "630680599698",
+   "page": 28,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/79.png",
+    "w": 687,
+    "h": 325
+   },
+   "stem_text": "Comprehension: Read the following passage and answer the questions given below. T he two main reasons of this chronic and unmanageable problem is rapidly ever increasing population and defective education system. Such a huge population, India finds it difficult to make any significant success in the areas of employment, alleviation of poverty and backwardness. Every sixth person in the world is an Indian. In other words, we are adding an Australia to our population every year or to Japan every ten years. T here are about 31 new babies every minute or 45,000 new people daily. T hus, every year there are about 16 million more people to feed, cloth, educate and give employment. T his prevailing trend of population growth is quite disturbing. Unemployment rate in India is showing an increasing trend since 2011 when it was 3.5 percent. T he same rose to 3.6 percent in 2012 and climbed to 3.7 percent last year. Choose the word that has the most nearly the same meaning as the word given. Alleviation",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/79_1.png",
+     "w": 75,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/79_2.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/79_3.png",
+     "w": 69,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/79_4.png",
+     "w": 86,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Eradicate",
+    "Indigenous",
+    "Intensify",
+    "Impressive"
+   ]
+  },
+  {
+   "n": 80,
+   "section": "Test of English Language and Comprehension",
+   "qno": 20,
+   "qid": "630680599700",
+   "page": 28,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/80.png",
+    "w": 687,
+    "h": 327
+   },
+   "stem_text": "Comprehension: Read the following passage and answer the questions given below. T he two main reasons of this chronic and unmanageable problem is rapidly ever increasing population and defective education system. Such a huge population, India finds it difficult to make any significant success in the areas of employment, alleviation of poverty and backwardness. Every sixth person in the world is an Indian. In other words, we are adding an Australia to our population every year or to Japan every ten years. T here are about 31 new babies every minute or 45,000 new people daily. T hus, every year there are about 16 million more people to feed, cloth, educate and give employment. T his prevailing trend of population growth is quite disturbing. Unemployment rate in India is showing an increasing trend since 2011 when it was 3.5 percent. T he same rose to 3.6 percent in 2012 and climbed to 3.7 percent last year. Which of the following words is opposite in meaning to the word ‘extinct' as used in the passage?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/80_1.png",
+     "w": 75,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/80_2.png",
+     "w": 33,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/80_3.png",
+     "w": 68,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/80_4.png",
+     "w": 61,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "prevailing",
+    "lost",
+    "obsolete",
+    "defunct"
+   ]
+  },
+  {
+   "n": 81,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 1,
+   "qid": "630680600014",
+   "page": 29,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/81.png",
+    "w": 465,
+    "h": 119
+   },
+   "stem_text": "1. कहानियां, जिसमें बेहतर सीख, संस्कार व जीवन में अच्छी चीजों 2. बच्चों के कोमल मन में बातों को गहराई तक पहुंंचाने का 3. की ओर बढ़ने की प्रेेरणा मौजूद होती है 4. तरीका कहानियों से बेहतर और क्या हो सकता है। खासकर, पंचतंत्र की प्रस्तुत खंडित वाक्य में वाक्य संरचना का सही क्रम क्या होगा?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/81_1.png",
+     "w": 55,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/81_2.png",
+     "w": 55,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/81_3.png",
+     "w": 55,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/81_4.png",
+     "w": 55,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "1,2,4,3",
+    "4,3,1,2",
+    "2,4,1,3",
+    "3,4,1,2"
+   ]
+  },
+  {
+   "n": 82,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 2,
+   "qid": "630680600010",
+   "page": 29,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/82.png",
+    "w": 657,
+    "h": 75
+   },
+   "stem_text": "निम्नलिखित प्रश्न में, दिए गए चार विकल्पों में से, उस विकल्प का चयन करें जो दिए गए मुहावरे के अर्थ को सर्वश्रेेष्ठ रूप से व्यक्त करता है। टुकुर-टुकुर देखना",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/82_1.png",
+     "w": 110,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/82_2.png",
+     "w": 94,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/82_3.png",
+     "w": 110,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/82_4.png",
+     "w": 138,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "बहुत लज्जि त होना",
+    "बुरा-भला कहना",
+    "खूब परिश्रम करना",
+    "टकटकी लगाकर देखना"
+   ]
+  },
+  {
+   "n": 83,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 3,
+   "qid": "630680600021",
+   "page": 29,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/83.png",
+    "w": 455,
+    "h": 53
+   },
+   "stem_text": "दिए गए वाक्य में उचित विशेषण का चयन करके रिक्त स्थाान की पूर्ति करें| महाराज जी के चर्चे तो ______ लोकों में फैले हुए हैं|",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/83_1.png",
+     "w": 33,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/83_2.png",
+     "w": 46,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/83_3.png",
+     "w": 41,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/83_4.png",
+     "w": 49,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "तीनों",
+    "स्वभाव",
+    "प्रत्येक",
+    "जिसको"
+   ]
+  },
+  {
+   "n": 84,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 4,
+   "qid": "630680600009",
+   "page": 30,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/84.png",
+    "w": 657,
+    "h": 75
+   },
+   "stem_text": "निम्नलिखित प्रश्न में, दिए गए चार विकल्पों में से, उस विकल्प का चयन करें जो दिए गए मुहावरे के अर्थ को सर्वश्रेेष्ठ रूप से व्यक्त करता है। तौल-तौल कर मुँह से शब्द निकालना",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/84_1.png",
+     "w": 71,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/84_2.png",
+     "w": 75,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/84_3.png",
+     "w": 168,
+     "h": 26
+    },
+    {
+     "src": "img/2024-02-07-s2/84_4.png",
+     "w": 102,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "क्रोोध दबाना",
+    "बातें बदलना",
+    "बहुत सोच-विचार कर बोलना",
+    "नुकसान पहुंंचाना"
+   ]
+  },
+  {
+   "n": 85,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 5,
+   "qid": "630680600015",
+   "page": 30,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/85.png",
+    "w": 253,
+    "h": 49
+   },
+   "stem_text": "निम्नलिखित शब्द का संधि विच्छेेद करें| प्रमाण",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/85_1.png",
+     "w": 55,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/85_2.png",
+     "w": 55,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/85_3.png",
+     "w": 48,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/85_4.png",
+     "w": 66,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "पर+मान",
+    "प्राा+माण",
+    "प्र+मान",
+    "परम+अण"
+   ]
+  },
+  {
+   "n": 86,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 6,
+   "qid": "630680600011",
+   "page": 30,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/86.png",
+    "w": 661,
+    "h": 74
+   },
+   "stem_text": "निम्नलिखित प्रश्न में, दिए गए चार विकल्पों में से, उस विकल्प का चयन करें जो दी गई लोकोक्ति के अर्थ को सर्वश्रेेष्ठ रूप से व्यक्त करता है। अपना हाथ जगन्नााथ",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/86_1.png",
+     "w": 109,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/86_2.png",
+     "w": 147,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/86_3.png",
+     "w": 232,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/86_4.png",
+     "w": 124,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "दोहरा फायदा होना",
+    "पूरी तरह अनियंत्रित होना",
+    "स्वंय द्वाारा किया गया कार्य अच्छाा होता है",
+    "दोनों ओर संकट होना"
+   ]
+  },
+  {
+   "n": 87,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 7,
+   "qid": "630680600012",
+   "page": 31,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/87.png",
+    "w": 490,
+    "h": 119
+   },
+   "stem_text": "1. आश्विन के महीने का तीसरा पहर था। हर तरफ रामलीला का उत्साह था 2. अचानक एक व्यक्ति वहां मेरे बारे में पूछते हुए व मेरा नाम लेते हुए वहां आया 3. मैं भी अपने एक दोस्त के घर था, वहां ताश की बाजी चल रही थी 4. और मेरे बगल की कुर्सी पर आकर बैठ गया। मैं उसे नहीं जानता था प्रस्तुत खंडित वाक्य में वाक्य संरचना का सही क्रम क्या होगा?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/87_1.png",
+     "w": 55,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/87_2.png",
+     "w": 55,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/87_3.png",
+     "w": 55,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/87_4.png",
+     "w": 55,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "4,1,2,3",
+    "2,1,3,4",
+    "1,3,2,4",
+    "3,4,1,2"
+   ]
+  },
+  {
+   "n": 88,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 8,
+   "qid": "630680600020",
+   "page": 31,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/88.png",
+    "w": 434,
+    "h": 53
+   },
+   "stem_text": "दिए गए वाक्य में उचित संज्ञाा का चयन करके रिक्त स्थाान की पूर्ति करें| माही ने आते ही ______ से सबका दिल जीत लिया|",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/88_1.png",
+     "w": 42,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/88_2.png",
+     "w": 43,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/88_3.png",
+     "w": 57,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/88_4.png",
+     "w": 31,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "लकड़ी",
+    "प्राार्थना",
+    "प्लास्टिक",
+    "प्यार"
+   ]
+  },
+  {
+   "n": 89,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 9,
+   "qid": "630680600004",
+   "page": 31,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/89.png",
+    "w": 308,
+    "h": 49
+   },
+   "stem_text": "नीचे दिए गए शब्द का पर्यायवाची शब्द ज्ञाात करें| गणेश",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/89_1.png",
+     "w": 34,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/89_2.png",
+     "w": 58,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/89_3.png",
+     "w": 56,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/89_4.png",
+     "w": 50,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "नीरद",
+    "चक्रपाणि",
+    "कौशलेन्द्र",
+    "लम्बोदर"
+   ]
+  },
+  {
+   "n": 90,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 10,
+   "qid": "630680600002",
+   "page": 32,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/90.png",
+    "w": 322,
+    "h": 54
+   },
+   "stem_text": "निम्नलिखित शब्द के अनेकार्थी शब्द का चयन करें| गुण",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/90_1.png",
+     "w": 31,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/90_2.png",
+     "w": 35,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/90_3.png",
+     "w": 35,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/90_4.png",
+     "w": 53,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "लाल",
+    "धतूरा",
+    "इच्छाा",
+    "विशेषता"
+   ]
+  },
+  {
+   "n": 91,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 11,
+   "qid": "630680600007",
+   "page": 32,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/91.png",
+    "w": 284,
+    "h": 50
+   },
+   "stem_text": "निम्नलिखित शब्द का विलोम शब्द ज्ञाात करें| मोक्ष",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/91_1.png",
+     "w": 43,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/91_2.png",
+     "w": 40,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/91_3.png",
+     "w": 34,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/91_4.png",
+     "w": 32,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "खगोल",
+    "शाश्वत",
+    "बंधन",
+    "सभ्य"
+   ]
+  },
+  {
+   "n": 92,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 12,
+   "qid": "630680600019",
+   "page": 32,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/92.png",
+    "w": 443,
+    "h": 52
+   },
+   "stem_text": "दिए गए वाक्य में उचित कारक का चयन करके रिक्त स्थाान की पूर्ति करें| मिठाई ______ डब्बे में से एक मिठाई निकालकर ले आओ|",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/92_1.png",
+     "w": 22,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/92_2.png",
+     "w": 15,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/92_3.png",
+     "w": 18,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/92_4.png",
+     "w": 21,
+     "h": 22
+    }
+   ],
+   "option_text": [
+    "का",
+    "में",
+    "के",
+    "पर"
+   ]
+  },
+  {
+   "n": 93,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 13,
+   "qid": "630680600017",
+   "page": 32,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/93.png",
+    "w": 253,
+    "h": 51
+   },
+   "stem_text": "निम्नलिखित शब्द का संधि विच्छेेद करें| इत्यादि",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/93_1.png",
+     "w": 63,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/93_2.png",
+     "w": 61,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/93_3.png",
+     "w": 65,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/93_4.png",
+     "w": 67,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "इत+आदि",
+    "इट+आदि",
+    "इद:+आदि",
+    "इति+आदि"
+   ]
+  },
+  {
+   "n": 94,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 14,
+   "qid": "630680600018",
+   "page": 33,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/94.png",
+    "w": 439,
+    "h": 53
+   },
+   "stem_text": "दिए गए वाक्य में उचित क्रि या का चयन करके रिक्त स्थाान की पूर्ति करें| ठंड के मारे मेरे दांत भी ______ लगे|",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/94_1.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/94_2.png",
+     "w": 59,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/94_3.png",
+     "w": 52,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/94_4.png",
+     "w": 40,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "लंगड़ाने",
+    "कटकटाने",
+    "सठियाने",
+    "कांपने"
+   ]
+  },
+  {
+   "n": 95,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 15,
+   "qid": "630680600006",
+   "page": 33,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/95.png",
+    "w": 308,
+    "h": 49
+   },
+   "stem_text": "नीचे दिए गए शब्द का पर्यायवाची शब्द ज्ञाात करें| रमा",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/95_1.png",
+     "w": 34,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/95_2.png",
+     "w": 28,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/95_3.png",
+     "w": 38,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/95_4.png",
+     "w": 21,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "निशा",
+    "फूल",
+    "कटक",
+    "श्रीी"
+   ]
+  },
+  {
+   "n": 96,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 16,
+   "qid": "630680600001",
+   "page": 34,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/96.png",
+    "w": 690,
+    "h": 536
+   },
+   "stem_text": "Comprehension: निम्नलिखित गद्यांांश के आधार पर पांच प्रश्न दिए गए हैं। गद्यांांश को ध्यानपूर्वक पढ़ें तथा प्रत्येक प्रश्न के चार विकल्पों में से सही विकल्प चुनें| एक शोध के अनुसार, जलवायु परिवर्तन के कारण गर्म तापमान यूरोपीय आल्प्स में पहाड़ीी बकरियों की जीवन शैली को बदल रहा है। अल्पाइन आइबेक्स (कैपरा आइबेक्स) एक पहाड़ीी बकरी की प्रजाति है जो गर्म दिनों से बचने के लिए अपनी दैनिक आदतों को रात की आदतों में बदलने के लिए मजबूर हैं। जीवनशैली में यह बदलाव उन्हें भेड़ियों जैसे शिकारियों के प्रति संवेदनशील बना रहा है, जिससे उनकी आवाजाही में बाधा आ रही है और अंततः उनकी जनसंख्या में गिरावट आ सकती है। इटली में सा री विश्वविद्याालय और फेरा विश्वविद्याालय के शोधकर्ताओं ने 14 वर्षों की अवधि में 47 आइबेक्स का अध्ययन किया। अध्ययन, जिसका शीर्षक है- “सीकिंग टेम्पोोरल रिफ्यूजिया टू हीट स्ट्रेेस: परभक्षीी जोखिम के बावजूद रात्रिकालीन गतिविधि में वृद्धि”, रॉयल सोसाइटी जर्नल में प्रकाशित हुई थी। मोशन सेंसर और ग्लोबल पोजिशनिंग सिस्टम ट्रैैकर्स का उपयोग करके बकरियों को 2006 और 2019 के बीच ट्रैैक किया गया था। शोधकर्ताओं ने नोट किया कि चंद्रमा की रोशनी के कारण गर्म दिनों और चमकदार रातों के दौरान आइबेक्स की रात्रि गतिविधियां बढ़ गईं। “मनुष्यों की व्याापक उपस्थि ति या भूदृश्य संरचना के कारण अनुकूल क्षेेत्रों में प्रवास में बाधा उत्पन्न हो सकती है। ऐसे मामलों में, जानवर अस्थाायी आयाम में अपने पारिस्थि तिक स्थाान, यानी उनकी दैनिक गतिविधि लय को संशोधित करके अपनी वर्तमान वितरण सीमा और इष्टतम थर्मल आला को बनाए रख सकते हैं, ”उन्होंने लिखा। जानवर शाम के ठंडे घंटों के कारण ऊर्जा संतुलन और कुशल गर्मी अपव्यय प्रााप्त करने के लिए ऐसा करते हैं। व्यवहार पैटर्न में बदलाव इस बात का प्रााथमिक प्रमाण है कि जानवर गर्मी के तनाव से बच रहे हैं और रात की गतिविधियों को अपना रहे हैं और इस प्रक्रिया में, शिकार के जोखिम बढ़ रहे हैं। जलवायु परिवर्तन के अलावा, मानव गतिविधियाँ, शहरी विकास, कृषि, शिकार और अन्य जैसे अन्य दबाव भी स्तनपायी प्रजातियों की रात्रिचर गतिविधि में वैश्विक वृद्धि को बढ़ाा रहे हैं। गद्यांांश के आधार पर उचित केन्द्रीय विषय का चयन करें|",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/96_1.png",
+     "w": 278,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/96_2.png",
+     "w": 439,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/96_3.png",
+     "w": 251,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/96_4.png",
+     "w": 232,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "शोध और उनमें प्रकाशित तथ्य की जांच ज़रूरी है",
+    "अल्पाइन आइबेक्स की बदलती गतिविधियाँ और घटती जनसंख्या का जोखिम",
+    "परिवर्तन मानव जीवन की महत्वपूर्ण शैली है",
+    "अल्पाइन आइबेक्स की वि ध प्रजातियाँ"
+   ]
+  },
+  {
+   "n": 97,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 17,
+   "qid": "630680599998",
+   "page": 35,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/97.png",
+    "w": 690,
+    "h": 536
+   },
+   "stem_text": "Comprehension: निम्नलिखित गद्यांांश के आधार पर पांच प्रश्न दिए गए हैं। गद्यांांश को ध्यानपूर्वक पढ़ें तथा प्रत्येक प्रश्न के चार विकल्पों में से सही विकल्प चुनें| एक शोध के अनुसार, जलवायु परिवर्तन के कारण गर्म तापमान यूरोपीय आल्प्स में पहाड़ीी बकरियों की जीवन शैली को बदल रहा है। अल्पाइन आइबेक्स (कैपरा आइबेक्स) एक पहाड़ीी बकरी की प्रजाति है जो गर्म दिनों से बचने के लिए अपनी दैनिक आदतों को रात की आदतों में बदलने के लिए मजबूर हैं। जीवनशैली में यह बदलाव उन्हें भेड़ियों जैसे शिकारियों के प्रति संवेदनशील बना रहा है, जिससे उनकी आवाजाही में बाधा आ रही है और अंततः उनकी जनसंख्या में गिरावट आ सकती है। इटली में सा री विश्वविद्याालय और फेरा विश्वविद्याालय के शोधकर्ताओं ने 14 वर्षों की अवधि में 47 आइबेक्स का अध्ययन किया। अध्ययन, जिसका शीर्षक है- “सीकिंग टेम्पोोरल रिफ्यूजिया टू हीट स्ट्रेेस: परभक्षीी जोखिम के बावजूद रात्रिकालीन गतिविधि में वृद्धि”, रॉयल सोसाइटी जर्नल में प्रकाशित हुई थी। मोशन सेंसर और ग्लोबल पोजिशनिंग सिस्टम ट्रैैकर्स का उपयोग करके बकरियों को 2006 और 2019 के बीच ट्रैैक किया गया था। शोधकर्ताओं ने नोट किया कि चंद्रमा की रोशनी के कारण गर्म दिनों और चमकदार रातों के दौरान आइबेक्स की रात्रि गतिविधियां बढ़ गईं। “मनुष्यों की व्याापक उपस्थि ति या भूदृश्य संरचना के कारण अनुकूल क्षेेत्रों में प्रवास में बाधा उत्पन्न हो सकती है। ऐसे मामलों में, जानवर अस्थाायी आयाम में अपने पारिस्थि तिक स्थाान, यानी उनकी दैनिक गतिविधि लय को संशोधित करके अपनी वर्तमान वितरण सीमा और इष्टतम थर्मल आला को बनाए रख सकते हैं, ”उन्होंने लिखा। जानवर शाम के ठंडे घंटों के कारण ऊर्जा संतुलन और कुशल गर्मी अपव्यय प्रााप्त करने के लिए ऐसा करते हैं। व्यवहार पैटर्न में बदलाव इस बात का प्रााथमिक प्रमाण है कि जानवर गर्मी के तनाव से बच रहे हैं और रात की गतिविधियों को अपना रहे हैं और इस प्रक्रिया में, शिकार के जोखिम बढ़ रहे हैं। जलवायु परिवर्तन के अलावा, मानव गतिविधियाँ, शहरी विकास, कृषि, शिकार और अन्य जैसे अन्य दबाव भी स्तनपायी प्रजातियों की रात्रिचर गतिविधि में वैश्विक वृद्धि को बढ़ाा रहे हैं। गद्यांांश के आधार पर उस विकल्प का चयन करें जिसमें दिया गया तथ्य नहीं हें|",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/97_1.png",
+     "w": 401,
+     "h": 26
+    },
+    {
+     "src": "img/2024-02-07-s2/97_2.png",
+     "w": 341,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/97_3.png",
+     "w": 515,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/97_4.png",
+     "w": 643,
+     "h": 46
+    }
+   ],
+   "option_text": [
+    "अल्पाइन आइबेक्स (कैपरा आइबेक्स) एक पहाड़ीी बकरी की प्रजाति है|",
+    "व्यवहार पैटर्न में बदलाव से शिकार के जोखिम कम हो रहे हैं।",
+    "जीवनशैली में बदलाव के कारण अल्पाइन आइबेक्स की जनसंख्या में गिरावट आ सकती है।",
+    "4. गर्म दिनों से बचने के लिए अल्पाइन आइबेक्स अपनी दैनिक आदतों को रात की आदतों में बदलने के लिए मजबूर हैं।"
+   ]
+  },
+  {
+   "n": 98,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 18,
+   "qid": "630680600000",
+   "page": 36,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/98.png",
+    "w": 690,
+    "h": 554
+   },
+   "stem_text": "Comprehension: निम्नलिखित गद्यांांश के आधार पर पांच प्रश्न दिए गए हैं। गद्यांांश को ध्यानपूर्वक पढ़ें तथा प्रत्येक प्रश्न के चार विकल्पों में से सही विकल्प चुनें| एक शोध के अनुसार, जलवायु परिवर्तन के कारण गर्म तापमान यूरोपीय आल्प्स में पहाड़ीी बकरियों की जीवन शैली को बदल रहा है। अल्पाइन आइबेक्स (कैपरा आइबेक्स) एक पहाड़ीी बकरी की प्रजाति है जो गर्म दिनों से बचने के लिए अपनी दैनिक आदतों को रात की आदतों में बदलने के लिए मजबूर हैं। जीवनशैली में यह बदलाव उन्हें भेड़ियों जैसे शिकारियों के प्रति संवेदनशील बना रहा है, जिससे उनकी आवाजाही में बाधा आ रही है और अंततः उनकी जनसंख्या में गिरावट आ सकती है। इटली में सा री विश्वविद्याालय और फेरा विश्वविद्याालय के शोधकर्ताओं ने 14 वर्षों की अवधि में 47 आइबेक्स का अध्ययन किया। अध्ययन, जिसका शीर्षक है- “सीकिंग टेम्पोोरल रिफ्यूजिया टू हीट स्ट्रेेस: परभक्षीी जोखिम के बावजूद रात्रिकालीन गतिविधि में वृद्धि”, रॉयल सोसाइटी जर्नल में प्रकाशित हुई थी। मोशन सेंसर और ग्लोबल पोजिशनिंग सिस्टम ट्रैैकर्स का उपयोग करके बकरियों को 2006 और 2019 के बीच ट्रैैक किया गया था। शोधकर्ताओं ने नोट किया कि चंद्रमा की रोशनी के कारण गर्म दिनों और चमकदार रातों के दौरान आइबेक्स की रात्रि गतिविधियां बढ़ गईं। “मनुष्यों की व्याापक उपस्थि ति या भूदृश्य संरचना के कारण अनुकूल क्षेेत्रों में प्रवास में बाधा उत्पन्न हो सकती है। ऐसे मामलों में, जानवर अस्थाायी आयाम में अपने पारिस्थि तिक स्थाान, यानी उनकी दैनिक गतिविधि लय को संशोधित करके अपनी वर्तमान वितरण सीमा और इष्टतम थर्मल आला को बनाए रख सकते हैं, ”उन्होंने लिखा। जानवर शाम के ठंडे घंटों के कारण ऊर्जा संतुलन और कुशल गर्मी अपव्यय प्रााप्त करने के लिए ऐसा करते हैं। व्यवहार पैटर्न में बदलाव इस बात का प्रााथमिक प्रमाण है कि जानवर गर्मी के तनाव से बच रहे हैं और रात की गतिविधियों को अपना रहे हैं और इस प्रक्रिया में, शिकार के जोखिम बढ़ रहे हैं। जलवायु परिवर्तन के अलावा, मानव गतिविधियाँ, शहरी विकास, कृषि, शिकार और अन्य जैसे अन्य दबाव भी स्तनपायी प्रजातियों की रात्रिचर गतिविधि में वैश्विक वृद्धि को बढ़ाा रहे हैं। गद्यांांश में दिए गए निम्नलिखित शब्द का उचित विलोम शब्द चुनें| परिवर्तन",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/98_1.png",
+     "w": 31,
+     "h": 22
+    },
+    {
+     "src": "img/2024-02-07-s2/98_2.png",
+     "w": 33,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/98_3.png",
+     "w": 44,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/98_4.png",
+     "w": 46,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "प्रवर",
+    "बहुज्ञ",
+    "प्रस्थाान",
+    "स्थि रता"
+   ]
+  },
+  {
+   "n": 99,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 19,
+   "qid": "630680599997",
+   "page": 37,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/99.png",
+    "w": 690,
+    "h": 536
+   },
+   "stem_text": "Comprehension: निम्नलिखित गद्यांांश के आधार पर पांच प्रश्न दिए गए हैं। गद्यांांश को ध्यानपूर्वक पढ़ें तथा प्रत्येक प्रश्न के चार विकल्पों में से सही विकल्प चुनें| एक शोध के अनुसार, जलवायु परिवर्तन के कारण गर्म तापमान यूरोपीय आल्प्स में पहाड़ीी बकरियों की जीवन शैली को बदल रहा है। अल्पाइन आइबेक्स (कैपरा आइबेक्स) एक पहाड़ीी बकरी की प्रजाति है जो गर्म दिनों से बचने के लिए अपनी दैनिक आदतों को रात की आदतों में बदलने के लिए मजबूर हैं। जीवनशैली में यह बदलाव उन्हें भेड़ियों जैसे शिकारियों के प्रति संवेदनशील बना रहा है, जिससे उनकी आवाजाही में बाधा आ रही है और अंततः उनकी जनसंख्या में गिरावट आ सकती है। इटली में सा री विश्वविद्याालय और फेरा विश्वविद्याालय के शोधकर्ताओं ने 14 वर्षों की अवधि में 47 आइबेक्स का अध्ययन किया। अध्ययन, जिसका शीर्षक है- “सीकिंग टेम्पोोरल रिफ्यूजिया टू हीट स्ट्रेेस: परभक्षीी जोखिम के बावजूद रात्रिकालीन गतिविधि में वृद्धि”, रॉयल सोसाइटी जर्नल में प्रकाशित हुई थी। मोशन सेंसर और ग्लोबल पोजिशनिंग सिस्टम ट्रैैकर्स का उपयोग करके बकरियों को 2006 और 2019 के बीच ट्रैैक किया गया था। शोधकर्ताओं ने नोट किया कि चंद्रमा की रोशनी के कारण गर्म दिनों और चमकदार रातों के दौरान आइबेक्स की रात्रि गतिविधियां बढ़ गईं। “मनुष्यों की व्याापक उपस्थि ति या भूदृश्य संरचना के कारण अनुकूल क्षेेत्रों में प्रवास में बाधा उत्पन्न हो सकती है। ऐसे मामलों में, जानवर अस्थाायी आयाम में अपने पारिस्थि तिक स्थाान, यानी उनकी दैनिक गतिविधि लय को संशोधित करके अपनी वर्तमान वितरण सीमा और इष्टतम थर्मल आला को बनाए रख सकते हैं, ”उन्होंने लिखा। जानवर शाम के ठंडे घंटों के कारण ऊर्जा संतुलन और कुशल गर्मी अपव्यय प्रााप्त करने के लिए ऐसा करते हैं। व्यवहार पैटर्न में बदलाव इस बात का प्रााथमिक प्रमाण है कि जानवर गर्मी के तनाव से बच रहे हैं और रात की गतिविधियों को अपना रहे हैं और इस प्रक्रिया में, शिकार के जोखिम बढ़ रहे हैं। जलवायु परिवर्तन के अलावा, मानव गतिविधियाँ, शहरी विकास, कृषि, शिकार और अन्य जैसे अन्य दबाव भी स्तनपायी प्रजातियों की रात्रिचर गतिविधि में वैश्विक वृद्धि को बढ़ाा रहे हैं। गद्यांांश को ध्यान में रखते हुए ‘जीवनशैली’ शब्द का उपयुक्त अर्थ ज्ञाात करें|",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/99_1.png",
+     "w": 328,
+     "h": 26
+    },
+    {
+     "src": "img/2024-02-07-s2/99_2.png",
+     "w": 335,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/99_3.png",
+     "w": 342,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/99_4.png",
+     "w": 333,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "किसी व्यक्ति , समूह या संस्कृति के घूमने का विशिष्ट तरीका",
+    "किसी व्यक्ति , समूह या संस्कृति के जीवन का विशिष्ट तरीका",
+    "किसी व्यक्ति , समूह या संस्कृति के बदलाव का विशिष्ट तरीका",
+    "किसी व्यक्ति , समूह या संस्कृति के ठहरने का विशिष्ट तरीका"
+   ]
+  },
+  {
+   "n": 100,
+   "section": "Test of Hindi Language and Comprehension",
+   "qno": 20,
+   "qid": "630680599999",
+   "page": 38,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/100.png",
+    "w": 690,
+    "h": 554
+   },
+   "stem_text": "Comprehension: निम्नलिखित गद्यांांश के आधार पर पांच प्रश्न दिए गए हैं। गद्यांांश को ध्यानपूर्वक पढ़ें तथा प्रत्येक प्रश्न के चार विकल्पों में से सही विकल्प चुनें| एक शोध के अनुसार, जलवायु परिवर्तन के कारण गर्म तापमान यूरोपीय आल्प्स में पहाड़ीी बकरियों की जीवन शैली को बदल रहा है। अल्पाइन आइबेक्स (कैपरा आइबेक्स) एक पहाड़ीी बकरी की प्रजाति है जो गर्म दिनों से बचने के लिए अपनी दैनिक आदतों को रात की आदतों में बदलने के लिए मजबूर हैं। जीवनशैली में यह बदलाव उन्हें भेड़ियों जैसे शिकारियों के प्रति संवेदनशील बना रहा है, जिससे उनकी आवाजाही में बाधा आ रही है और अंततः उनकी जनसंख्या में गिरावट आ सकती है। इटली में सा री विश्वविद्याालय और फेरा विश्वविद्याालय के शोधकर्ताओं ने 14 वर्षों की अवधि में 47 आइबेक्स का अध्ययन किया। अध्ययन, जिसका शीर्षक है- “सीकिंग टेम्पोोरल रिफ्यूजिया टू हीट स्ट्रेेस: परभक्षीी जोखिम के बावजूद रात्रिकालीन गतिविधि में वृद्धि”, रॉयल सोसाइटी जर्नल में प्रकाशित हुई थी। मोशन सेंसर और ग्लोबल पोजिशनिंग सिस्टम ट्रैैकर्स का उपयोग करके बकरियों को 2006 और 2019 के बीच ट्रैैक किया गया था। शोधकर्ताओं ने नोट किया कि चंद्रमा की रोशनी के कारण गर्म दिनों और चमकदार रातों के दौरान आइबेक्स की रात्रि गतिविधियां बढ़ गईं। “मनुष्यों की व्याापक उपस्थि ति या भूदृश्य संरचना के कारण अनुकूल क्षेेत्रों में प्रवास में बाधा उत्पन्न हो सकती है। ऐसे मामलों में, जानवर अस्थाायी आयाम में अपने पारिस्थि तिक स्थाान, यानी उनकी दैनिक गतिविधि लय को संशोधित करके अपनी वर्तमान वितरण सीमा और इष्टतम थर्मल आला को बनाए रख सकते हैं, ”उन्होंने लिखा। जानवर शाम के ठंडे घंटों के कारण ऊर्जा संतुलन और कुशल गर्मी अपव्यय प्रााप्त करने के लिए ऐसा करते हैं। व्यवहार पैटर्न में बदलाव इस बात का प्रााथमिक प्रमाण है कि जानवर गर्मी के तनाव से बच रहे हैं और रात की गतिविधियों को अपना रहे हैं और इस प्रक्रिया में, शिकार के जोखिम बढ़ रहे हैं। जलवायु परिवर्तन के अलावा, मानव गतिविधियाँ, शहरी विकास, कृषि, शिकार और अन्य जैसे अन्य दबाव भी स्तनपायी प्रजातियों की रात्रिचर गतिविधि में वैश्विक वृद्धि को बढ़ाा रहे हैं। गद्यांांश में दिए गए निम्नलिखित शब्द का उचित पर्यायवाची शब्द चुनें| प्रमाण",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/100_1.png",
+     "w": 39,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/100_2.png",
+     "w": 41,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/100_3.png",
+     "w": 64,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/100_4.png",
+     "w": 38,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "मिथ्या",
+    "कृत्रिम",
+    "काल्पनिक",
+    "साक्ष्य"
+   ]
+  },
+  {
+   "n": 101,
+   "section": "Discipline1",
+   "qno": 1,
+   "qid": "630680598500",
+   "page": 39,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/101.png",
+    "w": 628,
+    "h": 446
+   },
+   "stem_text": "Match the AI Ethics with its correct description.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/101_1.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/101_2.png",
+     "w": 87,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/101_3.png",
+     "w": 87,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/101_4.png",
+     "w": 87,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "I-1, II-3, III-2",
+    "I-2, II-3, III-1",
+    "I-1, II-2, III-3",
+    "I-2, II-1, III-3"
+   ]
+  },
+  {
+   "n": 102,
+   "section": "Discipline1",
+   "qno": 2,
+   "qid": "630680598502",
+   "page": 39,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/102.png",
+    "w": 598,
+    "h": 26
+   },
+   "stem_text": "What is the advantage of exploratory Data Analysis in Big Data and Analytics?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/102_1.png",
+     "w": 282,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/102_2.png",
+     "w": 277,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/102_3.png",
+     "w": 324,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/102_4.png",
+     "w": 283,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Less realistic statements of accuracy",
+    "Flexible ways to generate hypotheses",
+    "Usually does not provide definitive answers",
+    "More realistic statements of accuracy"
+   ]
+  },
+  {
+   "n": 103,
+   "section": "Discipline1",
+   "qno": 3,
+   "qid": "630680598468",
+   "page": 39,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/103.png",
+    "w": 673,
+    "h": 27
+   },
+   "stem_text": "In computer networking, a Repeater is a device that operates only in the ______ layer.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/103_1.png",
+     "w": 68,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/103_2.png",
+     "w": 65,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/103_3.png",
+     "w": 71,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/103_4.png",
+     "w": 65,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Physical",
+    "Network",
+    "Data link",
+    "Session"
+   ]
+  },
+  {
+   "n": 104,
+   "section": "Discipline1",
+   "qno": 4,
+   "qid": "630680598497",
+   "page": 40,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/104.png",
+    "w": 632,
+    "h": 46
+   },
+   "stem_text": "Which of the following data function in SQL returns the current database system timestamp as a ‘datetime’ value without the database time zone offset?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/104_1.png",
+     "w": 77,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/104_2.png",
+     "w": 80,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/104_3.png",
+     "w": 91,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/104_4.png",
+     "w": 88,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "GET T IME",
+    "GET DAT E",
+    "CAST DAT E",
+    "CAST T IME"
+   ]
+  },
+  {
+   "n": 105,
+   "section": "Discipline1",
+   "qno": 5,
+   "qid": "630680598464",
+   "page": 40,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/105.png",
+    "w": 627,
+    "h": 46
+   },
+   "stem_text": "Which of the following type of function used with strings in the Python language returns the character with the highest ASCII value?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/105_1.png",
+     "w": 46,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/105_2.png",
+     "w": 73,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/105_3.png",
+     "w": 57,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/105_4.png",
+     "w": 57,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "len ( )",
+    "hvalue ( )",
+    "max ( )",
+    "long ( )"
+   ]
+  },
+  {
+   "n": 106,
+   "section": "Discipline1",
+   "qno": 6,
+   "qid": "630680598445",
+   "page": 40,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/106.png",
+    "w": 635,
+    "h": 46
+   },
+   "stem_text": "Which of the following command is used in the communication system call of an operating system?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/106_1.png",
+     "w": 229,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/106_2.png",
+     "w": 242,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/106_3.png",
+     "w": 194,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/106_4.png",
+     "w": 168,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Request device, release device",
+    "Attach or detach remote devices",
+    "Allocate and free memory",
+    "Read, write, reposition"
+   ]
+  },
+  {
+   "n": 107,
+   "section": "Discipline1",
+   "qno": 7,
+   "qid": "630680598493",
+   "page": 40,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/107.png",
+    "w": 646,
+    "h": 46
+   },
+   "stem_text": "A ______ index is an ordered file whose records are of fixed length with two fields primary key and a pointer to a disk block.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/107_1.png",
+     "w": 82,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/107_2.png",
+     "w": 74,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/107_3.png",
+     "w": 62,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/107_4.png",
+     "w": 81,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Secondary",
+    "Multilevel",
+    "Primary",
+    "Clustering"
+   ]
+  },
+  {
+   "n": 108,
+   "section": "Discipline1",
+   "qno": 8,
+   "qid": "630680598503",
+   "page": 41,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/108.png",
+    "w": 321,
+    "h": 84
+   },
+   "stem_text": "In AI biases many AI models are ______. I. deepfakes II. Black boxes III. K-anonymity",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/108_1.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/108_2.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/108_3.png",
+     "w": 75,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/108_4.png",
+     "w": 97,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "Only II",
+    "Only I",
+    "I, II and III",
+    "Only I and III"
+   ]
+  },
+  {
+   "n": 109,
+   "section": "Discipline1",
+   "qno": 9,
+   "qid": "630680598529",
+   "page": 41,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/109.png",
+    "w": 453,
+    "h": 222
+   },
+   "stem_text": "Select the correct output for the following python code?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/109_1.png",
+     "w": 55,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/109_2.png",
+     "w": 26,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/109_3.png",
+     "w": 31,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/109_4.png",
+     "w": 40,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Syntax",
+    "No",
+    "Yes",
+    "Error"
+   ]
+  },
+  {
+   "n": 110,
+   "section": "Discipline1",
+   "qno": 10,
+   "qid": "630680598513",
+   "page": 41,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/110.png",
+    "w": 427,
+    "h": 27
+   },
+   "stem_text": "In cyber security, what remedy does the law provide?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/110_1.png",
+     "w": 65,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/110_2.png",
+     "w": 109,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/110_3.png",
+     "w": 105,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/110_4.png",
+     "w": 148,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Apology",
+    "Imprisonment",
+    "Technologies",
+    "Computer networks"
+   ]
+  },
+  {
+   "n": 111,
+   "section": "Discipline1",
+   "qno": 11,
+   "qid": "630680598480",
+   "page": 42,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/111.png",
+    "w": 688,
+    "h": 46
+   },
+   "stem_text": "Which of the following is an input device which can detect the presence or absence of a pencil or pen mark on a paper?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/111_1.png",
+     "w": 206,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/111_2.png",
+     "w": 71,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/111_3.png",
+     "w": 66,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/111_4.png",
+     "w": 269,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Optical Mark Reader (OMR)",
+    "Light pen",
+    "Digitizer",
+    "Optical Character Recognizer (OCR)"
+   ]
+  },
+  {
+   "n": 112,
+   "section": "Discipline1",
+   "qno": 12,
+   "qid": "630680598463",
+   "page": 42,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/112.png",
+    "w": 650,
+    "h": 46
+   },
+   "stem_text": "Which of the following type conversion function in the Python language, is used to convert a character into an integer?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/112_1.png",
+     "w": 60,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/112_2.png",
+     "w": 52,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/112_3.png",
+     "w": 47,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/112_4.png",
+     "w": 49,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "tuple ( )",
+    "dict ( )",
+    "set ( )",
+    "ord ( )"
+   ]
+  },
+  {
+   "n": 113,
+   "section": "Discipline1",
+   "qno": 13,
+   "qid": "630680598443",
+   "page": 42,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/113.png",
+    "w": 540,
+    "h": 46
+   },
+   "stem_text": "Using K-map, simplify the Boolean function: F(x, y, z) = S (0, 2, 4, 5, 6) Which of the following is simplified function?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/113_1.png",
+     "w": 83,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/113_2.png",
+     "w": 83,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/113_3.png",
+     "w": 80,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/113_4.png",
+     "w": 80,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "F = z + x'y'",
+    "F = z' + xy'",
+    "F = z + x'y",
+    "F = z' + xy"
+   ]
+  },
+  {
+   "n": 114,
+   "section": "Discipline1",
+   "qno": 14,
+   "qid": "630680598465",
+   "page": 42,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/114.png",
+    "w": 590,
+    "h": 27
+   },
+   "stem_text": "In Python language, which of the following is correct for ‘strip ( )’ function?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/114_1.png",
+     "w": 491,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/114_2.png",
+     "w": 557,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/114_3.png",
+     "w": 277,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/114_4.png",
+     "w": 662,
+     "h": 46
+    }
+   ],
+   "option_text": [
+    "In returns the string by removing trailing and leading white spaces",
+    "It returns a list from the string depending upon the delimiter that we specify",
+    "It returns the power of values passed",
+    "4. It returns the string with the first character in upper case and lowering the case for rest of the string"
+   ]
+  },
+  {
+   "n": 115,
+   "section": "Discipline1",
+   "qno": 15,
+   "qid": "630680598496",
+   "page": 43,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/115.png",
+    "w": 666,
+    "h": 65
+   },
+   "stem_text": "Which of the following statement is correct for DATEDIFF function in SQL? I. This function reports difference between the arguments ‘startdate’ and ‘enddate’. II. In this, ‘datepart’ argument/value can be specified in a variable.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/115_1.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/115_2.png",
+     "w": 106,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/115_3.png",
+     "w": 94,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/115_4.png",
+     "w": 52,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "Only I",
+    "Neither I nor II",
+    "Both I and II",
+    "Only II"
+   ]
+  },
+  {
+   "n": 116,
+   "section": "Discipline1",
+   "qno": 16,
+   "qid": "630680598469",
+   "page": 43,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/116.png",
+    "w": 607,
+    "h": 44
+   },
+   "stem_text": "In the data link layer, _____ is based on automatic repeat request, which is the retransmission of data.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/116_1.png",
+     "w": 66,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/116_2.png",
+     "w": 156,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/116_3.png",
+     "w": 96,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/116_4.png",
+     "w": 95,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Framing",
+    "Physical addressing",
+    "Error control",
+    "Flow control"
+   ]
+  },
+  {
+   "n": 117,
+   "section": "Discipline1",
+   "qno": 17,
+   "qid": "630680598466",
+   "page": 43,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/117.png",
+    "w": 684,
+    "h": 44
+   },
+   "stem_text": "In Python language, which of the following method of lists is used to add an element to the end of the list?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/117_1.png",
+     "w": 64,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/117_2.png",
+     "w": 55,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/117_3.png",
+     "w": 50,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/117_4.png",
+     "w": 78,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "index ( )",
+    "sort ( )",
+    "pop ( )",
+    "append ( )"
+   ]
+  },
+  {
+   "n": 118,
+   "section": "Discipline1",
+   "qno": 18,
+   "qid": "630680598479",
+   "page": 43,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/118.png",
+    "w": 628,
+    "h": 46
+   },
+   "stem_text": "Which of the following part of the CPU has the necessary electronic circuitry to perform binary addition and shift operations in computer system?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/118_1.png",
+     "w": 204,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/118_2.png",
+     "w": 116,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/118_3.png",
+     "w": 75,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/118_4.png",
+     "w": 93,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Arithmetic Logic Unit (ALU)",
+    "Memory Buses",
+    "Registers",
+    "Control Unit"
+   ]
+  },
+  {
+   "n": 119,
+   "section": "Discipline1",
+   "qno": 19,
+   "qid": "630680598499",
+   "page": 44,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/119.png",
+    "w": 666,
+    "h": 410
+   },
+   "stem_text": "Match the categories of AI with its correct description.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/119_1.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/119_2.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/119_3.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/119_4.png",
+     "w": 87,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "I-2, II-3, III-1",
+    "I-2, II-1, III-3",
+    "I-1, II-2, III-3",
+    "I-1, II-3, III-2"
+   ]
+  },
+  {
+   "n": 120,
+   "section": "Discipline1",
+   "qno": 20,
+   "qid": "630680598527",
+   "page": 44,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/120.png",
+    "w": 464,
+    "h": 65
+   },
+   "stem_text": "Choose the correct output for the following Python code. tuple_var_mix = (“Example”, 1, “Tuple”) print (tuple_var_mix)",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/120_1.png",
+     "w": 146,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/120_2.png",
+     "w": 140,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/120_3.png",
+     "w": 159,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/120_4.png",
+     "w": 150,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "{Example, 1, Tuple}",
+    "(Example, 1, tuple)",
+    "(‘Example’, 1, ‘Tuple’)",
+    "[Example, 1, ‘Tuple’]"
+   ]
+  },
+  {
+   "n": 121,
+   "section": "Discipline2",
+   "qno": 1,
+   "qid": "630680598459",
+   "page": 45,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/121.png",
+    "w": 644,
+    "h": 44
+   },
+   "stem_text": "In which of the following condition of Deadlock Prevention, at least one resource must be non-sharable?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/121_1.png",
+     "w": 97,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/121_2.png",
+     "w": 107,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/121_3.png",
+     "w": 133,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/121_4.png",
+     "w": 111,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Circular wait",
+    "Hold and wait",
+    "Mutual Exclusion",
+    "No preemption"
+   ]
+  },
+  {
+   "n": 122,
+   "section": "Discipline2",
+   "qno": 2,
+   "qid": "630680598490",
+   "page": 45,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/122.png",
+    "w": 633,
+    "h": 63
+   },
+   "stem_text": "Which of the following notation of ERD (Entity – Relationship Diagram) shows the ‘Weak Entity’?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/122_1.png",
+     "w": 124,
+     "h": 58
+    },
+    {
+     "src": "img/2024-02-07-s2/122_2.png",
+     "w": 96,
+     "h": 97
+    },
+    {
+     "src": "img/2024-02-07-s2/122_3.png",
+     "w": 120,
+     "h": 57
+    },
+    {
+     "src": "img/2024-02-07-s2/122_4.png",
+     "w": 95,
+     "h": 97
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 123,
+   "section": "Discipline2",
+   "qno": 3,
+   "qid": "630680598457",
+   "page": 45,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/123.png",
+    "w": 633,
+    "h": 46
+   },
+   "stem_text": "Which of the following statement is correct for a ‘Volume Control block’ in File- System Implementation?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/123_1.png",
+     "w": 222,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/123_2.png",
+     "w": 555,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/123_3.png",
+     "w": 343,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/123_4.png",
+     "w": 668,
+     "h": 45
+    }
+   ],
+   "option_text": [
+    "It is used to organize the files",
+    "It has a unique identifier number to allow association with a directory entry",
+    "It contains the number of block in the partition",
+    "4. It can contain information needed by the system to boot an operating system from that volume"
+   ]
+  },
+  {
+   "n": 124,
+   "section": "Discipline2",
+   "qno": 4,
+   "qid": "630680598467",
+   "page": 46,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/124.png",
+    "w": 655,
+    "h": 46
+   },
+   "stem_text": "In Python language, which of following mode for opening the file, opens the file for both reading and writing and file pointer will be placed at the start of the file?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/124_1.png",
+     "w": 24,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/124_2.png",
+     "w": 20,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/124_3.png",
+     "w": 19,
+     "h": 27
+    },
+    {
+     "src": "img/2024-02-07-s2/124_4.png",
+     "w": 22,
+     "h": 27
+    }
+   ],
+   "option_text": [
+    "ab",
+    "rb",
+    "r+",
+    "a+"
+   ]
+  },
+  {
+   "n": 125,
+   "section": "Discipline2",
+   "qno": 5,
+   "qid": "630680598449",
+   "page": 46,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/125.png",
+    "w": 682,
+    "h": 46
+   },
+   "stem_text": "Which of the following is characteristic of a RISC (Reduced Instruction Set Computer) processor?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/125_1.png",
+     "w": 196,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/125_2.png",
+     "w": 363,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/125_3.png",
+     "w": 351,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/125_4.png",
+     "w": 427,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Microprogrammed control",
+    "Instruction that manipulate operands in memory",
+    "Fixed-length, easily decoded instruction format",
+    "A large number (typically from 100 to 250) of instructions"
+   ]
+  },
+  {
+   "n": 126,
+   "section": "Discipline2",
+   "qno": 6,
+   "qid": "630680598514",
+   "page": 46,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/126.png",
+    "w": 639,
+    "h": 46
+   },
+   "stem_text": "Which among the following given below is correct in context of privacy issues in social media and online platforms?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/126_1.png",
+     "w": 614,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/126_2.png",
+     "w": 644,
+     "h": 45
+    },
+    {
+     "src": "img/2024-02-07-s2/126_3.png",
+     "w": 465,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/126_4.png",
+     "w": 534,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "T he sharing on social media especially by children must be monitored at all times.",
+    "2. T he addiction of social media does not hamper the academic performance of a student.",
+    "Rumours and fake news cannot put the administration at risk.",
+    "Mishandling of social media cannot create tension in the law and order."
+   ]
+  },
+  {
+   "n": 127,
+   "section": "Discipline2",
+   "qno": 7,
+   "qid": "630680598451",
+   "page": 46,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/127.png",
+    "w": 680,
+    "h": 46
+   },
+   "stem_text": "In which of the following type of addressing mode, the instruction specifies a register in the CPU whose contents give the address of the operand in memory?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/127_1.png",
+     "w": 172,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/127_2.png",
+     "w": 171,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/127_3.png",
+     "w": 105,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/127_4.png",
+     "w": 131,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Register indirect mode",
+    "Indirect address mode",
+    "Implied mode",
+    "Immediate mode"
+   ]
+  },
+  {
+   "n": 128,
+   "section": "Discipline2",
+   "qno": 8,
+   "qid": "630680598487",
+   "page": 47,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/128.png",
+    "w": 604,
+    "h": 46
+   },
+   "stem_text": "In HTML body tag, which of the following attribute indicates the colour of the hyperlinks after the mouse is clicked on it?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/128_1.png",
+     "w": 50,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/128_2.png",
+     "w": 49,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/128_3.png",
+     "w": 39,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/128_4.png",
+     "w": 49,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "VLINK",
+    "ALINK",
+    "LINK",
+    "HLINK"
+   ]
+  },
+  {
+   "n": 129,
+   "section": "Discipline2",
+   "qno": 9,
+   "qid": "630680598448",
+   "page": 47,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/129.png",
+    "w": 647,
+    "h": 84
+   },
+   "stem_text": "Which of the following statement(s) is/are correct regarding Assembly language? I. An assembler converts (or assembles) the symbolic program of an Assembly language into its equivalent machine program. II. A program written in an assembly language is machine dependent.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/129_1.png",
+     "w": 94,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/129_2.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/129_3.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/129_4.png",
+     "w": 106,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Both I and II",
+    "Only II",
+    "Only I",
+    "Neither I nor II"
+   ]
+  },
+  {
+   "n": 130,
+   "section": "Discipline2",
+   "qno": 10,
+   "qid": "630680598450",
+   "page": 47,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/130.png",
+    "w": 683,
+    "h": 46
+   },
+   "stem_text": "Which of the following Instruction format use an implied accumulator (AC) register for all data manipulation?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/130_1.png",
+     "w": 193,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/130_2.png",
+     "w": 206,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/130_3.png",
+     "w": 197,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/130_4.png",
+     "w": 197,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "One-address instructions",
+    "T hree-address instructions",
+    "Zero-address instructions",
+    "Two-address instructions"
+   ]
+  },
+  {
+   "n": 131,
+   "section": "Discipline2",
+   "qno": 11,
+   "qid": "630680598515",
+   "page": 47,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/131.png",
+    "w": 619,
+    "h": 46
+   },
+   "stem_text": "In context of the Digital Personal Data Protection Act, 2023, which of the given following is correct?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/131_1.png",
+     "w": 576,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/131_2.png",
+     "w": 455,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/131_3.png",
+     "w": 433,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/131_4.png",
+     "w": 314,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "“Child” means an individual who has not completed the age of eighteen years",
+    "“Digital personal data” means personal data in physical form",
+    "“Chairperson” does not mean the chairperson of the board",
+    "“Data” means representation of facts only"
+   ]
+  },
+  {
+   "n": 132,
+   "section": "Discipline2",
+   "qno": 12,
+   "qid": "630680598456",
+   "page": 48,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/132.png",
+    "w": 685,
+    "h": 44
+   },
+   "stem_text": "Which of the following File operation need not involve any actual I/O (Input/Output) and is also known as ‘File Seek’?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/132_1.png",
+     "w": 104,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/132_2.png",
+     "w": 195,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/132_3.png",
+     "w": 105,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/132_4.png",
+     "w": 126,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Deleting a file",
+    "Repositioning within a file",
+    "Reading a file",
+    "Truncating a file"
+   ]
+  },
+  {
+   "n": 133,
+   "section": "Discipline2",
+   "qno": 13,
+   "qid": "630680598446",
+   "page": 48,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/133.png",
+    "w": 634,
+    "h": 46
+   },
+   "stem_text": "In CPU, which of the following type of register is required by the control unit and contains the instruction currently being executed?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/133_1.png",
+     "w": 146,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/133_2.png",
+     "w": 100,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/133_3.png",
+     "w": 129,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/133_4.png",
+     "w": 163,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Instruction register",
+    "Accumulator",
+    "Program register",
+    "Memory data register"
+   ]
+  },
+  {
+   "n": 134,
+   "section": "Discipline2",
+   "qno": 14,
+   "qid": "630680598530",
+   "page": 48,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/134.png",
+    "w": 681,
+    "h": 46
+   },
+   "stem_text": "The values in a dictionary can be ______ but the keys in the dictionary should be ______ in Python programming languages",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/134_1.png",
+     "w": 138,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/134_2.png",
+     "w": 127,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/134_3.png",
+     "w": 126,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/134_4.png",
+     "w": 115,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "repeated, repeated",
+    "repeated, unique",
+    "unique, repeated",
+    "unique, unique"
+   ]
+  },
+  {
+   "n": 135,
+   "section": "Discipline2",
+   "qno": 15,
+   "qid": "630680598481",
+   "page": 48,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/135.png",
+    "w": 669,
+    "h": 46
+   },
+   "stem_text": "Which of the following part of operating system allocates the CPU to next scheduled process in the system?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/135_1.png",
+     "w": 101,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/135_2.png",
+     "w": 84,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/135_3.png",
+     "w": 77,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/135_4.png",
+     "w": 156,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "File manager",
+    "Dispatcher",
+    "Scheduler",
+    "Input/output handler"
+   ]
+  },
+  {
+   "n": 136,
+   "section": "Discipline2",
+   "qno": 16,
+   "qid": "630680598447",
+   "page": 49,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/136.png",
+    "w": 439,
+    "h": 27
+   },
+   "stem_text": "Which of the following printer is type of impact printer?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/136_1.png",
+     "w": 54,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/136_2.png",
+     "w": 46,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/136_3.png",
+     "w": 83,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/136_4.png",
+     "w": 69,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Ink-Jet",
+    "Laser",
+    "Dot matrix",
+    "T hermal"
+   ]
+  },
+  {
+   "n": 137,
+   "section": "Discipline2",
+   "qno": 17,
+   "qid": "630680598474",
+   "page": 49,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/137.png",
+    "w": 682,
+    "h": 83
+   },
+   "stem_text": "Which of the following statement is correct regarding point-to-point connection in the data communication? I. It provides a dedicated link between two devices. II. It is a timeshared connection.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/137_1.png",
+     "w": 52,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/137_2.png",
+     "w": 94,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/137_3.png",
+     "w": 106,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/137_4.png",
+     "w": 48,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Only II",
+    "Both I and II",
+    "Neither I nor II",
+    "Only I"
+   ]
+  },
+  {
+   "n": 138,
+   "section": "Discipline2",
+   "qno": 18,
+   "qid": "630680598452",
+   "page": 49,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/138.png",
+    "w": 675,
+    "h": 46
+   },
+   "stem_text": "In Direct Memory Access (DMA) ______, a block sequence consisting of a number of memory words is transferred in a continuous burst.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/138_1.png",
+     "w": 101,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/138_2.png",
+     "w": 108,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/138_3.png",
+     "w": 108,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/138_4.png",
+     "w": 123,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Bus granting",
+    "Burst transfer",
+    "Cycle stealing",
+    "Controller count"
+   ]
+  },
+  {
+   "n": 139,
+   "section": "Discipline2",
+   "qno": 19,
+   "qid": "630680598492",
+   "page": 49,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/139.png",
+    "w": 643,
+    "h": 46
+   },
+   "stem_text": "Which of the following normal form of normalization in relational model, disallows relations within relations or relations as attribute values within tuples?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/139_1.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/139_2.png",
+     "w": 38,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/139_3.png",
+     "w": 59,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/139_4.png",
+     "w": 45,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Fourth",
+    "First",
+    "Second",
+    "T hird"
+   ]
+  },
+  {
+   "n": 140,
+   "section": "Discipline2",
+   "qno": 20,
+   "qid": "630680598486",
+   "page": 50,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/140.png",
+    "w": 642,
+    "h": 46
+   },
+   "stem_text": "Which of the following is NOT an attribute that included by the HR tag which puts a horizontal line on the page?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/140_1.png",
+     "w": 57,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/140_2.png",
+     "w": 39,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/140_3.png",
+     "w": 51,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/140_4.png",
+     "w": 59,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "SHADE",
+    "SIZE",
+    "ALIGN",
+    "WIDT H"
+   ]
+  },
+  {
+   "n": 141,
+   "section": "Discipline3",
+   "qno": 1,
+   "qid": "630680598510",
+   "page": 50,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/141.png",
+    "w": 686,
+    "h": 44
+   },
+   "stem_text": "______ enables the creator owner to earn recognition or financial benefit by using their creation or invention.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/141_1.png",
+     "w": 53,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/141_2.png",
+     "w": 76,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/141_3.png",
+     "w": 186,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/141_4.png",
+     "w": 118,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Patent",
+    "Copyright",
+    "Intellectual property right",
+    "Data protection"
+   ]
+  },
+  {
+   "n": 142,
+   "section": "Discipline3",
+   "qno": 2,
+   "qid": "630680598518",
+   "page": 50,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/142.png",
+    "w": 673,
+    "h": 65
+   },
+   "stem_text": "Over half of the e-waste generated in the developed world are exported to developing countries, mainly to ______, where metals like copper, iron, silicon, nickel and gold are recovered during recycling process.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/142_1.png",
+     "w": 97,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/142_2.png",
+     "w": 89,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/142_3.png",
+     "w": 36,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/142_4.png",
+     "w": 42,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Afghanistan",
+    "Kazakistan",
+    "UAE",
+    "India"
+   ]
+  },
+  {
+   "n": 143,
+   "section": "Discipline3",
+   "qno": 3,
+   "qid": "630680598520",
+   "page": 51,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/143.png",
+    "w": 616,
+    "h": 46
+   },
+   "stem_text": "______ is a two-dimensional labelled data structure with columns of potentially different type, in data handling with pandas.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/143_1.png",
+     "w": 49,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/143_2.png",
+     "w": 103,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/143_3.png",
+     "w": 66,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/143_4.png",
+     "w": 97,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Series",
+    "Missing data",
+    "Iteration",
+    "Data frames"
+   ]
+  },
+  {
+   "n": 144,
+   "section": "Discipline3",
+   "qno": 4,
+   "qid": "630680598458",
+   "page": 51,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/144.png",
+    "w": 642,
+    "h": 46
+   },
+   "stem_text": "A semaphore is an integer variable that, apart from initialization, is accessed only through which of the following standard atomic operation?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/144_1.png",
+     "w": 77,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/144_2.png",
+     "w": 54,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/144_3.png",
+     "w": 79,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/144_4.png",
+     "w": 71,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "release ( )",
+    "lock ( )",
+    "acquire ( )",
+    "signal ( )"
+   ]
+  },
+  {
+   "n": 145,
+   "section": "Discipline3",
+   "qno": 5,
+   "qid": "630680598501",
+   "page": 51,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/145.png",
+    "w": 672,
+    "h": 26
+   },
+   "stem_text": "From the challenges given below, which of the challenge does IoT adoption include?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/145_1.png",
+     "w": 72,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/145_2.png",
+     "w": 76,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/145_3.png",
+     "w": 64,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/145_4.png",
+     "w": 110,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Deepfake",
+    "Black box",
+    "Security",
+    "Cloud storage"
+   ]
+  },
+  {
+   "n": 146,
+   "section": "Discipline3",
+   "qno": 6,
+   "qid": "630680598482",
+   "page": 51,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/146.png",
+    "w": 654,
+    "h": 48
+   },
+   "stem_text": "Which of the following tag of HTML language is a container for the tags that contain information about the page?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/146_1.png",
+     "w": 58,
+     "h": 26
+    },
+    {
+     "src": "img/2024-02-07-s2/146_2.png",
+     "w": 64,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/146_3.png",
+     "w": 68,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/146_4.png",
+     "w": 70,
+     "h": 29
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 147,
+   "section": "Discipline3",
+   "qno": 7,
+   "qid": "630680598517",
+   "page": 52,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/147.png",
+    "w": 667,
+    "h": 27
+   },
+   "stem_text": "Irreparable computer and other electronic goods are known as ______ in tech world.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/147_1.png",
+     "w": 134,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/147_2.png",
+     "w": 109,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/147_3.png",
+     "w": 53,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/147_4.png",
+     "w": 127,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Man made waste",
+    "Natural waste",
+    "Waste",
+    "Electronic waste"
+   ]
+  },
+  {
+   "n": 148,
+   "section": "Discipline3",
+   "qno": 8,
+   "qid": "630680598521",
+   "page": 52,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/148.png",
+    "w": 671,
+    "h": 65
+   },
+   "stem_text": "Which of the following is a one-dimensional labelled array capable of holding any data type (integers, strings, floating point numbers, python objects, etc) in data handling with pandas?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/148_1.png",
+     "w": 49,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/148_2.png",
+     "w": 103,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/148_3.png",
+     "w": 96,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/148_4.png",
+     "w": 66,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Series",
+    "Missing data",
+    "Data frames",
+    "Iteration"
+   ]
+  },
+  {
+   "n": 149,
+   "section": "Discipline3",
+   "qno": 9,
+   "qid": "630680598516",
+   "page": 52,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/149.png",
+    "w": 678,
+    "h": 103
+   },
+   "stem_text": "The E-waste (management) rules 2016 of India, recognizes two broad categories: IT and telecommunication equipment and consumer electrical and electronics including which of the following material? I. Fluorescent II. Mercury",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/149_1.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/149_2.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/149_3.png",
+     "w": 94,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/149_4.png",
+     "w": 106,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ]
+  },
+  {
+   "n": 150,
+   "section": "Discipline3",
+   "qno": 10,
+   "qid": "630680598483",
+   "page": 52,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/150.png",
+    "w": 667,
+    "h": 27
+   },
+   "stem_text": "Which of the following form is correct to show a ‘comments’ in the HTML language?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/150_1.png",
+     "w": 233,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/150_2.png",
+     "w": 237,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/150_3.png",
+     "w": 241,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/150_4.png",
+     "w": 237,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "< – – T his is a comment – – >",
+    "< – – T his is a comment – –! >",
+    "< !– – T his is a comment – –! >",
+    "< !– – T his is a comment – – >"
+   ]
+  },
+  {
+   "n": 151,
+   "section": "Discipline3",
+   "qno": 11,
+   "qid": "630680598523",
+   "page": 53,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/151.png",
+    "w": 452,
+    "h": 84
+   },
+   "stem_text": "If you encounter an import Error, what does it mean? I. Python could find pandas in list of available libraries II. Pandas couldn’t find python in list of available libraries III. Python couldn’t find Pandas in list of available libraries",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/151_1.png",
+     "w": 56,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/151_2.png",
+     "w": 75,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/151_3.png",
+     "w": 48,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/151_4.png",
+     "w": 97,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "Only III",
+    "I, II and III",
+    "Only I",
+    "Only I and III"
+   ]
+  },
+  {
+   "n": 152,
+   "section": "Discipline3",
+   "qno": 12,
+   "qid": "630680598524",
+   "page": 53,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/152.png",
+    "w": 678,
+    "h": 63
+   },
+   "stem_text": "Data frame in Pandas has a method which takes a column name (for a regular index) or a list of column names to create a new, re-indexed data frame, which of the following is correct method?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/152_1.png",
+     "w": 32,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/152_2.png",
+     "w": 102,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/152_3.png",
+     "w": 94,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/152_4.png",
+     "w": 42,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "dFb",
+    "data.index ( )",
+    "set_index ( )",
+    "dFmi"
+   ]
+  },
+  {
+   "n": 153,
+   "section": "Discipline3",
+   "qno": 13,
+   "qid": "630680598461",
+   "page": 53,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/153.png",
+    "w": 629,
+    "h": 27
+   },
+   "stem_text": "Which of the following is correct for Identifiers name used in Python language?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/153_1.png",
+     "w": 330,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/153_2.png",
+     "w": 267,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/153_3.png",
+     "w": 332,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/153_4.png",
+     "w": 262,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "An identifier can have underscore (_) symbol",
+    "We must use keywords as identifier",
+    "T here is restriction the length of an identifier",
+    "An identifier must start with a digit"
+   ]
+  },
+  {
+   "n": 154,
+   "section": "Discipline3",
+   "qno": 14,
+   "qid": "630680598485",
+   "page": 53,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/154.png",
+    "w": 610,
+    "h": 46
+   },
+   "stem_text": "Which of the following rule is needed to be followed while declaring the XML (Extensible Markup Language) elements name?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/154_1.png",
+     "w": 241,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/154_2.png",
+     "w": 196,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/154_3.png",
+     "w": 296,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/154_4.png",
+     "w": 435,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Name must start with a number",
+    "Name can contain spaces",
+    "Name must not start with the letter xml",
+    "Name cannot contain letter, numbers and other characters"
+   ]
+  },
+  {
+   "n": 155,
+   "section": "Discipline3",
+   "qno": 15,
+   "qid": "630680598512",
+   "page": 54,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/155.png",
+    "w": 639,
+    "h": 46
+   },
+   "stem_text": "In digital realm, which refers to the legal rights to protect invention or creation in intellectual property, are given to whom?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/155_1.png",
+     "w": 76,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/155_2.png",
+     "w": 45,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/155_3.png",
+     "w": 122,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/155_4.png",
+     "w": 56,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Employee",
+    "Seller",
+    "Creator/invertor",
+    "Buyers"
+   ]
+  },
+  {
+   "n": 156,
+   "section": "Discipline3",
+   "qno": 16,
+   "qid": "630680598462",
+   "page": 54,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/156.png",
+    "w": 637,
+    "h": 27
+   },
+   "stem_text": "Which of the following symbol is used to add comments in the Python language?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/156_1.png",
+     "w": 12,
+     "h": 19
+    },
+    {
+     "src": "img/2024-02-07-s2/156_2.png",
+     "w": 15,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/156_3.png",
+     "w": 9,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/156_4.png",
+     "w": 17,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "*",
+    "#",
+    "!",
+    "//"
+   ]
+  },
+  {
+   "n": 157,
+   "section": "Discipline3",
+   "qno": 17,
+   "qid": "630680598522",
+   "page": 54,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/157.png",
+    "w": 684,
+    "h": 44
+   },
+   "stem_text": "Which operation is provided in Pandas, when multiple tables can be concatenated both column wise and row wise as database?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/157_1.png",
+     "w": 40,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/157_2.png",
+     "w": 60,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/157_3.png",
+     "w": 84,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/157_4.png",
+     "w": 62,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "SUM",
+    "MERGE",
+    "GROUP BY",
+    "SELECT"
+   ]
+  },
+  {
+   "n": 158,
+   "section": "Discipline3",
+   "qno": 18,
+   "qid": "630680598511",
+   "page": 54,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/158.png",
+    "w": 603,
+    "h": 27
+   },
+   "stem_text": "IPR (Intellectual Property Right) is given for how much time, in digital realm?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/158_1.png",
+     "w": 164,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/158_2.png",
+     "w": 181,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/158_3.png",
+     "w": 182,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/158_4.png",
+     "w": 248,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Certain period of time",
+    "Unlimited period of time",
+    "Uncertain period of time",
+    "Depending on case to case basis"
+   ]
+  },
+  {
+   "n": 159,
+   "section": "Discipline3",
+   "qno": 19,
+   "qid": "630680598519",
+   "page": 55,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/159.png",
+    "w": 668,
+    "h": 44
+   },
+   "stem_text": "In E-waste management, from which factors, there comes the exposure variability in electronic waste?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/159_1.png",
+     "w": 123,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/159_2.png",
+     "w": 237,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/159_3.png",
+     "w": 320,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/159_4.png",
+     "w": 112,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Type of E-waste",
+    "Quantity of the Pollutants in air",
+    "Management processes of the air pollution",
+    "Medical waste"
+   ]
+  },
+  {
+   "n": 160,
+   "section": "Discipline3",
+   "qno": 20,
+   "qid": "630680598484",
+   "page": 55,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/160.png",
+    "w": 567,
+    "h": 29
+   },
+   "stem_text": "Which of the following HTML tag is used to puts a line break in the text?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/160_1.png",
+     "w": 42,
+     "h": 26
+    },
+    {
+     "src": "img/2024-02-07-s2/160_2.png",
+     "w": 53,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/160_3.png",
+     "w": 41,
+     "h": 26
+    },
+    {
+     "src": "img/2024-02-07-s2/160_4.png",
+     "w": 52,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "n": 161,
+   "section": "Discipline4",
+   "qno": 1,
+   "qid": "630680598498",
+   "page": 55,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/161.png",
+    "w": 686,
+    "h": 46
+   },
+   "stem_text": "Which of the following maths function in SQL returns the smallest integer greater than, or equal to, the specified numeric expression?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/161_1.png",
+     "w": 61,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/161_2.png",
+     "w": 64,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/161_3.png",
+     "w": 37,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/161_4.png",
+     "w": 56,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "ROUND",
+    "CEILING",
+    "ABS",
+    "FLOOR"
+   ]
+  },
+  {
+   "n": 162,
+   "section": "Discipline4",
+   "qno": 2,
+   "qid": "630680598455",
+   "page": 56,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/162.png",
+    "w": 676,
+    "h": 84
+   },
+   "stem_text": "Which of the following page replacement algorithms(s) does not suffer from Belady’s anomaly in Operating System? I. Least-Recently Used (LRU) page replacement. II. First-In, First-Out (FIFO) page replacement.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/162_1.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/162_2.png",
+     "w": 106,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/162_3.png",
+     "w": 52,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/162_4.png",
+     "w": 94,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Only I",
+    "Neither I nor II",
+    "Only II",
+    "Both I and II"
+   ]
+  },
+  {
+   "n": 163,
+   "section": "Discipline4",
+   "qno": 3,
+   "qid": "630680598526",
+   "page": 56,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/163.png",
+    "w": 586,
+    "h": 103
+   },
+   "stem_text": "String is a collection of one or more character which consists of ______ in programming language. I. Letters II. Numbers III. Symbols",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/163_1.png",
+     "w": 75,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/163_2.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/163_3.png",
+     "w": 97,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/163_4.png",
+     "w": 52,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "I, II and III",
+    "Only I",
+    "Only I and III",
+    "Only II"
+   ]
+  },
+  {
+   "n": 164,
+   "section": "Discipline4",
+   "qno": 4,
+   "qid": "630680598488",
+   "page": 56,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/164.png",
+    "w": 661,
+    "h": 46
+   },
+   "stem_text": "Which of the following symbol is used with SELECT command of SQL, to retrieve all the attribute values of the selected tuples?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/164_1.png",
+     "w": 15,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/164_2.png",
+     "w": 17,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/164_3.png",
+     "w": 12,
+     "h": 19
+    },
+    {
+     "src": "img/2024-02-07-s2/164_4.png",
+     "w": 9,
+     "h": 21
+    }
+   ],
+   "option_text": [
+    "#",
+    "%",
+    "*",
+    ":"
+   ]
+  },
+  {
+   "n": 165,
+   "section": "Discipline4",
+   "qno": 5,
+   "qid": "630680598506",
+   "page": 57,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/165.png",
+    "w": 681,
+    "h": 46
+   },
+   "stem_text": "Which of the following is commonly used in UNICODE encoding schemes and number system in computer science?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/165_1.png",
+     "w": 59,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/165_2.png",
+     "w": 59,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/165_3.png",
+     "w": 50,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/165_4.png",
+     "w": 59,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "UT F-17",
+    "UT F-61",
+    "UT F-8",
+    "UT F-35"
+   ]
+  },
+  {
+   "n": 166,
+   "section": "Discipline4",
+   "qno": 6,
+   "qid": "630680598504",
+   "page": 57,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/166.png",
+    "w": 595,
+    "h": 27
+   },
+   "stem_text": "Extensions like .txt, .py, .CSV, etc in python language are example of ______.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/166_1.png",
+     "w": 66,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/166_2.png",
+     "w": 79,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/166_3.png",
+     "w": 78,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/166_4.png",
+     "w": 45,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "text files",
+    "text editor",
+    "UNI CODE",
+    "ASCII"
+   ]
+  },
+  {
+   "n": 167,
+   "section": "Discipline4",
+   "qno": 7,
+   "qid": "630680598441",
+   "page": 57,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/167.png",
+    "w": 681,
+    "h": 169
+   },
+   "stem_text": "Which of the following logic gate is shown in the given Graphic Symbol? (where, A and B = inputs, x = output)",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/167_1.png",
+     "w": 66,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/167_2.png",
+     "w": 86,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/167_3.png",
+     "w": 76,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/167_4.png",
+     "w": 203,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "OR gate",
+    "NAND gate",
+    "NOR gate",
+    "Exclusive – OR (XOR) gate"
+   ]
+  },
+  {
+   "n": 168,
+   "section": "Discipline4",
+   "qno": 8,
+   "qid": "630680598444",
+   "page": 58,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/168.png",
+    "w": 674,
+    "h": 65
+   },
+   "stem_text": "Which of the following phase of the compiler, gathers type information and saves it in either the syntax tree or the symbol table, for subsequent use during intermediate code generation?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/168_1.png",
+     "w": 144,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/168_2.png",
+     "w": 113,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/168_3.png",
+     "w": 125,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/168_4.png",
+     "w": 125,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "Semantic Analyzer",
+    "Code Analyzer",
+    "Syntax Analyzer",
+    "Lexical Analyzer"
+   ]
+  },
+  {
+   "n": 169,
+   "section": "Discipline4",
+   "qno": 9,
+   "qid": "630680598525",
+   "page": 58,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/169.png",
+    "w": 553,
+    "h": 26
+   },
+   "stem_text": "Number with decimal points is called ______ in programming language.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/169_1.png",
+     "w": 188,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/169_2.png",
+     "w": 138,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/169_3.png",
+     "w": 150,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/169_4.png",
+     "w": 56,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Fractional point numbers",
+    "Complex numbers",
+    "Imaginary Numbers",
+    "Integer"
+   ]
+  },
+  {
+   "n": 170,
+   "section": "Discipline4",
+   "qno": 10,
+   "qid": "630680598489",
+   "page": 58,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/170.png",
+    "w": 669,
+    "h": 26
+   },
+   "stem_text": "Which of the following operation includes all tuples that are in R-set but not in S-set?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/170_1.png",
+     "w": 45,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/170_2.png",
+     "w": 45,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/170_3.png",
+     "w": 43,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/170_4.png",
+     "w": 42,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "R – S",
+    "R Ç S",
+    "R È S",
+    "R × S"
+   ]
+  },
+  {
+   "n": 171,
+   "section": "Discipline4",
+   "qno": 11,
+   "qid": "630680598491",
+   "page": 58,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/171.png",
+    "w": 476,
+    "h": 27
+   },
+   "stem_text": "Which of the following is NOT an aggregate function in SQL?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/171_1.png",
+     "w": 138,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/171_2.png",
+     "w": 84,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/171_3.png",
+     "w": 60,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/171_4.png",
+     "w": 40,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "CROSS PRODUCT",
+    "MAXIMUM",
+    "COUNT",
+    "SUM"
+   ]
+  },
+  {
+   "n": 172,
+   "section": "Discipline4",
+   "qno": 12,
+   "qid": "630680598505",
+   "page": 59,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/172.png",
+    "w": 673,
+    "h": 65
+   },
+   "stem_text": "______ has been developed to incorporate all the character of every written language of the world. It provides a unique number for every character, irrespective of device [server, desktop, mob], OS [linux, win] or software application",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/172_1.png",
+     "w": 75,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/172_2.png",
+     "w": 96,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/172_3.png",
+     "w": 38,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/172_4.png",
+     "w": 45,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "UNICODE",
+    "Binary Code",
+    "ISCII",
+    "ASCII"
+   ]
+  },
+  {
+   "n": 173,
+   "section": "Discipline4",
+   "qno": 13,
+   "qid": "630680598508",
+   "page": 59,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/173.png",
+    "w": 677,
+    "h": 45
+   },
+   "stem_text": "ASCII (American Standard Code for Information Interchange) can only handle ______ or at most ______ languages and that shows its limitation to handle all world languages.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/173_1.png",
+     "w": 32,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/173_2.png",
+     "w": 32,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/173_3.png",
+     "w": 32,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/173_4.png",
+     "w": 32,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "2, 5",
+    "1, 2",
+    "1, 5",
+    "3, 4"
+   ]
+  },
+  {
+   "n": 174,
+   "section": "Discipline4",
+   "qno": 14,
+   "qid": "630680598475",
+   "page": 59,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/174.png",
+    "w": 633,
+    "h": 44
+   },
+   "stem_text": "In Database Management System (DBMS), which of the following term de fines a collection of entities that have the same attributes in the database?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/174_1.png",
+     "w": 82,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/174_2.png",
+     "w": 74,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/174_3.png",
+     "w": 74,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/174_4.png",
+     "w": 82,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Entity type",
+    "Value set",
+    "Entity set",
+    "Value type"
+   ]
+  },
+  {
+   "n": 175,
+   "section": "Discipline4",
+   "qno": 15,
+   "qid": "630680598528",
+   "page": 59,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/175.png",
+    "w": 655,
+    "h": 46
+   },
+   "stem_text": "Which symbol is used to add the comment in the code or program to make it more readable and understandable in Python programming language?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/175_1.png",
+     "w": 15,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/175_2.png",
+     "w": 12,
+     "h": 19
+    },
+    {
+     "src": "img/2024-02-07-s2/175_3.png",
+     "w": 16,
+     "h": 14
+    },
+    {
+     "src": "img/2024-02-07-s2/175_4.png",
+     "w": 9,
+     "h": 21
+    }
+   ],
+   "option_text": [
+    "#",
+    "*",
+    "–",
+    ":"
+   ]
+  },
+  {
+   "n": 176,
+   "section": "Discipline4",
+   "qno": 16,
+   "qid": "630680598454",
+   "page": 60,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/176.png",
+    "w": 670,
+    "h": 122
+   },
+   "stem_text": "Which of the following statement(s) is/are correct for context switching in Operating System? I. When a context switch occurs, the kernel saves the context of the old process in its PCB (Process Control Block). II. Context-Switch time is pure overhead, because the system does no useful work while switching.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/176_1.png",
+     "w": 106,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/176_2.png",
+     "w": 48,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/176_3.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/176_4.png",
+     "w": 94,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Neither I nor II",
+    "Only I",
+    "Only II",
+    "Both I and II"
+   ]
+  },
+  {
+   "n": 177,
+   "section": "Discipline4",
+   "qno": 17,
+   "qid": "630680598442",
+   "page": 60,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/177.png",
+    "w": 674,
+    "h": 84
+   },
+   "stem_text": "Which of the following statement(s) is/are correct regarding AND logic gate? I. The AND gate produces the output value 1 if input A and input B are both equal to 1. II. The algebraic operation symbol of the AND function is the same as the multiplication symbol of ordinary arithmetic.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/177_1.png",
+     "w": 106,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/177_2.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/177_3.png",
+     "w": 94,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/177_4.png",
+     "w": 52,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Neither I nor II",
+    "Only I",
+    "Both I and II",
+    "Only II"
+   ]
+  },
+  {
+   "n": 178,
+   "section": "Discipline4",
+   "qno": 18,
+   "qid": "630680598477",
+   "page": 60,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/178.png",
+    "w": 658,
+    "h": 46
+   },
+   "stem_text": "Which of the following term of ER model (Entity – Relationship) is corresponding to the foreign key (or relationship relation) in the relational model of database?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/178_1.png",
+     "w": 151,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/178_2.png",
+     "w": 82,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/178_3.png",
+     "w": 418,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/178_4.png",
+     "w": 290,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Composite attribute",
+    "Entity type",
+    "1 : 1 (one to one) or 1 : N (one to many) relationship type",
+    "M : N (many to many) relationship type"
+   ]
+  },
+  {
+   "n": 179,
+   "section": "Discipline4",
+   "qno": 19,
+   "qid": "630680598476",
+   "page": 61,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/179.png",
+    "w": 684,
+    "h": 63
+   },
+   "stem_text": "In relational databases, which of the following integrity constraint is specified between two relations and is used to maintain the consistency among tuples in the two relations?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/179_1.png",
+     "w": 191,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/179_2.png",
+     "w": 219,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/179_3.png",
+     "w": 227,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/179_4.png",
+     "w": 228,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "Entity integrity constraint",
+    "Semantic integrity constraint",
+    "Functional integrity constraint",
+    "Referential integrity constraint"
+   ]
+  },
+  {
+   "n": 180,
+   "section": "Discipline4",
+   "qno": 20,
+   "qid": "630680598453",
+   "page": 61,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/180.png",
+    "w": 621,
+    "h": 312
+   },
+   "stem_text": "Match the following Process states of Operating System with their de finitions.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/180_1.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/180_2.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/180_3.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/180_4.png",
+     "w": 87,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "I-3, II-1, III-2",
+    "I-1, II-3, III-2",
+    "I-1, II-2, III-3",
+    "I-3, II-2, III-1"
+   ]
+  },
+  {
+   "n": 181,
+   "section": "Discipline5",
+   "qno": 1,
+   "qid": "630680598494",
+   "page": 61,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/181.png",
+    "w": 592,
+    "h": 27
+   },
+   "stem_text": "Which of the following operator is used as concatenation operator in SQL?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/181_1.png",
+     "w": 29,
+     "h": 21
+    },
+    {
+     "src": "img/2024-02-07-s2/181_2.png",
+     "w": 22,
+     "h": 16
+    },
+    {
+     "src": "img/2024-02-07-s2/181_3.png",
+     "w": 29,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/181_4.png",
+     "w": 18,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "+ +",
+    "“ ”",
+    "# #",
+    "| |"
+   ]
+  },
+  {
+   "n": 182,
+   "section": "Discipline5",
+   "qno": 2,
+   "qid": "630680598471",
+   "page": 62,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/182.png",
+    "w": 662,
+    "h": 103
+   },
+   "stem_text": "Which of the following statement is correct regarding unguided media (wireless)? I. Unguided media transport electromagnetic waves without using a physical conductor. II. Unguided signals can travel from the source to destination in ground propagation way.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/182_1.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/182_2.png",
+     "w": 94,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/182_3.png",
+     "w": 48,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/182_4.png",
+     "w": 106,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Only II",
+    "Both I and II",
+    "Only I",
+    "Neither I nor II"
+   ]
+  },
+  {
+   "n": 183,
+   "section": "Discipline5",
+   "qno": 3,
+   "qid": "630680598473",
+   "page": 62,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/183.png",
+    "w": 663,
+    "h": 44
+   },
+   "stem_text": "Which of the following is correct formula for calculating wavelength (λ) of a signal in the data communication?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/183_1.png",
+     "w": 259,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/183_2.png",
+     "w": 230,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/183_3.png",
+     "w": 232,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/183_4.png",
+     "w": 256,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "λ = propagation speed + frequency",
+    "λ = propagation speed × period",
+    "λ = propagation speed + period",
+    "λ = propagation speed × frequency"
+   ]
+  },
+  {
+   "n": 184,
+   "section": "Discipline5",
+   "qno": 4,
+   "qid": "630680598472",
+   "page": 62,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/184.png",
+    "w": 685,
+    "h": 44
+   },
+   "stem_text": "In periodic analog signals, which of the following is NOT a parameter to describe a sine wave in data communication?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/184_1.png",
+     "w": 92,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/184_2.png",
+     "w": 52,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/184_3.png",
+     "w": 79,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/184_4.png",
+     "w": 119,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Wavelength",
+    "Phase",
+    "Frequency",
+    "Peak amplitude"
+   ]
+  },
+  {
+   "n": 185,
+   "section": "Discipline5",
+   "qno": 5,
+   "qid": "630680598495",
+   "page": 63,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/185.png",
+    "w": 680,
+    "h": 46
+   },
+   "stem_text": "Which of the following operator of SQL is used in WHERE clause for match a character pattern in database?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/185_1.png",
+     "w": 36,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/185_2.png",
+     "w": 21,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/185_3.png",
+     "w": 62,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/185_4.png",
+     "w": 27,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "LIKE",
+    "IN",
+    "IS NULL",
+    "OR"
+   ]
+  },
+  {
+   "n": 186,
+   "section": "Discipline5",
+   "qno": 6,
+   "qid": "630680598478",
+   "page": 63,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/186.png",
+    "w": 622,
+    "h": 64
+   },
+   "stem_text": "In SQL, which of the following is correct command for schema evolution, if the RESTRICT option is chosen than the schema is dropped only if schema has no element in it?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/186_1.png",
+     "w": 65,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/186_2.png",
+     "w": 68,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/186_3.png",
+     "w": 54,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/186_4.png",
+     "w": 50,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "DELET E",
+    "UPDAT E",
+    "ALT ER",
+    "DROP"
+   ]
+  },
+  {
+   "n": 187,
+   "section": "Discipline5",
+   "qno": 7,
+   "qid": "630680598507",
+   "page": 63,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/187.png",
+    "w": 629,
+    "h": 46
+   },
+   "stem_text": "______ files are spreadsheet files in a text format of data when cell contents are separated by a character for example a comma or semi-colon.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/187_1.png",
+     "w": 201,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/187_2.png",
+     "w": 219,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/187_3.png",
+     "w": 197,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/187_4.png",
+     "w": 37,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Comma-Separated- Values",
+    "Semi-colon Separated Values",
+    "Column and Row Headers",
+    "CVS"
+   ]
+  },
+  {
+   "n": 188,
+   "section": "Discipline5",
+   "qno": 8,
+   "qid": "630680598509",
+   "page": 63,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/188.png",
+    "w": 636,
+    "h": 46
+   },
+   "stem_text": "Unicode in the programming language can be represented using which of the bit format standards in computer science?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/188_1.png",
+     "w": 37,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/188_2.png",
+     "w": 46,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/188_3.png",
+     "w": 46,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/188_4.png",
+     "w": 36,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "8-bit",
+    "17-bit",
+    "65-bit",
+    "9-bit"
+   ]
+  },
+  {
+   "n": 189,
+   "section": "Discipline5",
+   "qno": 9,
+   "qid": "630680598470",
+   "page": 64,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/189.png",
+    "w": 649,
+    "h": 46
+   },
+   "stem_text": "Which of the following type of guided transmission media are categorized by their Radio Government (RG) ratings in computer networking?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/189_1.png",
+     "w": 127,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/189_2.png",
+     "w": 107,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/189_3.png",
+     "w": 108,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/189_4.png",
+     "w": 144,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Fiber-Optic Cable",
+    "Coaxial Cable",
+    "Metallic Cable",
+    "Twisted-Pair Cable"
+   ]
+  },
+  {
+   "n": 190,
+   "section": "Discipline5",
+   "qno": 10,
+   "qid": "630680598460",
+   "page": 64,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/190.png",
+    "w": 628,
+    "h": 46
+   },
+   "stem_text": "Which of the following system call include ‘wait for time’ operation command in Operating System?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/190_1.png",
+     "w": 123,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/190_2.png",
+     "w": 155,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/190_3.png",
+     "w": 132,
+     "h": 25
+    },
+    {
+     "src": "img/2024-02-07-s2/190_4.png",
+     "w": 133,
+     "h": 23
+    }
+   ],
+   "option_text": [
+    "Process Control",
+    "Device Management",
+    "File Management",
+    "Communications"
+   ]
+  },
+  {
+   "n": 191,
+   "section": "Teaching Methodology",
+   "qno": 1,
+   "qid": "630680598531",
+   "page": 64,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/191.png",
+    "w": 685,
+    "h": 46
+   },
+   "stem_text": "Which of the following stage is used for child cognition development at the age from 2 years to 7 years?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/191_1.png",
+     "w": 110,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/191_2.png",
+     "w": 115,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/191_3.png",
+     "w": 143,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/191_4.png",
+     "w": 157,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Sensori-motor",
+    "Pre-operational",
+    "Formal operational",
+    "Concrete operational"
+   ]
+  },
+  {
+   "n": 192,
+   "section": "Teaching Methodology",
+   "qno": 2,
+   "qid": "630680598534",
+   "page": 65,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/192.png",
+    "w": 675,
+    "h": 46
+   },
+   "stem_text": "The Government of India adopted the National Policy for Empowerment of Women in ______.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/192_1.png",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/192_2.png",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/192_3.png",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/192_4.png",
+     "w": 43,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "2001",
+    "2005",
+    "2000",
+    "2003"
+   ]
+  },
+  {
+   "n": 193,
+   "section": "Teaching Methodology",
+   "qno": 3,
+   "qid": "630680598535",
+   "page": 65,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/193.png",
+    "w": 635,
+    "h": 84
+   },
+   "stem_text": "In which of the following approach Pedagogy indicate learning by doing based on engagement of students through different activities? I. Teacher centered approach II. Student centered approach",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/193_1.png",
+     "w": 94,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/193_2.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/193_3.png",
+     "w": 106,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/193_4.png",
+     "w": 52,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Both I and II",
+    "Only I",
+    "Neither I nor II",
+    "Only II"
+   ]
+  },
+  {
+   "n": 194,
+   "section": "Teaching Methodology",
+   "qno": 4,
+   "qid": "630680598537",
+   "page": 65,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/194.png",
+    "w": 658,
+    "h": 46
+   },
+   "stem_text": "Which of the following approach of Assessment for Learning is the assessment of classmates on the response and performance of the learner?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/194_1.png",
+     "w": 189,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/194_2.png",
+     "w": 189,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/194_3.png",
+     "w": 224,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/194_4.png",
+     "w": 135,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Teacher-led assessment",
+    "Learner self-assessment",
+    "Computer-based assessment",
+    "Peer assessment"
+   ]
+  },
+  {
+   "n": 195,
+   "section": "Teaching Methodology",
+   "qno": 5,
+   "qid": "630680598532",
+   "page": 65,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/195.png",
+    "w": 606,
+    "h": 46
+   },
+   "stem_text": "Which of the following language was included through the 71st constitutional amendment (1992) in 8th schedule of the Indian Constitution?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/195_1.png",
+     "w": 61,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/195_2.png",
+     "w": 50,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/195_3.png",
+     "w": 40,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/195_4.png",
+     "w": 63,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Bengali",
+    "Nepali",
+    "Boro",
+    "Gujarati"
+   ]
+  },
+  {
+   "n": 196,
+   "section": "Teaching Methodology",
+   "qno": 6,
+   "qid": "630680598540",
+   "page": 66,
+   "key": [
+    2
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/196.png",
+    "w": 619,
+    "h": 65
+   },
+   "stem_text": "Art education is the area of learning that is based upon which of the following? I. The visual, tangible art II. The performing arts",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/196_1.png",
+     "w": 48,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/196_2.png",
+     "w": 94,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/196_3.png",
+     "w": 106,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/196_4.png",
+     "w": 52,
+     "h": 25
+    }
+   ],
+   "option_text": [
+    "Only I",
+    "Both I and II",
+    "Neither I nor II",
+    "Only II"
+   ]
+  },
+  {
+   "n": 197,
+   "section": "Teaching Methodology",
+   "qno": 7,
+   "qid": "630680598533",
+   "page": 66,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/197.png",
+    "w": 680,
+    "h": 64
+   },
+   "stem_text": "In which of the following approach to learning and teaching, both the teacher and the students perform activities strictly confined to the prescribed contents/ textbooks in the subject being taught?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/197_1.png",
+     "w": 126,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/197_2.png",
+     "w": 132,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/197_3.png",
+     "w": 125,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/197_4.png",
+     "w": 142,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Learner centered",
+    "Teacher-centered",
+    "Subject-centered",
+    "Discipline centered"
+   ]
+  },
+  {
+   "n": 198,
+   "section": "Teaching Methodology",
+   "qno": 8,
+   "qid": "630680598539",
+   "page": 66,
+   "key": [
+    3
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/198.png",
+    "w": 680,
+    "h": 65
+   },
+   "stem_text": "Piaget divided which of the following domain of development into four stages: The Sensorimotor Stage, The Pre-Operational Stage, Concrete Operational Stage and The Formal Operational Stage?",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/198_1.png",
+     "w": 145,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/198_2.png",
+     "w": 247,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/198_3.png",
+     "w": 173,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/198_4.png",
+     "w": 223,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "Moral development",
+    "Physical and motor development",
+    "Cognitive development",
+    "Socio-emotional development"
+   ]
+  },
+  {
+   "n": 199,
+   "section": "Teaching Methodology",
+   "qno": 9,
+   "qid": "630680598538",
+   "page": 67,
+   "key": [
+    1
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/199.png",
+    "w": 685,
+    "h": 328
+   },
+   "stem_text": "Match the following Classification Of Cognitive Disability (Mental Retardation) with their range of intelligence quotient (IQ).",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/199_1.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/199_2.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/199_3.png",
+     "w": 87,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/199_4.png",
+     "w": 87,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "I-2, II-3, III-1",
+    "I-1, II-3, III-2",
+    "I-3, II-2, III-1",
+    "I-2, II-1, III-3"
+   ]
+  },
+  {
+   "n": 200,
+   "section": "Teaching Methodology",
+   "qno": 10,
+   "qid": "630680598536",
+   "page": 67,
+   "key": [
+    4
+   ],
+   "stem": {
+    "src": "img/2024-02-07-s2/200.png",
+    "w": 684,
+    "h": 65
+   },
+   "stem_text": "In the types of Learning resources, the term ______ denotes a partially three- dimensional, full-size replica or scale model of a landscape typically showing historical events, nature scenes or cityscapes, for purposes of education or entertainment.",
+   "options": [
+    {
+     "src": "img/2024-02-07-s2/200_1.png",
+     "w": 71,
+     "h": 23
+    },
+    {
+     "src": "img/2024-02-07-s2/200_2.png",
+     "w": 54,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/200_3.png",
+     "w": 45,
+     "h": 24
+    },
+    {
+     "src": "img/2024-02-07-s2/200_4.png",
+     "w": 67,
+     "h": 24
+    }
+   ],
+   "option_text": [
+    "cartoons",
+    "Globes",
+    "realia",
+    "diorama"
+   ]
+  }
+ ],
+ "orphan_boxes": 0,
+ "watermarks_hidden": 66
+}

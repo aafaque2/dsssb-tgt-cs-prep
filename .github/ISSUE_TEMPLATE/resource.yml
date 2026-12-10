@@ -1,0 +1,25 @@
+name: Suggest a resource
+description: A video, note or book that helps with a topic.
+title: "[Resource] <topic>"
+labels: ["resources"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      placeholder: Operating systems, DBMS, Hindi grammar…
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it's good for DSSSB TGT CS
+      description: Is it made for this exam or a close one? Which part of the syllabus does it cover well?
+    validations:
+      required: true

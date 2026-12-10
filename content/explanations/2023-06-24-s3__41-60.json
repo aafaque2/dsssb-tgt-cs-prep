@@ -1,0 +1,22 @@
+{
+"41": "B = 12528 / 1.16 = 10800 (A is 16% more than B). C = 12528 / 0.80 = 15660 (A is 20% less than C). B + C = **₹26,460**.",
+"42": "Apply 'of' first. Numerator: 6⅖ ÷ (5⅓ × 4½) = (32/5) ÷ 24 = **4/15**; 1⅓ ÷ (3⅗ × 5/6) = (4/3) ÷ 3 = **4/9**. So 4/15 − 4/9 + 2/5 = (12 − 20 + 18)/45 = **2/9**. Denominator: 3/4 − (8/3) ÷ (6/5 × 5/9) + 17/4 = 3/4 − 4 + 17/4 = **1**. Value = **2/9**.",
+"43": "A = kB/C. From 20 = k·25/18, k = 14.4. Then A = 14.4 × 35 / 16 = **31.5**.",
+"44": "Six years ago Renu and Raman were 5k and 11k. In 6 years they will be 5k + 12 and 11k + 12, in ratio 11 : 17. So 17(5k + 12) = 11(11k + 12) → 36k = 72 → k = 2. Present ages are 16 and 28; sum **44**.",
+"45": "From the graph: exports 2018 = 540 and 2020 = 640, so the average is 590. Imports 2017 + 2019 = 265 + 500 = 765. Ratio 590 : 765 = **118 : 153**.",
+"46": "SP = 1.60 × 0.75 × 0.95 = 1.14 × CP, so the profit is **14%**.",
+"47": "Class VIII = 63° = 105 students, so 1° = 5/3 students. Class VII = 75.6° = 126 → boys = 126 × 5/14 = **45**. Class X = 64.8° = 108 → girls = 108 × 5/9 = **60**. Ratio 45 : 60 = **3 : 4**.",
+"48": "Acid = 7 × 2/7 + 9 × 6/13 = 2 + 54/13 = 80/13 L in 16 L, i.e. a fraction of 80/208 = **5/13**. In 312 mL: 312 × 5/13 = **120 mL**.",
+"49": "88 = 8 × 11. **By 8**: 7y4 must divide by 8 → y ∈ {0, 4, 8}. **By 11**: (9+4+5+7+4) − (2+x+9+y) = 18 − x − y must be 0 or 11 → x + y = 7 (or 18). Valid pairs: (7, 0) and (3, 4). The maximum of 5x − 3y is 5·7 − 0 = **35**.",
+"50": "(11/25)·SP = 0.66·CP → SP = 1.5·CP. At 80% of SP he gets 0.8 × 1.5 = 1.2·CP, a profit of **20%**.",
+"51": "The extra 480 m (900 − 420) takes 25 s more, so speed = 19.2 m/s. Train length = 19.2 × 75 − 900 = **540 m**.",
+"52": "Both open: 1/20 − 1/40 = 1/40 per hour, so 30 hours fill 3/4. A fills the remaining 1/4 in 20/4 = 5 hours. Total = **35 hours**.",
+"53": "π(R² − r²) = 1540 with R − r = 7 gives (22/7)·7·(R + r) = 1540, so R + r = 70 and **R = 38.5**. The square's side = diameter = 77, so perimeter = **308 cm**.",
+"54": "Amount borrowed = 1600 − 700 = 900, repaid as 3 × 310 = 930. Equate values at month 3 with simple interest: 900(1 + 3r/12) = 310(1 + 2r/12) + 310(1 + r/12) + 310 → 900 + 225r = 930 + 77.5r → r ≈ 0.2034 = **20.3%**.",
+"55": "The extra 1½ years earn 7410 − 6747 = 663, so SI per year = 442. Principal = 6747 − 3.5 × 442 = 5200. Rate = 442/5200 = **8.5%**.",
+"56": "Volume of the cones = ⅓π(21²)(31 + 53) = 12348π. Set (4/3)πR³ = 12348π → R³ = 9261 → **R = 21**. Surface area = 4π(21²) = **1764π cm²**.",
+"57": "A = 1/14 per day; B is 33⅓% less efficient → 1/21 per day; together 5/42. B works the last 2 days alone, doing 2/21. The other 19/21 is done jointly: (19/21) ÷ (5/42) = 7.6 days. Total = 7.6 + 2 = **9⅗ days**.",
+"58": "2/3 : 3/8 = 16 : 9. Capital-months: A = 16×4 + 8×8 = 128; B = 9×4 + 12×8 = 132. B's share = 39 × 132/260 = **₹19.8 lakh**.",
+"59": "n = HCF of the differences: 2178 − 1529 = 649 = 11 × 59 and 2886 − 2178 = 708 = 12 × 59, so n = **59**. r = 1529 − 25 × 59 = **54**. 3n − 2r = 177 − 108 = **69**.",
+"60": "Total time = 45 + 40 + 35 = 120 min = 2 h, so distance = 72¼ × 2 = 144.5 km. Known parts: 80 × ¾ = 60 and 48 × ⅔ = 32. So 35x/60 = 52.5 → **x = 90 km/h**."
+}

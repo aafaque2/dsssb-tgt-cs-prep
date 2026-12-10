@@ -1,0 +1,36 @@
+name: New paper (answer-key sheet)
+description: You have DSSSB's answer-key or response sheet for a shift that isn't on the site.
+title: "[Paper] <date> · Shift <n>"
+labels: ["new paper"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Don't attach the sheet here.** It shows your name, roll number and test centre, and everything posted here is public.
+        Say which shift you have, and the maintainer will reply with a private way to send it. Nothing personal from it ever appears on the site.
+  - type: input
+    id: date
+    attributes:
+      label: Exam date
+      placeholder: 3 Dec 2026
+    validations:
+      required: true
+  - type: input
+    id: shift
+    attributes:
+      label: Shift and time
+      placeholder: Shift 2, 1:00–3:00 PM
+    validations:
+      required: true
+  - type: input
+    id: post
+    attributes:
+      label: Post code
+      placeholder: 41/26
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Privacy
+      options:
+        - label: I have not attached the sheet or any picture of it.
+          required: true
