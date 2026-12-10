@@ -199,7 +199,8 @@ tools/                       the build pipeline
 tests/                       browser tests: Node drives Chrome through the DevTools Protocol, no packages
   run_all.mjs                runs every suite and prints a summary
 screenshots/                 images used in this README
-.github/ISSUE_TEMPLATE/      forms for reporting a wrong key, a broken question, a bug, or a resource
+.github/                     issue forms (wrong key, broken question, bug, resource, new paper) and the pull-request checklist
+README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, LICENSE
 ```
 
 ## How the site is built
@@ -296,7 +297,7 @@ Found a wrong key, a broken question or a bug? Please [open an issue](https://gi
 - The forms ask for the paper and the question number shown in the app (e.g. *12 Sep 2025 · Shift 1 · Q110*).
 - Have an answer-key sheet for a shift that isn't here? Please open an issue **without** attaching it: it shows your name and roll number.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for how changes are made and checked.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how changes are made and checked, and the [code of conduct](CODE_OF_CONDUCT.md) for how we talk to each other.
 
 ## License and disclaimer
 
