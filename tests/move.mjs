@@ -48,7 +48,12 @@ async function connect(match) { // a CDP session on the first page target whose 
       const send = (m, p = {}) => new Promise((res, rej) => { const i = ++id; pending.set(i, { res, rej }); ws.send(JSON.stringify({ id: i, method: m, params: p })); });
       const ev = async (e, gesture = false) => { const r = await send("Runtime.evaluate", { expression: e, awaitPromise: true, returnByValue: true, userGesture: gesture }); if (r.exceptionDetails) throw new Error("eval failed: " + e.slice(0, 80) + " → " + (r.exceptionDetails.exception?.description || r.exceptionDetails.text)); return r.result.value; };
       await send("Runtime.enable"); await send("Page.enable");
-      return { ws, send, ev, go: async (u, wait = 1500) => { await send("Page.navigate", { url: u }); await sleep(wait); } };
+      const go = async (u, wait = 1500) => { await send("Page.navigate", { url: u }); await sleep(wait); };
+      // navigate and wait until the page has loaded at the given address (no redirect expected)
+      const at = async u => { await send("Page.navigate", { url: u });
+        for (let i = 0; i < 60; i++) { await sleep(100); try { if (await ev(`location.href === ${JSON.stringify(u)} && document.readyState === "complete"`)) return; } catch {} }
+        throw new Error("page did not load: " + u); };
+      return { ws, send, ev, go, at };
     } } catch {}
     await sleep(200);
   }
@@ -73,7 +78,7 @@ try {
   check(await t.ev(`document.title.startsWith("Page not found") && !!document.querySelector('meta[name=robots][content=noindex]')`), "an unknown address shows the 404 page (not the app)");
 
   // saved progress on the old address: a banner instead of a redirect, then a one-click move
-  await t.go(OLD + "sitemap.xml", 800); // an old-address page that runs no app code, to seed its storage
+  await t.at(OLD + "sitemap.xml"); // an old-address page that runs no app code, to seed its storage
   await t.ev(`localStorage.setItem("tgtcs41.v1", ${JSON.stringify(progress(3, "2026-12-02-s3"))}); true`);
   await t.go(OLD + "index.html#/home", 2000);
   check(await at() === OLD + "index.html#/home" && await t.ev(`!!document.getElementById("moved") && document.getElementById("moved").textContent.includes("has moved to localhost:8811") && !!document.getElementById("mvgo")`), "old app with saved progress stays, with the 'moved' banner and Move my progress");
@@ -88,9 +93,11 @@ try {
   check(await at() === NEW + "#/practice", "after moving, the old address sends you on even though its copy of the progress is still there");
 
   // moving again into an address that already has progress asks first; "Keep" keeps it
-  await t.go(OLD + "sitemap.xml", 800);
+  await t.at(OLD + "sitemap.xml");
   await t.ev(`localStorage.removeItem("tgtcs41.v1.moved"); localStorage.setItem("tgtcs41.v1", ${JSON.stringify(progress(5, "2025-09-12-s1"))}); true`);
   await t.go(OLD + "index.html#/home", 2000);
+  for (let i = 0; i < 50 && !(await t.ev(`!!document.getElementById("mvgo")`)); i++) await sleep(100);
+  check(await t.ev(`!!document.getElementById("mvgo") && location.href === ${JSON.stringify(OLD + "index.html#/home")}`), "with new progress saved, the old address offers the move again");
   await t.ev(`document.getElementById("mvgo").click(); true`, true); await sleep(3500);
   // find the new-address tab that is asking (the earlier one shows Home)
   let asking = null;

@@ -10,7 +10,7 @@ A free practice platform for the **DSSSB TGT Computer Science** exam (Post Code 
 
 There's no sign-up and it works offline.
 
-### ▶ **Live site: https://aafaque2.github.io/dsssb-tgt-cs-prep/**
+### ▶ **Live site: https://dsssb-tgt-cs-prep.pages.dev/**
 
 ![Full mock test on an official DSSSB paper](screenshots/mock-test.png)
 
@@ -73,7 +73,7 @@ Many TGT CS "PYQ" collections are re-typed with errors, attributed to the wrong 
   - You can resume unfinished tests, or delete attempts one at a time or in bulk.
   - **Mistakes notebook**: every question you last got wrong, ready to re-attempt.
   - **Day-by-day plan**, if you set an exam date under Settings.
-- **Readable pages for every paper, cheat sheet and topic**: [papers](https://aafaque2.github.io/dsssb-tgt-cs-prep/papers/), [cheat sheets](https://aafaque2.github.io/dsssb-tgt-cs-prep/cheat-sheets/), [resources](https://aafaque2.github.io/dsssb-tgt-cs-prep/resources/), [exam pattern](https://aafaque2.github.io/dsssb-tgt-cs-prep/exam-pattern).
+- **Readable pages for every paper, cheat sheet and topic**: [papers](https://dsssb-tgt-cs-prep.pages.dev/papers/), [cheat sheets](https://dsssb-tgt-cs-prep.pages.dev/cheat-sheets/), [resources](https://dsssb-tgt-cs-prep.pages.dev/resources/), [exam pattern](https://dsssb-tgt-cs-prep.pages.dev/exam-pattern).
   - A paper page has every question with its answer and explanation folded underneath, and a button that opens the paper as a CBT mock.
 - **Comfort**: keyboard shortcuts (`1`–`4`, `Enter`, `←`/`→`, `M`, `C`), dark mode, a phone layout, and a Hindi toggle for the transcribed papers.
 
@@ -179,7 +179,8 @@ docs/                        the website: GitHub Pages and Cloudflare Pages serv
   img/<paper>/               question and option crops of the official-key papers, formula images
   papers/ cheat-sheets/ resources/ exam-pattern.html 404.html
                              readable pages for search engines                        (built)
-  site.css, sitemap.xml      their stylesheet (taken from index.html) and the sitemap (built)
+  site.css, sitemap.xml, robots.txt
+                             their stylesheet (taken from index.html), the sitemap and the crawler file (built)
   og.png                     the image shown when a link to the site is shared
 content/                     source material the build turns into the site
   explanations/              explanations, one JSON file per paper and question range
@@ -277,7 +278,11 @@ py -I tools/extract_raster_key.py crops research/<work>/pages <paper id> researc
 
 A candidate's sheet shows their name, roll number and test centre, and every page carries a watermark of their ID. The crops come from a clean copy of each page that the sheet also holds, so the watermark never reaches them. **Keep the sheet itself under `research/`**: that folder is never committed.
 
-**Deploying:** every push to `main` is live within a minute or two. GitHub Pages serves `docs/` from `main`. A Cloudflare Pages project connected to the repository does the same (no build command, output directory `docs`).
+**Deploying:** every push to `main` is live within a minute or two.
+- **Cloudflare Pages** serves `docs/` at **https://dsssb-tgt-cs-prep.pages.dev**, with no build command and `docs` as the output directory.
+- **GitHub Pages** still serves the old address, https://aafaque2.github.io/dsssb-tgt-cs-prep/, from the same files:
+  - its pages send visitors on to the same page at the new address;
+  - the app there offers a one-click **Move my progress** to anyone who has saved progress.
 
 ## What isn't in this repository
 

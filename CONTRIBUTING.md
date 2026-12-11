@@ -53,7 +53,7 @@ See [README → Development](README.md#development) for the tools, the commands 
 |---|---|---|
 | `docs/data/papers.js` | `tools/build_app_data.py` | `content/` and the crops in `docs/img/` |
 | `docs/data/resources.js` | `tools/build_resources.py` | the picks listed in that script |
-| `docs/papers/`, `docs/cheat-sheets/`, `docs/resources/`, `docs/exam-pattern.html`, `docs/404.html`, `docs/site.css`, `docs/sitemap.xml`, and the `<head>` block of `docs/index.html` between `site:start` and `site:end` | `tools/build_seo.mjs` | the app and its data |
+| `docs/papers/`, `docs/cheat-sheets/`, `docs/resources/`, `docs/exam-pattern.html`, `docs/404.html`, `docs/site.css`, `docs/sitemap.xml`, `docs/robots.txt`, and the `<head>` block of `docs/index.html` between `site:start` and `site:end` | `tools/build_seo.mjs` | the app and its data |
 
 The cheat sheets (`docs/data/sheets-*.js`) and the app itself (`docs/index.html`) are edited by hand.
 

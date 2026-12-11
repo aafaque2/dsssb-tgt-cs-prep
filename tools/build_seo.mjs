@@ -15,12 +15,13 @@ import { tmpdir } from "node:os";
 
 const PROJ = (process.argv[2] || ".").replace(/\\/g, "/");
 const DOCS = PROJ + "/docs";
-// The site's address. After a move, list the earlier addresses in SITE.old: their pages send visitors to
-// the same page here, and the app there offers to carry saved progress over (index.html, "moved address").
+// The site's address (Cloudflare Pages since 11 Dec 2026). SITE.old lists the earlier addresses: their pages
+// send visitors to the same page here, and the app there offers to carry saved progress over (index.html,
+// "moved address"). GitHub Pages still serves the old address from the same files, so old links keep working.
 // SITE_BASE / SITE_OLD (comma-separated) override both, for testing a move on local servers.
 const SITE = {
-  base: process.env.SITE_BASE || "https://aafaque2.github.io/dsssb-tgt-cs-prep/",
-  old: (process.env.SITE_OLD ?? "").split(",").filter(Boolean),
+  base: process.env.SITE_BASE || "https://dsssb-tgt-cs-prep.pages.dev/",
+  old: (process.env.SITE_OLD ?? "https://aafaque2.github.io/dsssb-tgt-cs-prep/").split(",").filter(Boolean),
 };
 const BASE = SITE.base;
 // a page's public address: no ".html", and a folder's index is the folder (both hosts serve these)
@@ -307,6 +308,9 @@ body.static main{padding-bottom:20px}
   const a0 = appFile.indexOf("<!-- site:start"), a1 = appFile.indexOf("<!-- site:end -->");
   if (a0 < 0 || a1 < a0) throw new Error("index.html: site:start / site:end markers not found");
   writeFileSync(DOCS + "/index.html", appFile.slice(0, a0) + head + appFile.slice(a1 + "<!-- site:end -->\n".length));
+
+  // ---- robots.txt: lets crawlers find the sitemap (it only counts at the root of a host, as on Cloudflare)
+  writeFileSync(DOCS + "/robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${BASE}sitemap.xml\n`);
 
   // ---- sitemap with the public addresses
   const urls = ["index.html", ...PAGES].map(url);
